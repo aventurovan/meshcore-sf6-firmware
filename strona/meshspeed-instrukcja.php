@@ -107,8 +107,9 @@ $SPIS = [
       <div class="msi-text msi-wide">
         <span class="ms-kicker">3 · Pulpit</span>
         <h2>Wszystko o radiu na jednym ekranie</h2>
-        <p>Pierwszy ekran po połączeniu w trybie zaawansowanym. Na górze nazwa radia i jego parametry, niżej pierścienie: bateria, kontakty w radiu i węzły w zasięgu. Pod nimi skróty, ostatnie rozmowy i ostatnio usłyszany advert.</p>
+        <p>Pierwszy ekran po połączeniu w trybie zaawansowanym. Na górze kafelek <b>Radio i dzień</b> (nazwa, płytka i firmware, wschód i zachód słońca), niżej pierścienie: bateria, kontakty w radiu i węzły w zasięgu, kafelki i skróty.</p>
         <ul class="msi-list">
+          <li><b>Kafelki</b> (Dostosuj → Dodaj → Kafelki): Bateria (procent jak w MeshCore – liniowo 3,0–4,2 V – z oceną i napięciem), Połączenie (Bluetooth/WiFi, PIN; po rozłączeniu dotknięcie łączy), Radio (MHz, preset, SF, BW, CR, moc), GPS, Węzły, Czaty (2 ostatnie rozmowy) i <b>Akcje</b> – Advert, Discovery, Moje RPT i Lokalizacja z bieżącym stanem (kiedy wysłany advert, ile repeaterów w zasięgu, ile Twoich repeaterów jest offline, czy udostępniasz pozycję).</li>
           <li><b>Dostosuj</b> (ikona ołówka) – zmieniasz kolejność widżetów, dodajesz nowe (np. status Twoich repeaterów) i usuwasz zbędne. „Przywróć pulpit startowy” cofa zmiany.</li>
           <li><b>Dotknięcie pierścieni</b> otwiera stronę <b>„O radiu”</b>: bateria, szum tła, pakiety na minutę, zajętość eteru, czas pracy, odebrane i wysłane pakiety, szybkie akcje (Advert, Restart, Wyłącz) oraz zegar radia porównany z telefonem.</li>
           <li><b>Dotknięcie nazwy radia</b> otwiera ustawienia nazwy i radia.</li>
@@ -133,7 +134,9 @@ $SPIS = [
             <li><b>Kanały</b>: opcjonalnie jedno ponowienie, gdy żaden repeater nie powtórzył wiadomości.</li>
           </ul>
           <ul class="msi-list">
-            <li><b>Podpowiedzi <span class="mono">@nick</span></b>, szybkie wiadomości (szablony) i wstawianie swojej pozycji.</li>
+            <li><b>Podpowiedzi <span class="mono">@nick</span></b>, szybkie wiadomości (szablony) i wstawianie swojej pozycji. <b>Przesuń cudzą wiadomość w prawo</b> (jak w WhatsAppie) – do pola wpisze się <span class="mono">@[nadawca]</span>.</li>
+            <li><b>Wszystkie trasy</b> (menu wiadomości na kanale) – każda kopia wiadomości z inną trasą na mapie i liście; przy własnych wiadomościach widać, którędy się rozeszła.</li>
+            <li>Wiadomości, które czekały w radiu, gdy telefon był rozłączony, mają swoją godzinę z pakietu, a nie godzinę pobrania.</li>
             <li><b>Przytrzymaj rozmowę</b> → wycisz, ulubione albo „Przenieś do archiwum” (bez powiadomień, wiadomości dalej się zapisują).</li>
             <li><b>Dźwięk i wibracja</b> przy nowej wiadomości w niewyciszonej rozmowie – Ustawienia → Czaty.</li>
             <li><b>Kanały w radiu</b> (przycisk # na górze): dodawanie kanału #hashtag albo prywatnego, usuwanie, wykrywanie duplikatów, konfiguracja z kodu QR i linków <span class="mono">meshcore://</span>, „Udostępnij moją konfigurację”.</li>
@@ -154,7 +157,7 @@ $SPIS = [
         <ul class="msi-list">
           <li><b>Dotknij karty</b>: repeater otwiera ekran repeatera, kontakt i room – rozmowę.</li>
           <li><b>„⋯”</b>: Trace, Napisz albo Wejdź (room), ulubione, telemetria, <b>Znajdź trasę</b> (trasa tam i z powrotem z nazwami repeaterów, zapis w radiu, podgląd na mapie), udostępnienie kodem QR, usunięcie.</li>
-          <li><b>Mapa</b> (przełącznik Lista / Mapa): ciemna mapa z kontaktami, usłyszanymi węzłami i bazą repeaterów MeshCore Południe.</li>
+          <li><b>Mapa</b> (przełącznik Lista / Mapa): kontakty radia, usłyszane węzły i baza repeaterów MeshCore Południe. Warstwy, nazwy na mapie i grupowanie gęstych miejsc w kółka z liczbą – pod przyciskiem warstw. Dotknięcie punktu pokazuje kartę węzła z akcjami (Trace, Zarządzaj, Napisz, Wejdź). Filtr „Klient” – companiony.</li>
           <li>Automatyczne dodawanie i porządkowanie kontaktów – ikona ustawień obok przełącznika.</li>
         </ul>
       </div>
@@ -196,7 +199,7 @@ $SPIS = [
         <div class="msi-cols">
           <ul class="msi-list">
             <li><b>Discovery</b> – repeatery i roomy w zasięgu bezpośrednim: SNR w obie strony, RSSI, odległość.</li>
-            <li><b>Trace</b> – wybierz repeatery po kolei; pakiet przejdzie trasą i wróci z SNR na każdym hopie.</li>
+            <li><b>Trace</b> – wybierz do 32 repeaterów po kolei albo wklej trasę kodami (np. <span class="mono">c2c2,bebe,0c8b</span>); pakiet przejdzie trasą i wróci z SNR na każdym hopie. Wynik: czas pakietu w ms, odległości w km między hopami i suma, a na <b>mapie</b> odcinki w kolorze SNR z km.</li>
           </ul>
           <ul class="msi-list">
             <li><b>Widmo</b> – szum tła, ruch i zajętość eteru: wykres z 1 min, 10 min albo godziny i lista pakietów.</li>
@@ -204,7 +207,7 @@ $SPIS = [
           </ul>
         </div>
       </div>
-      <?= msi_shots(['narzedzia' => 'Narzędzia', 'discovery' => 'Discovery', 'trace' => 'Trace', 'widmo' => 'Widmo', 'obserwator' => 'Obserwator']) ?>
+      <?= msi_shots(['narzedzia' => 'Narzędzia', 'discovery' => 'Discovery', 'trace' => 'Trace', 'trace-mapa' => 'Trace na mapie', 'widmo' => 'Widmo', 'obserwator' => 'Obserwator']) ?>
     </div>
   </section>
 
@@ -216,16 +219,18 @@ $SPIS = [
         <h2>Zarządzanie repeaterem z telefonu</h2>
         <ol class="msi-steps">
           <li>Narzędzia → <b>Moje repeatery</b> → wyszukaj repeater wśród kontaktów i dodaj go.</li>
-          <li>Wpisz hasło – zapisze się w bezpiecznym magazynie telefonu (Keychain / Keystore).</li>
+          <li>Wpisz hasło – zapisze się w bezpiecznym magazynie telefonu (Keychain / Keystore). „Wyloguj” pozwala zalogować się innym hasłem (np. z gościa na admina).</li>
           <li>Po zalogowaniu: status, telemetria, sąsiedzi, filtr pakietów, advert, restart i konsola CLI.</li>
         </ol>
         <ul class="msi-list">
-          <li>Jako administrator: <b>zmiana nazwy</b>, <b>synchronizacja zegara</b> (ręczna albo automatyczna po zalogowaniu) i ostrzeżenie, gdy zegar repeatera różni się o ponad 3 minuty.</li>
+          <li>W statusie m.in. bateria z procentem, a dla administratora <b>zegar repeatera z datą</b> i <b>wersja firmware</b>.</li>
+          <li><b>Ustawienia</b> (administrator) – wszystkie ustawienia repeatera jak w oficjalnej aplikacji: nazwa, lokalizacja, właściciel, radio, moc, repeat, skoki floodu, wykrywanie pętli, adverty, hasła, regiony, oszczędzanie energii, GPS, odbiornik, tymczasowe radio, klucz prywatny, czyszczenie statystyk. Po wejściu czytane są tylko Podstawowe i Radio, pozostałe sekcje – po rozwinięciu. Ostatnie wartości zostają w telefonie, więc ekran otwiera się od razu.</li>
+          <li><b>Zegar</b> – synchronizacja z telefonem (ręczna albo automatyczna po zalogowaniu) i ostrzeżenie, gdy różni się o ponad 3 minuty. Gdy zegar jest <b>w przyszłości</b> – „Cofnij zegar”: restart repeatera z cofniętym zegarem, ponowne logowanie i synchronizacja.</li>
           <li>Status Twoich repeaterów odczytuje się raz na dobę albo na żądanie – można go dodać jako widżet na Pulpit.</li>
         </ul>
         <p class="msi-tip"><b>Funkcja testowa:</b> aktualizacja firmware repeatera przez Bluetooth – zobacz <a href="#testowe">Funkcje testowe</a>.</p>
       </div>
-      <?= msi_shots(['moje-repeatery' => 'Moje repeatery', 'repeater' => 'Repeater po zalogowaniu']) ?>
+      <?= msi_shots(['moje-repeatery' => 'Moje repeatery', 'repeater' => 'Repeater po zalogowaniu', 'repeater-ustawienia' => 'Ustawienia repeatera']) ?>
     </div>
   </section>
 
@@ -237,7 +242,7 @@ $SPIS = [
         <h2>Konsola radia i kopia konfiguracji</h2>
         <ul class="msi-list">
           <li><b>Konsola radia</b> – polecenia tekstowe do połączonego radia (firmware 1.18+), np. <span class="mono">ver</span>, <span class="mono">get radio</span>, <span class="mono">clock</span>. Konsola repeatera jest w Moich repeaterach.</li>
-          <li><b>Kopia konfiguracji</b> – zapis do pliku: kanały z kluczami, kontakty, parametry radia, region i ustawienia aplikacji. Przywracanie z pliku albo wklejonej treści, z ekranem potwierdzenia zmian.</li>
+          <li><b>Kopia konfiguracji</b> (Narzędzia → Moje urządzenia) – zapis do pliku: kanały z kluczami, kontakty, parametry radia, region i ustawienia aplikacji. W aplikacji na telefonie plik zapisujesz przez okno „Udostępnij” (iPhone: „Zachowaj w Plikach”, Android: Dysk lub Pobrane). Przywracanie z pliku albo wklejonej treści, z ekranem potwierdzenia zmian.</li>
         </ul>
         <p class="msi-tip">Kopia zawiera klucze kanałów prywatnych – traktuj plik jak hasło.</p>
       </div>
@@ -255,7 +260,8 @@ $SPIS = [
         <div class="msi-cols">
           <ul class="msi-list">
             <li><b>Aktualizacja repeatera przez Bluetooth</b> – Moje repeatery → repeater → „Aktualizuj firmware”. Dla płytek nRF52 z bootloaderem <b>OTAFIX</b>. Aplikacja sprawdza wszystko przed startem (administrator, płytka, bootloader, bateria), robi kopię ustawień, pobiera firmware SF6, wysyła z postępem i po restarcie sprawdza wersję. Przerwane wysyłanie można wznowić – wolniej. Bez OTAFIX aktualizacja jest zablokowana.</li>
-            <li><b>Prędkość wysyłania</b> – suwak od „wolno, pewnie” do „szybko”. Gdy wysyłanie się zrywa, aplikacja sama zwalnia.</li>
+            <li><b>Prędkość wysyłania</b> – suwak od „wolno, pewnie” do „szybko”. Gdy wysyłanie się zrywa, aplikacja sama zwalnia. Przy błędzie „Error 14” (stare parowanie) aplikacja mówi, jak zapomnieć płytkę w ustawieniach Bluetooth.</li>
+            <li><b>Firmware radia</b> – O radiu → „Firmware radia”: aktualizacja połączonego companiona nRF52 do companion SF6 przez Bluetooth. Przed wysyłką kopia radia (nazwa, radio, kanały, kontakty, klucz), po restarcie aplikacja łączy się sama i uzupełnia tylko to, czego brakuje.</li>
           </ul>
           <ul class="msi-list">
             <li><b>Wgraj firmware (USB)</b> – tylko Android, kabel OTG. Wybierz płytkę, pobierz firmware repeatera SF6 na telefon (potem działa bez internetu) i wgraj: nRF52 i ESP32, z opcją kasowania całej pamięci. Dla RP2040 i STM32 – zapis pliku z instrukcją.</li>
@@ -281,12 +287,12 @@ $SPIS = [
             <li><b>Zasięg LOS</b> – łączny zasięg 1–10 anten (repeatery albo dowolne punkty) z wkładem każdej, albo <b>Wspólny LOS</b>: część wspólna zasięgów, tryb „min. N z M”, zawężenie ramką, zapis zestawów.</li>
           </ul>
           <ul class="msi-list">
-            <li><b>Co tu słychać?</b> – które repeatery słyszano w wybranym miejscu (z pomiarów Mappera). Bez pomiarów: szacunek z terenu i propozycja, gdzie postawić repeater.</li>
+            <li><b>Sprawdź zasięg</b> – companion z anteną 2 m w wybranym miejscu (mapa, współrzędne albo Twoja pozycja): najbliższe możliwe repeatery z rzeźby terenu z oceną, odległością i tłumieniem, linie na mapie z km. Pod spodem pomiary Mappera z okolicy. Bez czystej LOS – propozycja miejsca na nowy repeater.</li>
             <li><b>Nowy repeater</b> – co widać z planowanego miejsca, ocena łączy do istniejących repeaterów, ile zmierzonych miejsc obejmie; <b>punkty pośrednie</b>, gdy miejsce nie widzi sieci.</li>
           </ul>
         </div>
       </div>
-      <?= msi_shots(['los' => 'LOS do repeatera', 'zasieg-los' => 'Zasięg LOS', 'co-tu-slychac' => 'Co tu słychać?', 'nowy-repeater' => 'Nowy repeater']) ?>
+      <?= msi_shots(['los' => 'LOS do repeatera', 'zasieg-los' => 'Zasięg LOS', 'co-tu-slychac' => 'Sprawdź zasięg', 'nowy-repeater' => 'Nowy repeater']) ?>
     </div>
   </section>
 
@@ -361,6 +367,7 @@ $SPIS = [
               <li>Widżety ekranu głównego i blokady.</li>
               <li>Powiadomienia z „Odpowiedz” i „Przeczytane”.</li>
               <li>Licznik nieprzeczytanych na ikonie.</li>
+              <li>Po powrocie w zasięg radia aplikacja w tle sama łączy się ponownie i pobiera wiadomości (nie zamykaj jej przesunięciem).</li>
             </ul>
           </div>
         </div>

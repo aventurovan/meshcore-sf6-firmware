@@ -192,7 +192,8 @@ try:
         def narz():
             tab('narzedzia'); shot('narzedzia')
             pg.click('[data-tool=discovery]'); W(400); pg.click('#discBtn'); W(4500); shot('discovery'); back()
-            pg.click('[data-tool=trace]'); W(400); pg.fill('#trSearch', 'Szyn'); W(300); pg.click('#trPick [data-add] >> nth=0'); W(200); pg.click('#trBtn'); W(3500); shot('trace'); back()
+            pg.click('[data-tool=trace]'); W(400); pg.fill('#trSearch', 'Szyn'); W(300); pg.click('#trPick [data-add] >> nth=0'); W(200); pg.click('#trBtn'); W(3500); shot('trace')
+            pg.click('#trView [data-trv=map]'); W(3500); shot('trace-mapa'); back()
             pg.click('[data-tool=widmo]'); W(5000); shot('widmo'); back()
             pg.click('[data-tool=obserwator]'); W(5000); shot('obserwator'); back()
         step('narzedzia', narz)
@@ -201,6 +202,10 @@ try:
             tab('narzedzia'); pg.click('[data-tool=repeatery]'); W(500)
             pg.fill('#rlSearch', 'Skrzy'); W(300); pg.click('#rlAdd [data-rp] >> nth=0'); W(400)
             pg.fill('#rpPass', 'admin'); pg.click('#rpLoginBtn'); W(6000); shot('repeater')
+            pg.evaluate("window.__rptCfg = true; window.__cliDelay = 80"); pg.click('[data-ra=set]'); W(600)
+            pg.wait_for_function("!document.querySelector('.rs-when.busy')", timeout=60000)
+            pg.click('[data-rso=fwd]'); W(400); pg.wait_for_function("!document.querySelector('.rs-when.busy')", timeout=60000); W(300)
+            shot('repeater-ustawienia'); back()
             back(); W(300); pg.fill('#rlSearch', ''); W(300); shot('moje-repeatery'); back()
         step('repeatery', repeatery)
 
