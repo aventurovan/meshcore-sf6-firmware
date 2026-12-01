@@ -109,7 +109,7 @@ $SPIS = [
         <h2>Wszystko o radiu na jednym ekranie</h2>
         <p>Pierwszy ekran po połączeniu w trybie zaawansowanym. Na górze kafelek <b>Radio i dzień</b> (nazwa, płytka i firmware, wschód i zachód słońca), niżej pierścienie: bateria, kontakty w radiu i węzły w zasięgu, kafelki i skróty.</p>
         <ul class="msi-list">
-          <li><b>Kafelki</b> (Dostosuj → Dodaj → Kafelki): Bateria (procent jak w MeshCore – liniowo 3,0–4,2 V – z oceną i napięciem), Połączenie (Bluetooth/WiFi, PIN; po rozłączeniu dotknięcie łączy), Radio (MHz, preset, SF, BW, CR, moc), GPS, Węzły, Czaty (2 ostatnie rozmowy) i <b>Akcje</b> – Advert, Discovery, Moje RPT i Lokalizacja z bieżącym stanem (kiedy wysłany advert, ile repeaterów w zasięgu, ile Twoich repeaterów jest offline, czy udostępniasz pozycję).</li>
+          <li><b>Kafelki</b> (Dostosuj → Dodaj → Kafelki): Bateria (procent wg kalibracji radia – domyślnie jak w MeshCore, liniowo 3,0–4,2 V – z oceną i napięciem), Połączenie (Bluetooth/WiFi, PIN; po rozłączeniu dotknięcie łączy), Radio (MHz, preset, SF, BW, CR, moc), GPS, Węzły, Czaty (2 ostatnie rozmowy) i <b>Akcje</b> – Advert, Discovery, Moje RPT i Lokalizacja z bieżącym stanem (kiedy wysłany advert, ile repeaterów w zasięgu, ile Twoich repeaterów jest offline, czy udostępniasz pozycję).</li>
           <li><b>Dostosuj</b> (ikona ołówka) – zmieniasz kolejność widżetów, dodajesz nowe (np. status Twoich repeaterów) i usuwasz zbędne. „Przywróć pulpit startowy” cofa zmiany.</li>
           <li><b>Dotknięcie pierścieni</b> otwiera stronę <b>„O radiu”</b>: bateria, szum tła, pakiety na minutę, zajętość eteru, czas pracy, odebrane i wysłane pakiety, szybkie akcje (Advert, Restart, Wyłącz) oraz zegar radia porównany z telefonem.</li>
           <li><b>Dotknięcie nazwy radia</b> otwiera ustawienia nazwy i radia.</li>
@@ -333,6 +333,7 @@ $SPIS = [
         <ul class="msi-list">
           <li><b>Nazwa i radio</b> – nazwa węzła, <b>preset SF6</b> albo własne parametry, moc, strojenie, hash ścieżki.</li>
           <li><b>Lokalizacja i telemetria</b>, <b>PIN Bluetooth</b>, strefa czasowa, <b>region</b> (zasięg floodu), restart i reset radia.</li>
+          <li><b>Kalibracja baterii</b> – jak liczyć procent z napięcia: MeshCore (liniowo 3,0–4,2 V), Li-ion, LiFePO4 albo własna tabela 100/80/60/40/20/0% → V („Wpisz obecne” wstawia odczyt radia). Osobno dla każdego radia; repeatery zawsze jak w MeshCore.</li>
           <li><b>WiFi radia</b> – połączenie przez WiFi (firmware 1.18+, płytki z WiFi) i ustawienia sieci radia z aplikacji.</li>
           <li><b>Wygląd</b> – szkło na tle Grafit, Morski albo z telefonu (zdjęcie, na Androidzie także tapeta), z przyciemnieniem.</li>
           <li><b>Połączenia</b> – zapamiętane radia, „Łącz przy uruchomieniu”, parowanie kolejnego radia (+), „Zapomnij radio”.</li>
