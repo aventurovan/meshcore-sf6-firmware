@@ -50,8 +50,43 @@ const isBtRole = () => !/rpt|repeater|usb|room/i.test(state.role || "");
 const doneMsg = () => "Gotowe. Urządzenie uruchamia się z nowym firmware." + (isBtRole() ? " " + PAIR_HINT : "");
 function setProgress(p) { $("flBar").style.width = Math.max(0, Math.min(100, p)) + "%"; }
 function setVersion(val, sub, base) {
+  const key = chgKey(val, base);
   $("flVer").innerHTML = `<div class="lbl">Wersja</div><div class="val mono">${esc(val)}</div>` +
-    (base ? `<div class="base">na bazie oficjalnego MeshCore <b>${esc(base)}</b></div>` : "") + `<div class="sub">${esc(sub)}</div>`;
+    (base ? `<div class="base">na bazie oficjalnego MeshCore <b>${esc(base)}</b></div>` : "") + `<div class="sub">${esc(sub)}</div>` +
+    (key ? `<button type="button" class="fl-chg-btn" id="flChgBtn">Co nowego w ${esc(key)} ›</button>` : "");
+  if (key) $("flChgBtn").onclick = () => openChanges(key);
+}
+
+// ---------- „Co nowego”: najważniejsze zmiany po polsku (assets/fw-zmiany.json, dopisywane przy każdym wydaniu) ----------
+let CHG = {};
+const chgLoad = fetch("/assets/fw-zmiany.json", { cache: "no-store" }).then(r => r.ok ? r.json() : {}).then(j => { CHG = j || {}; }).catch(() => {});
+function chgKey(...vals) {
+  for (const v of vals) {
+    const m = String(v || "").match(/(\d+\.\d+\.\d+)/);
+    if (m && CHG[m[1]]) return m[1];
+  }
+  return "";
+}
+function openChanges(key) {
+  let dlg = $("flChg");
+  if (!dlg) {
+    dlg = document.createElement("dialog");
+    dlg.id = "flChg"; dlg.className = "fl-chg";
+    document.body.appendChild(dlg);
+    dlg.addEventListener("click", e => { if (e.target === dlg || e.target.closest("[data-chg-close]")) dlg.close(); });
+  }
+  const versions = Object.keys(CHG).filter(k => /^\d/.test(k)).sort((a, b) => b.localeCompare(a, undefined, { numeric: true }));
+  const body = v => {
+    const z = CHG[v], d = z.data ? new Date(z.data).toLocaleDateString("pl-PL", { day: "numeric", month: "long", year: "numeric" }) : "";
+    return `<h3>MeshCore ${esc(v)}${d ? ` <small>${esc(d)}</small>` : ""}</h3>` +
+      (z.sekcje || []).map(sec => `<h4>${esc(sec.tytul)}</h4><ul>${sec.pkt.map(p => `<li>${p}</li>`).join("")}</ul>`).join("") +
+      (z.zrodlo ? `<p class="fl-chg-src">Pełna lista zmian (po angielsku): <a href="${esc(z.zrodlo)}" target="_blank" rel="noopener">GitHub MeshCore</a></p>` : "");
+  };
+  const older = versions.filter(v => v !== key);
+  dlg.innerHTML = `<div class="fl-chg-in"><div class="fl-chg-h"><b>Co nowego</b><button type="button" class="fl-chg-x" data-chg-close aria-label="Zamknij">×</button></div>
+    ${body(key)}
+    ${older.length ? `<h4 class="fl-chg-old">Wcześniejsze wersje</h4>` + older.map(v => `<details><summary>MeshCore ${esc(v)}</summary>${body(v)}</details>`).join("") : ""}</div>`;
+  dlg.showModal();
 }
 
 // ---------- przebieg wgrywania na stronie (nie tylko w dzienniku) ----------
@@ -223,6 +258,7 @@ async function loadManifest() {
     setVersion("brak", "lista niedostępna");
     return;
   }
+  await chgLoad;
   showVersion();
   renderRoles();
   if (OTAFIX_TEST) loadOtafix();

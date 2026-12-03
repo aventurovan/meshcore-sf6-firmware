@@ -1,0 +1,59 @@
+{
+  "_opis": "Najważniejsze zmiany w wersjach firmware, po polsku – dopisywane ręcznie przy każdym nowym wydaniu MeshCore (z listy zmian i commitów). Klucz: numer wersji oficjalnego MeshCore.",
+  "1.19.0": {
+    "data": "2026-12-03",
+    "zrodlo": "https://github.com/meshcore-dev/MeshCore/releases",
+    "sekcje": [
+      {
+        "tytul": "Najważniejsze",
+        "pkt": [
+          "Repeater: nowe <b>hasło tylko do odczytu</b> (<code>set ro.password</code>). Kto się nim zaloguje, widzi status i telemetrię, ale niczego nie zmieni. Hasła administratora, gościa i tylko do odczytu muszą być różne.",
+          "Repeater: <b>subskrypcja telemetrii</b> – aplikacja może poprosić repeater, żeby sam wysyłał odczyt baterii i temperatury, gdy zmienią się bardziej niż próg (sprawdza co minutę, subskrypcja do 1 h). Wymaga logowania hasłem tylko do odczytu albo administratora i regionu.",
+          "<b>Lokalizacja w advercie</b> jako osobne ustawienie (<code>advert.loc</code>): brak, z ustawień albo z GPS – zastępuje stare polecenie GPS do advertów.",
+          "Poprawione ponawianie potwierdzeń (ACK) wysyłanych floodem – mniej zgubionych potwierdzeń wiadomości prywatnych."
+        ]
+      },
+      {
+        "tytul": "GPS",
+        "pkt": [
+          "Nowe ustawienia GPS: okresowe włączanie (co ile sekund), limit czasu pierwszego fixu i „strażnik GPS” (odrzuca błędne pozycje i daty).",
+          "Współrzędne są ukrywane, dopóki GPS nie złapie pozycji – koniec z adwertami „0,0”.",
+          "Data i godzina z GPS są sprawdzane (NMEA i RAK12500), automatyczne wykrywanie prędkości modułu GPS.",
+          "Subskrypcja telemetrii może śledzić ruch (pozycję GPS) – dla trackerów i sensorów."
+        ]
+      },
+      {
+        "tytul": "Companion i ekran",
+        "pkt": [
+          "Własna nazwa Bluetooth ustawiana poleceniem.",
+          "Blokada joysticka podwójnym kliknięciem w menu, kompaktowy zegar z datą na małych ekranach (128×64), e-ink odświeżany raz na minutę.",
+          "ESP32: wykrywanie w sieci lokalnej przez mDNS (companion WiFi).",
+          "Poprawne zakończenie nazw kontaktów; wpisy administratorów nie są już nadpisywane, gdy lista ACL jest pełna."
+        ]
+      },
+      {
+        "tytul": "Nowe płytki",
+        "pkt": [
+          "Heltec MeshPocket V2, Heltec RC52, Waveshare ESP32-C3 Zero, Raspberry Pi Pico 2 (RP2350), LilyGo T3 STM32, Nucleo WL55JC.",
+          "RAK16000 (pomiar prądu INA219), SenseCAP T1000-E w trybie sensora, Wio Tracker L1 jako repeater z e-ink, ThinkNode M1 – GPS w companionie USB."
+        ]
+      },
+      {
+        "tytul": "Poprawki",
+        "pkt": [
+          "nRF52: naprawiona blokada układu kryptograficznego (CC310), która mogła zawiesić radio.",
+          "Naprawione przepełnienie bufora odpowiedzi CLI i długich list ustawień sensorów.",
+          "Heltec T096 – poprawka rejestru radia; ThinkNode M6 – start zegara RTC; Xiao ESP32-S3 Wio – port USB."
+        ]
+      },
+      {
+        "tytul": "W firmware SF6",
+        "pkt": [
+          "Zbudowane automatycznie z oficjalnego MeshCore 1.19.0 z ustawieniami sieci SF6 (preset SF6, wykrywanie pętli <code>minimal</code>).",
+          "Companion SF6: dalej z aktualizacją przez Bluetooth (OTA) dla płytek nRF52.",
+          "Nowe hasło tylko do odczytu ustawisz w <a href=\"/rpt/\">konfiguratorze RPT</a> (zakładka Dostęp) albo w aplikacji MeshSpeed."
+        ]
+      }
+    ]
+  }
+}
