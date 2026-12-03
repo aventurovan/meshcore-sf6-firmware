@@ -1,1366 +1,1549 @@
 {
  "type": "companion",
- "version": "v1.18.0",
- "upstream": "companion-v1.18.0",
- "built": "2026-11-11T13:41:59Z",
+ "version": "v1.19.0",
+ "upstream": "companion-v1.19.0",
+ "built": "2026-12-03T17:34:33Z",
  "targets": {
+  "DFRobot_LoRaWAN_ESP32S3_companion_radio_ble": {
+   "device": "DFRobot_LoRaWAN_ESP32S3",
+   "role": "companion_ble",
+   "files": {
+    "merged": "firmware/companion/v1.19.0/DFRobot_LoRaWAN_ESP32S3_companion_radio_ble-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/companion/v1.19.0/DFRobot_LoRaWAN_ESP32S3_companion_radio_ble-v1.19.0-sf6-a292187.bin"
+   }
+  },
   "Ebyte_EoRa-S3_companion_radio_ble": {
    "device": "Ebyte_EoRa-S3",
    "role": "companion_ble",
    "files": {
-    "merged": "firmware/companion/v1.18.0/Ebyte_EoRa-S3_companion_radio_ble-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/companion/v1.18.0/Ebyte_EoRa-S3_companion_radio_ble-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/companion/v1.19.0/Ebyte_EoRa-S3_companion_radio_ble-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/companion/v1.19.0/Ebyte_EoRa-S3_companion_radio_ble-v1.19.0-sf6-a292187.bin"
    }
   },
   "Ebyte_EoRa-S3_companion_radio_usb": {
    "device": "Ebyte_EoRa-S3",
    "role": "companion_usb",
    "files": {
-    "merged": "firmware/companion/v1.18.0/Ebyte_EoRa-S3_companion_radio_usb-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/companion/v1.18.0/Ebyte_EoRa-S3_companion_radio_usb-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/companion/v1.19.0/Ebyte_EoRa-S3_companion_radio_usb-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/companion/v1.19.0/Ebyte_EoRa-S3_companion_radio_usb-v1.19.0-sf6-a292187.bin"
    }
   },
   "GAT562_30S_Mesh_Kit_companion_radio_ble": {
    "device": "GAT562_30S_Mesh_Kit",
    "role": "companion_ble",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/GAT562_30S_Mesh_Kit_companion_radio_ble-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/GAT562_30S_Mesh_Kit_companion_radio_ble-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/GAT562_30S_Mesh_Kit_companion_radio_ble-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/GAT562_30S_Mesh_Kit_companion_radio_ble-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "81bdd8b6e3748d229b67a0cb2df4849a0221af204b9221cfb67353730f62aacf"
    }
   },
   "GAT562_30S_Mesh_Kit_companion_radio_usb": {
    "device": "GAT562_30S_Mesh_Kit",
    "role": "companion_usb",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/GAT562_30S_Mesh_Kit_companion_radio_usb-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/GAT562_30S_Mesh_Kit_companion_radio_usb-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/GAT562_30S_Mesh_Kit_companion_radio_usb-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/GAT562_30S_Mesh_Kit_companion_radio_usb-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "80c3afa0d07c9aad0e5635a5235788a1b44a11643ce0eb744edc74483a5da0ee"
    }
   },
   "GAT562_Mesh_Tracker_Pro_companion_radio_ble": {
    "device": "GAT562_Mesh_Tracker_Pro",
    "role": "companion_ble",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/GAT562_Mesh_Tracker_Pro_companion_radio_ble-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/GAT562_Mesh_Tracker_Pro_companion_radio_ble-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/GAT562_Mesh_Tracker_Pro_companion_radio_ble-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/GAT562_Mesh_Tracker_Pro_companion_radio_ble-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "2107fd090dbb901099e439608626540b25f2125cdaa59d4d7f1eebf54f0c24ba"
    }
   },
   "GAT562_Mesh_Tracker_Pro_companion_radio_usb": {
    "device": "GAT562_Mesh_Tracker_Pro",
    "role": "companion_usb",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/GAT562_Mesh_Tracker_Pro_companion_radio_usb-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/GAT562_Mesh_Tracker_Pro_companion_radio_usb-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/GAT562_Mesh_Tracker_Pro_companion_radio_usb-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/GAT562_Mesh_Tracker_Pro_companion_radio_usb-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "5e93aa6c1646e5b878c880df56c5fbbdbc9b0df2a9df64bb625ce32bd7b02d23"
    }
   },
   "GAT562_Mesh_Watch13_companion_radio_ble": {
    "device": "GAT562_Mesh_Watch13",
    "role": "companion_ble",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/GAT562_Mesh_Watch13_companion_radio_ble-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/GAT562_Mesh_Watch13_companion_radio_ble-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/GAT562_Mesh_Watch13_companion_radio_ble-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/GAT562_Mesh_Watch13_companion_radio_ble-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "e811edc8a9c75a7bc391a9f6ec9586281a3fa70fa7ba918babd89c50b833c075"
    }
   },
   "Heltec_E213_companion_radio_ble": {
    "device": "Heltec_E213",
    "role": "companion_ble",
    "files": {
-    "merged": "firmware/companion/v1.18.0/Heltec_E213_companion_radio_ble-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/companion/v1.18.0/Heltec_E213_companion_radio_ble-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/companion/v1.19.0/Heltec_E213_companion_radio_ble-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/companion/v1.19.0/Heltec_E213_companion_radio_ble-v1.19.0-sf6-a292187.bin"
    }
   },
   "Heltec_E213_companion_radio_usb": {
    "device": "Heltec_E213",
    "role": "companion_usb",
    "files": {
-    "merged": "firmware/companion/v1.18.0/Heltec_E213_companion_radio_usb-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/companion/v1.18.0/Heltec_E213_companion_radio_usb-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/companion/v1.19.0/Heltec_E213_companion_radio_usb-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/companion/v1.19.0/Heltec_E213_companion_radio_usb-v1.19.0-sf6-a292187.bin"
    }
   },
   "Heltec_WSL3_companion_radio_ble": {
    "device": "Heltec_WSL3",
    "role": "companion_ble",
    "files": {
-    "merged": "firmware/companion/v1.18.0/Heltec_WSL3_companion_radio_ble-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/companion/v1.18.0/Heltec_WSL3_companion_radio_ble-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/companion/v1.19.0/Heltec_WSL3_companion_radio_ble-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/companion/v1.19.0/Heltec_WSL3_companion_radio_ble-v1.19.0-sf6-a292187.bin"
    }
   },
   "Heltec_WSL3_companion_radio_usb": {
    "device": "Heltec_WSL3",
    "role": "companion_usb",
    "files": {
-    "merged": "firmware/companion/v1.18.0/Heltec_WSL3_companion_radio_usb-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/companion/v1.18.0/Heltec_WSL3_companion_radio_usb-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/companion/v1.19.0/Heltec_WSL3_companion_radio_usb-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/companion/v1.19.0/Heltec_WSL3_companion_radio_usb-v1.19.0-sf6-a292187.bin"
    }
   },
   "Heltec_Wireless_Paper_companion_radio_ble": {
    "device": "Heltec_Wireless_Paper",
    "role": "companion_ble",
    "files": {
-    "merged": "firmware/companion/v1.18.0/Heltec_Wireless_Paper_companion_radio_ble-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/companion/v1.18.0/Heltec_Wireless_Paper_companion_radio_ble-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/companion/v1.19.0/Heltec_Wireless_Paper_companion_radio_ble-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/companion/v1.19.0/Heltec_Wireless_Paper_companion_radio_ble-v1.19.0-sf6-a292187.bin"
    }
   },
   "Heltec_Wireless_Paper_companion_radio_usb": {
    "device": "Heltec_Wireless_Paper",
    "role": "companion_usb",
    "files": {
-    "merged": "firmware/companion/v1.18.0/Heltec_Wireless_Paper_companion_radio_usb-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/companion/v1.18.0/Heltec_Wireless_Paper_companion_radio_usb-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/companion/v1.19.0/Heltec_Wireless_Paper_companion_radio_usb-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/companion/v1.19.0/Heltec_Wireless_Paper_companion_radio_usb-v1.19.0-sf6-a292187.bin"
    }
   },
   "Heltec_Wireless_Tracker_companion_radio_ble": {
    "device": "Heltec_Wireless_Tracker",
    "role": "companion_ble",
    "files": {
-    "merged": "firmware/companion/v1.18.0/Heltec_Wireless_Tracker_companion_radio_ble-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/companion/v1.18.0/Heltec_Wireless_Tracker_companion_radio_ble-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/companion/v1.19.0/Heltec_Wireless_Tracker_companion_radio_ble-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/companion/v1.19.0/Heltec_Wireless_Tracker_companion_radio_ble-v1.19.0-sf6-a292187.bin"
    }
   },
   "Heltec_Wireless_Tracker_companion_radio_usb": {
    "device": "Heltec_Wireless_Tracker",
    "role": "companion_usb",
    "files": {
-    "merged": "firmware/companion/v1.18.0/Heltec_Wireless_Tracker_companion_radio_usb-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/companion/v1.18.0/Heltec_Wireless_Tracker_companion_radio_usb-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/companion/v1.19.0/Heltec_Wireless_Tracker_companion_radio_usb-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/companion/v1.19.0/Heltec_Wireless_Tracker_companion_radio_usb-v1.19.0-sf6-a292187.bin"
    }
   },
   "Heltec_ct62_companion_radio_ble": {
    "device": "Heltec_ct62",
    "role": "companion_ble",
    "files": {
-    "merged": "firmware/companion/v1.18.0/Heltec_ct62_companion_radio_ble-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/companion/v1.18.0/Heltec_ct62_companion_radio_ble-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/companion/v1.19.0/Heltec_ct62_companion_radio_ble-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/companion/v1.19.0/Heltec_ct62_companion_radio_ble-v1.19.0-sf6-a292187.bin"
    }
   },
   "Heltec_ct62_companion_radio_usb": {
    "device": "Heltec_ct62",
    "role": "companion_usb",
    "files": {
-    "merged": "firmware/companion/v1.18.0/Heltec_ct62_companion_radio_usb-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/companion/v1.18.0/Heltec_ct62_companion_radio_usb-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/companion/v1.19.0/Heltec_ct62_companion_radio_usb-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/companion/v1.19.0/Heltec_ct62_companion_radio_usb-v1.19.0-sf6-a292187.bin"
    }
   },
   "Heltec_t096_companion_radio_ble": {
    "device": "Heltec_t096",
    "role": "companion_ble",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/Heltec_t096_companion_radio_ble-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/Heltec_t096_companion_radio_ble-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/Heltec_t096_companion_radio_ble-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/Heltec_t096_companion_radio_ble-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "56864325fa7a8c941ab6a57452a073daf75f4fdda1a73d9826275f70fa485176"
    }
   },
   "Heltec_t096_companion_radio_usb": {
    "device": "Heltec_t096",
    "role": "companion_usb",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/Heltec_t096_companion_radio_usb-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/Heltec_t096_companion_radio_usb-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/Heltec_t096_companion_radio_usb-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/Heltec_t096_companion_radio_usb-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "b8782b5863ef4b81fd7d4cfdb4e03b555e3bcf69e2e1473943530fec65cc5b11"
    }
   },
   "Heltec_t114_companion_radio_ble": {
    "device": "Heltec_t114",
    "role": "companion_ble",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/Heltec_t114_companion_radio_ble-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/Heltec_t114_companion_radio_ble-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/Heltec_t114_companion_radio_ble-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/Heltec_t114_companion_radio_ble-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "d341182e409890552d995f1ff72020cfde7a776422834ca4a839640e73af9022"
    }
   },
   "Heltec_t114_companion_radio_usb": {
    "device": "Heltec_t114",
    "role": "companion_usb",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/Heltec_t114_companion_radio_usb-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/Heltec_t114_companion_radio_usb-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/Heltec_t114_companion_radio_usb-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/Heltec_t114_companion_radio_usb-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "0da5b0981b9c2feab689aa5bff8bb7845f0026212556a38952578b863a67f504"
    }
   },
   "Heltec_t114_without_display_companion_radio_ble": {
    "device": "Heltec_t114_without_display",
    "role": "companion_ble",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/Heltec_t114_without_display_companion_radio_ble-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/Heltec_t114_without_display_companion_radio_ble-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/Heltec_t114_without_display_companion_radio_ble-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/Heltec_t114_without_display_companion_radio_ble-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "e01d815b124501ac91446dc3ac0274f2f5811cc3432e3781302801caeb814a83"
    }
   },
   "Heltec_t114_without_display_companion_radio_usb": {
    "device": "Heltec_t114_without_display",
    "role": "companion_usb",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/Heltec_t114_without_display_companion_radio_usb-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/Heltec_t114_without_display_companion_radio_usb-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/Heltec_t114_without_display_companion_radio_usb-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/Heltec_t114_without_display_companion_radio_usb-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "57d986f2f762a5bdab4b694ecb3fcef9f3126f252f69a58fa6aa326baa60d0d9"
    }
   },
   "Heltec_t1_companion_radio_ble": {
    "device": "Heltec_t1",
    "role": "companion_ble",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/Heltec_t1_companion_radio_ble-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/Heltec_t1_companion_radio_ble-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/Heltec_t1_companion_radio_ble-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/Heltec_t1_companion_radio_ble-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "2837bf031b3ceb37af120373577aa810be5c446b402c022ace68b25765ba889a"
    }
   },
   "Heltec_t1_companion_radio_usb": {
    "device": "Heltec_t1",
    "role": "companion_usb",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/Heltec_t1_companion_radio_usb-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/Heltec_t1_companion_radio_usb-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/Heltec_t1_companion_radio_usb-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/Heltec_t1_companion_radio_usb-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "43a310c1e5f4d4a3b348b3b971515d5e20cce50e3590d25b7f69999d272681f3"
    }
   },
   "Heltec_tower_v2_companion_radio_ble": {
    "device": "Heltec_tower_v2",
    "role": "companion_ble",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/Heltec_tower_v2_companion_radio_ble-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/Heltec_tower_v2_companion_radio_ble-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/Heltec_tower_v2_companion_radio_ble-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/Heltec_tower_v2_companion_radio_ble-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "d4cde785ed930bc9b8b847be1f085f7eee72923a29ecd959604656d3669a33c9"
    }
   },
   "Heltec_tower_v2_companion_radio_usb": {
    "device": "Heltec_tower_v2",
    "role": "companion_usb",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/Heltec_tower_v2_companion_radio_usb-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/Heltec_tower_v2_companion_radio_usb-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/Heltec_tower_v2_companion_radio_usb-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/Heltec_tower_v2_companion_radio_usb-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "3dcaac6b8e514091fe66e8589b9d029773ee847e178963469ba59b2f686231b1"
    }
   },
   "Heltec_v2_companion_radio_ble": {
    "device": "Heltec_v2",
    "role": "companion_ble",
    "files": {
-    "merged": "firmware/companion/v1.18.0/Heltec_v2_companion_radio_ble-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/companion/v1.18.0/Heltec_v2_companion_radio_ble-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/companion/v1.19.0/Heltec_v2_companion_radio_ble-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/companion/v1.19.0/Heltec_v2_companion_radio_ble-v1.19.0-sf6-a292187.bin"
    }
   },
   "Heltec_v2_companion_radio_usb": {
    "device": "Heltec_v2",
    "role": "companion_usb",
    "files": {
-    "merged": "firmware/companion/v1.18.0/Heltec_v2_companion_radio_usb-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/companion/v1.18.0/Heltec_v2_companion_radio_usb-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/companion/v1.19.0/Heltec_v2_companion_radio_usb-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/companion/v1.19.0/Heltec_v2_companion_radio_usb-v1.19.0-sf6-a292187.bin"
    }
   },
   "Heltec_v3_companion_radio_ble": {
    "device": "Heltec_v3",
    "role": "companion_ble",
    "files": {
-    "merged": "firmware/companion/v1.18.0/Heltec_v3_companion_radio_ble-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/companion/v1.18.0/Heltec_v3_companion_radio_ble-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/companion/v1.19.0/Heltec_v3_companion_radio_ble-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/companion/v1.19.0/Heltec_v3_companion_radio_ble-v1.19.0-sf6-a292187.bin"
    }
   },
   "Heltec_v3_companion_radio_usb": {
    "device": "Heltec_v3",
    "role": "companion_usb",
    "files": {
-    "merged": "firmware/companion/v1.18.0/Heltec_v3_companion_radio_usb-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/companion/v1.18.0/Heltec_v3_companion_radio_usb-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/companion/v1.19.0/Heltec_v3_companion_radio_usb-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/companion/v1.19.0/Heltec_v3_companion_radio_usb-v1.19.0-sf6-a292187.bin"
    }
   },
   "KeepteenLT1_companion_radio_ble": {
    "device": "KeepteenLT1",
    "role": "companion_ble",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/KeepteenLT1_companion_radio_ble-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/KeepteenLT1_companion_radio_ble-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/KeepteenLT1_companion_radio_ble-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/KeepteenLT1_companion_radio_ble-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "348ea88211678c887a7668e48dd61bf9b8804281c87681592e89c8e0b11a8155"
    }
   },
   "KeepteenLT1_companion_radio_usb": {
    "device": "KeepteenLT1",
    "role": "companion_usb",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/KeepteenLT1_companion_radio_usb-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/KeepteenLT1_companion_radio_usb-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/KeepteenLT1_companion_radio_usb-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/KeepteenLT1_companion_radio_usb-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "c5bafa61b1ad04824b5950f04c85f00935c484528d95e17aa179856db359c2e0"
    }
   },
   "LilyGo_T-Echo-Lite_companion_radio_ble": {
    "device": "LilyGo_T-Echo-Lite",
    "role": "companion_ble",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/LilyGo_T-Echo-Lite_companion_radio_ble-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/LilyGo_T-Echo-Lite_companion_radio_ble-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/LilyGo_T-Echo-Lite_companion_radio_ble-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/LilyGo_T-Echo-Lite_companion_radio_ble-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "8234b1cbef2a0f43dfcc99de360f0f768db6eb8914def2ad191314d482fbf256"
    }
   },
   "LilyGo_T-Echo-Lite_companion_radio_usb": {
    "device": "LilyGo_T-Echo-Lite",
    "role": "companion_usb",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/LilyGo_T-Echo-Lite_companion_radio_usb-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/LilyGo_T-Echo-Lite_companion_radio_usb-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/LilyGo_T-Echo-Lite_companion_radio_usb-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/LilyGo_T-Echo-Lite_companion_radio_usb-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "26c22fcd3d1d759af73d27cf01665e10c8b0dd2683f7357ff21b6146ade61e0c"
    }
   },
   "LilyGo_T-Echo-Lite_non_shell_companion_radio_ble": {
    "device": "LilyGo_T-Echo-Lite_non_shell",
    "role": "companion_ble",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/LilyGo_T-Echo-Lite_non_shell_companion_radio_ble-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/LilyGo_T-Echo-Lite_non_shell_companion_radio_ble-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/LilyGo_T-Echo-Lite_non_shell_companion_radio_ble-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/LilyGo_T-Echo-Lite_non_shell_companion_radio_ble-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "e5c33509907dd4c8588bbf9673386a7c48c4607b25b603eb234c089265710762"
    }
   },
   "LilyGo_T-Echo-Lite_non_shell_companion_radio_usb": {
    "device": "LilyGo_T-Echo-Lite_non_shell",
    "role": "companion_usb",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/LilyGo_T-Echo-Lite_non_shell_companion_radio_usb-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/LilyGo_T-Echo-Lite_non_shell_companion_radio_usb-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/LilyGo_T-Echo-Lite_non_shell_companion_radio_usb-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/LilyGo_T-Echo-Lite_non_shell_companion_radio_usb-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "506e7975ad5cdd572929f4bd8b97708935cadd104b2ceafc786a87473906d3e2"
    }
   },
   "LilyGo_T-Echo_Card_companion_radio_ble": {
    "device": "LilyGo_T-Echo_Card",
    "role": "companion_ble",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/LilyGo_T-Echo_Card_companion_radio_ble-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/LilyGo_T-Echo_Card_companion_radio_ble-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/LilyGo_T-Echo_Card_companion_radio_ble-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/LilyGo_T-Echo_Card_companion_radio_ble-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "ceba6ae09e2656f3dbd9c81cabe374e9d8326f0caad321afee2679da79db018f"
    }
   },
   "LilyGo_T-Echo_Card_companion_radio_usb": {
    "device": "LilyGo_T-Echo_Card",
    "role": "companion_usb",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/LilyGo_T-Echo_Card_companion_radio_usb-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/LilyGo_T-Echo_Card_companion_radio_usb-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/LilyGo_T-Echo_Card_companion_radio_usb-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/LilyGo_T-Echo_Card_companion_radio_usb-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "f69a67d0995730101e2d07a01334fd4446e30eb8465bc54454c30d2c6dca9cef"
    }
   },
   "LilyGo_T-Echo_companion_radio_ble": {
    "device": "LilyGo_T-Echo",
    "role": "companion_ble",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/LilyGo_T-Echo_companion_radio_ble-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/LilyGo_T-Echo_companion_radio_ble-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/LilyGo_T-Echo_companion_radio_ble-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/LilyGo_T-Echo_companion_radio_ble-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "133a587be5c44225159b360162a30ba30ace4f79e0d6cc991e5765c64631e900"
    }
   },
   "LilyGo_T-Echo_companion_radio_usb": {
    "device": "LilyGo_T-Echo",
    "role": "companion_usb",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/LilyGo_T-Echo_companion_radio_usb-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/LilyGo_T-Echo_companion_radio_usb-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/LilyGo_T-Echo_companion_radio_usb-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/LilyGo_T-Echo_companion_radio_usb-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "34479ae4f12fbe0fd8c251598f551c68cfcff7e94614f6ba0d4fc21379cf65f4"
    }
   },
   "LilyGo_T3S3_sx1262_companion_radio_ble": {
    "device": "LilyGo_T3S3_sx1262",
    "role": "companion_ble",
    "files": {
-    "merged": "firmware/companion/v1.18.0/LilyGo_T3S3_sx1262_companion_radio_ble-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/companion/v1.18.0/LilyGo_T3S3_sx1262_companion_radio_ble-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/companion/v1.19.0/LilyGo_T3S3_sx1262_companion_radio_ble-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/companion/v1.19.0/LilyGo_T3S3_sx1262_companion_radio_ble-v1.19.0-sf6-a292187.bin"
    }
   },
   "LilyGo_T3S3_sx1262_companion_radio_usb": {
    "device": "LilyGo_T3S3_sx1262",
    "role": "companion_usb",
    "files": {
-    "merged": "firmware/companion/v1.18.0/LilyGo_T3S3_sx1262_companion_radio_usb-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/companion/v1.18.0/LilyGo_T3S3_sx1262_companion_radio_usb-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/companion/v1.19.0/LilyGo_T3S3_sx1262_companion_radio_usb-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/companion/v1.19.0/LilyGo_T3S3_sx1262_companion_radio_usb-v1.19.0-sf6-a292187.bin"
    }
   },
   "LilyGo_T3S3_sx1276_companion_radio_ble": {
    "device": "LilyGo_T3S3_sx1276",
    "role": "companion_ble",
    "files": {
-    "merged": "firmware/companion/v1.18.0/LilyGo_T3S3_sx1276_companion_radio_ble-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/companion/v1.18.0/LilyGo_T3S3_sx1276_companion_radio_ble-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/companion/v1.19.0/LilyGo_T3S3_sx1276_companion_radio_ble-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/companion/v1.19.0/LilyGo_T3S3_sx1276_companion_radio_ble-v1.19.0-sf6-a292187.bin"
    }
   },
   "LilyGo_T3S3_sx1276_companion_radio_usb": {
    "device": "LilyGo_T3S3_sx1276",
    "role": "companion_usb",
    "files": {
-    "merged": "firmware/companion/v1.18.0/LilyGo_T3S3_sx1276_companion_radio_usb-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/companion/v1.18.0/LilyGo_T3S3_sx1276_companion_radio_usb-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/companion/v1.19.0/LilyGo_T3S3_sx1276_companion_radio_usb-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/companion/v1.19.0/LilyGo_T3S3_sx1276_companion_radio_usb-v1.19.0-sf6-a292187.bin"
+   }
+  },
+  "LilyGo_T3_STM32_companion_radio_usb": {
+   "device": "LilyGo_T3_STM32",
+   "role": "companion_usb",
+   "files": {
+    "bin": "firmware/companion/v1.19.0/LilyGo_T3_STM32_companion_radio_usb-v1.19.0-sf6-a292187.bin",
+    "hex": "firmware/companion/v1.19.0/LilyGo_T3_STM32_companion_radio_usb-v1.19.0-sf6-a292187.hex"
    }
   },
   "LilyGo_TBeam_1W_companion_radio_ble": {
    "device": "LilyGo_TBeam_1W",
    "role": "companion_ble",
    "files": {
-    "merged": "firmware/companion/v1.18.0/LilyGo_TBeam_1W_companion_radio_ble-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/companion/v1.18.0/LilyGo_TBeam_1W_companion_radio_ble-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/companion/v1.19.0/LilyGo_TBeam_1W_companion_radio_ble-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/companion/v1.19.0/LilyGo_TBeam_1W_companion_radio_ble-v1.19.0-sf6-a292187.bin"
    }
   },
   "LilyGo_TBeam_1W_companion_radio_usb": {
    "device": "LilyGo_TBeam_1W",
    "role": "companion_usb",
    "files": {
-    "merged": "firmware/companion/v1.18.0/LilyGo_TBeam_1W_companion_radio_usb-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/companion/v1.18.0/LilyGo_TBeam_1W_companion_radio_usb-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/companion/v1.19.0/LilyGo_TBeam_1W_companion_radio_usb-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/companion/v1.19.0/LilyGo_TBeam_1W_companion_radio_usb-v1.19.0-sf6-a292187.bin"
    }
   },
   "LilyGo_TDeck_companion_radio_ble": {
    "device": "LilyGo_TDeck",
    "role": "companion_ble",
    "files": {
-    "merged": "firmware/companion/v1.18.0/LilyGo_TDeck_companion_radio_ble-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/companion/v1.18.0/LilyGo_TDeck_companion_radio_ble-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/companion/v1.19.0/LilyGo_TDeck_companion_radio_ble-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/companion/v1.19.0/LilyGo_TDeck_companion_radio_ble-v1.19.0-sf6-a292187.bin"
    }
   },
   "LilyGo_TDeck_companion_radio_usb": {
    "device": "LilyGo_TDeck",
    "role": "companion_usb",
    "files": {
-    "merged": "firmware/companion/v1.18.0/LilyGo_TDeck_companion_radio_usb-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/companion/v1.18.0/LilyGo_TDeck_companion_radio_usb-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/companion/v1.19.0/LilyGo_TDeck_companion_radio_usb-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/companion/v1.19.0/LilyGo_TDeck_companion_radio_usb-v1.19.0-sf6-a292187.bin"
    }
   },
   "LilyGo_TETH_Elite_sx1262_companion_radio_ble": {
    "device": "LilyGo_TETH_Elite_sx1262",
    "role": "companion_ble",
    "files": {
-    "merged": "firmware/companion/v1.18.0/LilyGo_TETH_Elite_sx1262_companion_radio_ble-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/companion/v1.18.0/LilyGo_TETH_Elite_sx1262_companion_radio_ble-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/companion/v1.19.0/LilyGo_TETH_Elite_sx1262_companion_radio_ble-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/companion/v1.19.0/LilyGo_TETH_Elite_sx1262_companion_radio_ble-v1.19.0-sf6-a292187.bin"
    }
   },
   "LilyGo_TETH_Elite_sx1262_companion_radio_usb": {
    "device": "LilyGo_TETH_Elite_sx1262",
    "role": "companion_usb",
    "files": {
-    "merged": "firmware/companion/v1.18.0/LilyGo_TETH_Elite_sx1262_companion_radio_usb-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/companion/v1.18.0/LilyGo_TETH_Elite_sx1262_companion_radio_usb-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/companion/v1.19.0/LilyGo_TETH_Elite_sx1262_companion_radio_usb-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/companion/v1.19.0/LilyGo_TETH_Elite_sx1262_companion_radio_usb-v1.19.0-sf6-a292187.bin"
    }
   },
   "LilyGo_TLora_V2_1_1_6_companion_radio_ble": {
    "device": "LilyGo_TLora_V2_1_1_6",
    "role": "companion_ble",
    "files": {
-    "merged": "firmware/companion/v1.18.0/LilyGo_TLora_V2_1_1_6_companion_radio_ble-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/companion/v1.18.0/LilyGo_TLora_V2_1_1_6_companion_radio_ble-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/companion/v1.19.0/LilyGo_TLora_V2_1_1_6_companion_radio_ble-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/companion/v1.19.0/LilyGo_TLora_V2_1_1_6_companion_radio_ble-v1.19.0-sf6-a292187.bin"
    }
   },
   "LilyGo_TLora_V2_1_1_6_companion_radio_usb": {
    "device": "LilyGo_TLora_V2_1_1_6",
    "role": "companion_usb",
    "files": {
-    "merged": "firmware/companion/v1.18.0/LilyGo_TLora_V2_1_1_6_companion_radio_usb-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/companion/v1.18.0/LilyGo_TLora_V2_1_1_6_companion_radio_usb-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/companion/v1.19.0/LilyGo_TLora_V2_1_1_6_companion_radio_usb-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/companion/v1.19.0/LilyGo_TLora_V2_1_1_6_companion_radio_usb-v1.19.0-sf6-a292187.bin"
    }
   },
   "LilyGo_T_Impulse_Plus_companion_radio_ble": {
    "device": "LilyGo_T_Impulse_Plus",
    "role": "companion_ble",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/LilyGo_T_Impulse_Plus_companion_radio_ble-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/LilyGo_T_Impulse_Plus_companion_radio_ble-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/LilyGo_T_Impulse_Plus_companion_radio_ble-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/LilyGo_T_Impulse_Plus_companion_radio_ble-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "c833c7d0666dbbf4599d629b754128ef90c6995cb795fa8be02d38482c06fa04"
    }
   },
   "M5Stack_Unit_C6L_companion_radio_ble": {
    "device": "M5Stack_Unit_C6L",
    "role": "companion_ble",
    "files": {
-    "merged": "firmware/companion/v1.18.0/M5Stack_Unit_C6L_companion_radio_ble-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/companion/v1.18.0/M5Stack_Unit_C6L_companion_radio_ble-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/companion/v1.19.0/M5Stack_Unit_C6L_companion_radio_ble-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/companion/v1.19.0/M5Stack_Unit_C6L_companion_radio_ble-v1.19.0-sf6-a292187.bin"
    }
   },
   "M5Stack_Unit_C6L_companion_radio_usb": {
    "device": "M5Stack_Unit_C6L",
    "role": "companion_usb",
    "files": {
-    "merged": "firmware/companion/v1.18.0/M5Stack_Unit_C6L_companion_radio_usb-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/companion/v1.18.0/M5Stack_Unit_C6L_companion_radio_usb-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/companion/v1.19.0/M5Stack_Unit_C6L_companion_radio_usb-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/companion/v1.19.0/M5Stack_Unit_C6L_companion_radio_usb-v1.19.0-sf6-a292187.bin"
    }
   },
   "MeshTracker_X1_companion_radio_ble": {
    "device": "MeshTracker_X1",
    "role": "companion_ble",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/MeshTracker_X1_companion_radio_ble-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/MeshTracker_X1_companion_radio_ble-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/MeshTracker_X1_companion_radio_ble-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/MeshTracker_X1_companion_radio_ble-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "d0a5ab68a3fa729d527edd6e17f901367929876e5153c8a87b2408257b0753f2"
    }
   },
   "MeshTracker_X1_companion_radio_usb": {
    "device": "MeshTracker_X1",
    "role": "companion_usb",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/MeshTracker_X1_companion_radio_usb-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/MeshTracker_X1_companion_radio_usb-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/MeshTracker_X1_companion_radio_usb-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/MeshTracker_X1_companion_radio_usb-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "baf30cbc5cff8abf5160db2241d4937415723a0aaa993be9fce4b72bdbee2429"
    }
   },
   "Mesh_pocket_companion_radio_ble": {
    "device": "Mesh_pocket",
    "role": "companion_ble",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/Mesh_pocket_companion_radio_ble-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/Mesh_pocket_companion_radio_ble-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/Mesh_pocket_companion_radio_ble-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/Mesh_pocket_companion_radio_ble-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "b462a5bf54462119580468153636aa4105b3d010d87b0830c86cd34393ef4cf6"
    }
   },
   "Mesh_pocket_companion_radio_usb": {
    "device": "Mesh_pocket",
    "role": "companion_usb",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/Mesh_pocket_companion_radio_usb-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/Mesh_pocket_companion_radio_usb-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/Mesh_pocket_companion_radio_usb-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/Mesh_pocket_companion_radio_usb-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "507b6920edea1abd65f59b7fbd1c58daf43eaf2623825a4c06f8a63dbad9d1f6"
    }
   },
   "Meshadventurer_sx1262_companion_radio_ble": {
    "device": "Meshadventurer_sx1262",
    "role": "companion_ble",
    "files": {
-    "merged": "firmware/companion/v1.18.0/Meshadventurer_sx1262_companion_radio_ble-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/companion/v1.18.0/Meshadventurer_sx1262_companion_radio_ble-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/companion/v1.19.0/Meshadventurer_sx1262_companion_radio_ble-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/companion/v1.19.0/Meshadventurer_sx1262_companion_radio_ble-v1.19.0-sf6-a292187.bin"
    }
   },
   "Meshadventurer_sx1262_companion_radio_usb": {
    "device": "Meshadventurer_sx1262",
    "role": "companion_usb",
    "files": {
-    "merged": "firmware/companion/v1.18.0/Meshadventurer_sx1262_companion_radio_usb-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/companion/v1.18.0/Meshadventurer_sx1262_companion_radio_usb-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/companion/v1.19.0/Meshadventurer_sx1262_companion_radio_usb-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/companion/v1.19.0/Meshadventurer_sx1262_companion_radio_usb-v1.19.0-sf6-a292187.bin"
    }
   },
   "Meshadventurer_sx1268_companion_radio_ble": {
    "device": "Meshadventurer_sx1268",
    "role": "companion_ble",
    "files": {
-    "merged": "firmware/companion/v1.18.0/Meshadventurer_sx1268_companion_radio_ble-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/companion/v1.18.0/Meshadventurer_sx1268_companion_radio_ble-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/companion/v1.19.0/Meshadventurer_sx1268_companion_radio_ble-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/companion/v1.19.0/Meshadventurer_sx1268_companion_radio_ble-v1.19.0-sf6-a292187.bin"
    }
   },
   "Meshadventurer_sx1268_companion_radio_usb": {
    "device": "Meshadventurer_sx1268",
    "role": "companion_usb",
    "files": {
-    "merged": "firmware/companion/v1.18.0/Meshadventurer_sx1268_companion_radio_usb-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/companion/v1.18.0/Meshadventurer_sx1268_companion_radio_usb-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/companion/v1.19.0/Meshadventurer_sx1268_companion_radio_usb-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/companion/v1.19.0/Meshadventurer_sx1268_companion_radio_usb-v1.19.0-sf6-a292187.bin"
    }
   },
   "Meshtiny_companion_radio_ble": {
    "device": "Meshtiny",
    "role": "companion_ble",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/Meshtiny_companion_radio_ble-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/Meshtiny_companion_radio_ble-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/Meshtiny_companion_radio_ble-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/Meshtiny_companion_radio_ble-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "dba5de695afad90dbf5c66d04c36c967f2d0eb2f3fe7adf8054ea1d1b5f33fd5"
    }
   },
   "Meshtiny_companion_radio_usb": {
    "device": "Meshtiny",
    "role": "companion_usb",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/Meshtiny_companion_radio_usb-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/Meshtiny_companion_radio_usb-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/Meshtiny_companion_radio_usb-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/Meshtiny_companion_radio_usb-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "252ad2a08454d8fc42adef4d0f07e8d64f13f458ea28485133eb64e3fff417ce"
    }
   },
   "Minewsemi_me25ls01_companion_radio_ble": {
    "device": "Minewsemi_me25ls01",
    "role": "companion_ble",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/Minewsemi_me25ls01_companion_radio_ble-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/Minewsemi_me25ls01_companion_radio_ble-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/Minewsemi_me25ls01_companion_radio_ble-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/Minewsemi_me25ls01_companion_radio_ble-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "0e6164bdb71630de7176b00cf7eab0593a98c9f815ca9f0ccb74b0fdfed4b7bf"
    }
   },
   "Minewsemi_me25ls01_companion_radio_usb": {
    "device": "Minewsemi_me25ls01",
    "role": "companion_usb",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/Minewsemi_me25ls01_companion_radio_usb-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/Minewsemi_me25ls01_companion_radio_usb-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/Minewsemi_me25ls01_companion_radio_usb-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/Minewsemi_me25ls01_companion_radio_usb-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "e5a7f0a38574c2cf989590336bb1f94efb9c49997ad77ebab5085a5757e79397"
    }
   },
   "Nano_G2_Ultra_companion_radio_ble": {
    "device": "Nano_G2_Ultra",
    "role": "companion_ble",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/Nano_G2_Ultra_companion_radio_ble-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/Nano_G2_Ultra_companion_radio_ble-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/Nano_G2_Ultra_companion_radio_ble-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/Nano_G2_Ultra_companion_radio_ble-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "5a88edc5c3bcb474d3cda7510143f7fefcf171ca46bb94f8748dee851582bdd1"
    }
   },
   "Nano_G2_Ultra_companion_radio_usb": {
    "device": "Nano_G2_Ultra",
    "role": "companion_usb",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/Nano_G2_Ultra_companion_radio_usb-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/Nano_G2_Ultra_companion_radio_usb-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/Nano_G2_Ultra_companion_radio_usb-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/Nano_G2_Ultra_companion_radio_usb-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "55d9ab7d331480c9d00bd3e68fbb2268c957f514a022d3e4c7cd34f9123f3b3e"
+   }
+  },
+  "Pico2W_companion_radio_ble": {
+   "device": "Pico2W",
+   "role": "companion_ble",
+   "files": {
+    "bin": "firmware/companion/v1.19.0/Pico2W_companion_radio_ble-v1.19.0-sf6-a292187.bin",
+    "uf2": "firmware/companion/v1.19.0/Pico2W_companion_radio_ble-v1.19.0-sf6-a292187.uf2"
+   }
+  },
+  "Pico2W_companion_radio_usb": {
+   "device": "Pico2W",
+   "role": "companion_usb",
+   "files": {
+    "bin": "firmware/companion/v1.19.0/Pico2W_companion_radio_usb-v1.19.0-sf6-a292187.bin",
+    "uf2": "firmware/companion/v1.19.0/Pico2W_companion_radio_usb-v1.19.0-sf6-a292187.uf2"
    }
   },
   "PicoW_companion_radio_ble": {
    "device": "PicoW",
    "role": "companion_ble",
    "files": {
-    "bin": "firmware/companion/v1.18.0/PicoW_companion_radio_ble-v1.18.0-sf6-81dbae5.bin",
-    "uf2": "firmware/companion/v1.18.0/PicoW_companion_radio_ble-v1.18.0-sf6-81dbae5.uf2"
+    "bin": "firmware/companion/v1.19.0/PicoW_companion_radio_ble-v1.19.0-sf6-a292187.bin",
+    "uf2": "firmware/companion/v1.19.0/PicoW_companion_radio_ble-v1.19.0-sf6-a292187.uf2"
    }
   },
   "PicoW_companion_radio_usb": {
    "device": "PicoW",
    "role": "companion_usb",
    "files": {
-    "bin": "firmware/companion/v1.18.0/PicoW_companion_radio_usb-v1.18.0-sf6-81dbae5.bin",
-    "uf2": "firmware/companion/v1.18.0/PicoW_companion_radio_usb-v1.18.0-sf6-81dbae5.uf2"
+    "bin": "firmware/companion/v1.19.0/PicoW_companion_radio_usb-v1.19.0-sf6-a292187.bin",
+    "uf2": "firmware/companion/v1.19.0/PicoW_companion_radio_usb-v1.19.0-sf6-a292187.uf2"
    }
   },
   "ProMicro_companion_radio_ble": {
    "device": "ProMicro",
    "role": "companion_ble",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/ProMicro_companion_radio_ble-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/ProMicro_companion_radio_ble-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/ProMicro_companion_radio_ble-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/ProMicro_companion_radio_ble-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "05a9557fcc0d5d48665f42bce883722007334350c708f53c6236c1f66d0fbb1d"
    }
   },
   "ProMicro_companion_radio_usb": {
    "device": "ProMicro",
    "role": "companion_usb",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/ProMicro_companion_radio_usb-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/ProMicro_companion_radio_usb-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/ProMicro_companion_radio_usb-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/ProMicro_companion_radio_usb-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "ad79a50ef1124d189e92f6ad8473343be80fedb2fbb2df80cec17b60aa4cfa0c"
    }
   },
   "R1Neo_companion_radio_ble": {
    "device": "R1Neo",
    "role": "companion_ble",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/R1Neo_companion_radio_ble-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/R1Neo_companion_radio_ble-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/R1Neo_companion_radio_ble-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/R1Neo_companion_radio_ble-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "c618be5e67b30b8c9554b0636bef3b6541cdc796328830759735ab88a4fbf0d6"
    }
   },
   "R1Neo_companion_radio_usb": {
    "device": "R1Neo",
    "role": "companion_usb",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/R1Neo_companion_radio_usb-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/R1Neo_companion_radio_usb-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/R1Neo_companion_radio_usb-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/R1Neo_companion_radio_usb-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "18aee0c8aa94f1a86ef924766eb4cb362b31a95608abb3336079c56dfad77800"
    }
   },
   "RAK_11310_companion_radio_usb": {
    "device": "RAK_11310",
    "role": "companion_usb",
    "files": {
-    "bin": "firmware/companion/v1.18.0/RAK_11310_companion_radio_usb-v1.18.0-sf6-81dbae5.bin",
-    "uf2": "firmware/companion/v1.18.0/RAK_11310_companion_radio_usb-v1.18.0-sf6-81dbae5.uf2"
+    "bin": "firmware/companion/v1.19.0/RAK_11310_companion_radio_usb-v1.19.0-sf6-a292187.bin",
+    "uf2": "firmware/companion/v1.19.0/RAK_11310_companion_radio_usb-v1.19.0-sf6-a292187.uf2"
    }
   },
   "RAK_3112_companion_radio_ble": {
    "device": "RAK_3112",
    "role": "companion_ble",
    "files": {
-    "merged": "firmware/companion/v1.18.0/RAK_3112_companion_radio_ble-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/companion/v1.18.0/RAK_3112_companion_radio_ble-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/companion/v1.19.0/RAK_3112_companion_radio_ble-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/companion/v1.19.0/RAK_3112_companion_radio_ble-v1.19.0-sf6-a292187.bin"
    }
   },
   "RAK_3112_companion_radio_usb": {
    "device": "RAK_3112",
    "role": "companion_usb",
    "files": {
-    "merged": "firmware/companion/v1.18.0/RAK_3112_companion_radio_usb-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/companion/v1.18.0/RAK_3112_companion_radio_usb-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/companion/v1.19.0/RAK_3112_companion_radio_usb-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/companion/v1.19.0/RAK_3112_companion_radio_usb-v1.19.0-sf6-a292187.bin"
    }
   },
   "RAK_3401_companion_radio_ble": {
    "device": "RAK_3401",
    "role": "companion_ble",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/RAK_3401_companion_radio_ble-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/RAK_3401_companion_radio_ble-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/RAK_3401_companion_radio_ble-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/RAK_3401_companion_radio_ble-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "d8bb3237075de54ef52f577c57278a39e4aeacd63587255c8d82aa64ea511f2e"
    }
   },
   "RAK_3401_companion_radio_usb": {
    "device": "RAK_3401",
    "role": "companion_usb",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/RAK_3401_companion_radio_usb-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/RAK_3401_companion_radio_usb-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/RAK_3401_companion_radio_usb-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/RAK_3401_companion_radio_usb-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "0307641eb26a5df9ff1e89e80d5e1277ea6e2bbc1f7c921e3f622ea799875461"
    }
   },
   "RAK_3x72_companion_radio_usb": {
    "device": "RAK_3x72",
    "role": "companion_usb",
    "files": {
-    "bin": "firmware/companion/v1.18.0/RAK_3x72_companion_radio_usb-v1.18.0-sf6-81dbae5.bin",
-    "hex": "firmware/companion/v1.18.0/RAK_3x72_companion_radio_usb-v1.18.0-sf6-81dbae5.hex"
+    "bin": "firmware/companion/v1.19.0/RAK_3x72_companion_radio_usb-v1.19.0-sf6-a292187.bin",
+    "hex": "firmware/companion/v1.19.0/RAK_3x72_companion_radio_usb-v1.19.0-sf6-a292187.hex"
    }
   },
   "RAK_4631_companion_radio_ble": {
    "device": "RAK_4631",
    "role": "companion_ble",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/RAK_4631_companion_radio_ble-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/RAK_4631_companion_radio_ble-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/RAK_4631_companion_radio_ble-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/RAK_4631_companion_radio_ble-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "cc59cfb3a70dab54588aab253d59bb60c332ab9e22d9bbd03c61cc66ec3f0c35"
    }
   },
   "RAK_4631_companion_radio_usb": {
    "device": "RAK_4631",
    "role": "companion_usb",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/RAK_4631_companion_radio_usb-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/RAK_4631_companion_radio_usb-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/RAK_4631_companion_radio_usb-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/RAK_4631_companion_radio_usb-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "467bad3712abed5c02d7cbec0e3da55885ffab080563f2257d6dc18ee000fd84"
    }
   },
   "RAK_WisMesh_Tag_companion_radio_ble": {
    "device": "RAK_WisMesh_Tag",
    "role": "companion_ble",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/RAK_WisMesh_Tag_companion_radio_ble-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/RAK_WisMesh_Tag_companion_radio_ble-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/RAK_WisMesh_Tag_companion_radio_ble-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/RAK_WisMesh_Tag_companion_radio_ble-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "db3683167a2f9fd458fedc8112fa160b4c5e5d82842d869f6c8b8401b72abd00"
    }
   },
   "RAK_WisMesh_Tag_companion_radio_usb": {
    "device": "RAK_WisMesh_Tag",
    "role": "companion_usb",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/RAK_WisMesh_Tag_companion_radio_usb-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/RAK_WisMesh_Tag_companion_radio_usb-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/RAK_WisMesh_Tag_companion_radio_usb-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/RAK_WisMesh_Tag_companion_radio_usb-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "4e4878a7195c3e4738efbb30d8c76aa10a492c0031359fde8d9de51e229d834b"
    }
   },
   "SenseCap_Solar_companion_radio_ble": {
    "device": "SenseCap_Solar",
    "role": "companion_ble",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/SenseCap_Solar_companion_radio_ble-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/SenseCap_Solar_companion_radio_ble-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/SenseCap_Solar_companion_radio_ble-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/SenseCap_Solar_companion_radio_ble-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "ed7a3de4cc2716a04c308752a50ed80e74f50eea7edc7cbf31b42184b57b1a41"
    }
   },
   "SenseCap_Solar_companion_radio_usb": {
    "device": "SenseCap_Solar",
    "role": "companion_usb",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/SenseCap_Solar_companion_radio_usb-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/SenseCap_Solar_companion_radio_usb-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/SenseCap_Solar_companion_radio_usb-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/SenseCap_Solar_companion_radio_usb-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "e234b7831b9978958cb781e947af05008b3c5dc59175a10466495d54bdfc95fc"
    }
   },
   "Station_G2_companion_radio_usb": {
    "device": "Station_G2",
    "role": "companion_usb",
    "files": {
-    "merged": "firmware/companion/v1.18.0/Station_G2_companion_radio_usb-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/companion/v1.18.0/Station_G2_companion_radio_usb-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/companion/v1.19.0/Station_G2_companion_radio_usb-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/companion/v1.19.0/Station_G2_companion_radio_usb-v1.19.0-sf6-a292187.bin"
    }
   },
   "Station_G3_ESP32_companion_radio_usb": {
    "device": "Station_G3_ESP32",
    "role": "companion_usb",
    "files": {
-    "merged": "firmware/companion/v1.18.0/Station_G3_ESP32_companion_radio_usb-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/companion/v1.18.0/Station_G3_ESP32_companion_radio_usb-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/companion/v1.19.0/Station_G3_ESP32_companion_radio_usb-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/companion/v1.19.0/Station_G3_ESP32_companion_radio_usb-v1.19.0-sf6-a292187.bin"
    }
   },
   "T_Beam_S3_Supreme_SX1262_companion_radio_ble": {
    "device": "T_Beam_S3_Supreme_SX1262",
    "role": "companion_ble",
    "files": {
-    "merged": "firmware/companion/v1.18.0/T_Beam_S3_Supreme_SX1262_companion_radio_ble-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/companion/v1.18.0/T_Beam_S3_Supreme_SX1262_companion_radio_ble-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/companion/v1.19.0/T_Beam_S3_Supreme_SX1262_companion_radio_ble-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/companion/v1.19.0/T_Beam_S3_Supreme_SX1262_companion_radio_ble-v1.19.0-sf6-a292187.bin"
    }
   },
   "Tbeam_SX1262_companion_radio_ble": {
    "device": "Tbeam_SX1262",
    "role": "companion_ble",
    "files": {
-    "merged": "firmware/companion/v1.18.0/Tbeam_SX1262_companion_radio_ble-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/companion/v1.18.0/Tbeam_SX1262_companion_radio_ble-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/companion/v1.19.0/Tbeam_SX1262_companion_radio_ble-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/companion/v1.19.0/Tbeam_SX1262_companion_radio_ble-v1.19.0-sf6-a292187.bin"
    }
   },
   "Tbeam_SX1276_companion_radio_ble": {
    "device": "Tbeam_SX1276",
    "role": "companion_ble",
    "files": {
-    "merged": "firmware/companion/v1.18.0/Tbeam_SX1276_companion_radio_ble-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/companion/v1.18.0/Tbeam_SX1276_companion_radio_ble-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/companion/v1.19.0/Tbeam_SX1276_companion_radio_ble-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/companion/v1.19.0/Tbeam_SX1276_companion_radio_ble-v1.19.0-sf6-a292187.bin"
    }
   },
   "ThinkNode_M1_companion_radio_ble": {
    "device": "ThinkNode_M1",
    "role": "companion_ble",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/ThinkNode_M1_companion_radio_ble-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/ThinkNode_M1_companion_radio_ble-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/ThinkNode_M1_companion_radio_ble-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/ThinkNode_M1_companion_radio_ble-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "9b25a565d827a98bdc0ab66e52feaa55b88d3ac9a2e083e92d348a956529e8fc"
    }
   },
   "ThinkNode_M1_companion_radio_usb": {
    "device": "ThinkNode_M1",
    "role": "companion_usb",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/ThinkNode_M1_companion_radio_usb-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/ThinkNode_M1_companion_radio_usb-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/ThinkNode_M1_companion_radio_usb-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/ThinkNode_M1_companion_radio_usb-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "a421a7ff9623bf94e32eafdae4efcf561bd93bbe601dbce135a30d8016655d0f"
    }
   },
   "ThinkNode_M2_companion_radio_ble": {
    "device": "ThinkNode_M2",
    "role": "companion_ble",
    "files": {
-    "merged": "firmware/companion/v1.18.0/ThinkNode_M2_companion_radio_ble-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/companion/v1.18.0/ThinkNode_M2_companion_radio_ble-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/companion/v1.19.0/ThinkNode_M2_companion_radio_ble-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/companion/v1.19.0/ThinkNode_M2_companion_radio_ble-v1.19.0-sf6-a292187.bin"
    }
   },
   "ThinkNode_M2_companion_radio_usb": {
    "device": "ThinkNode_M2",
    "role": "companion_usb",
    "files": {
-    "merged": "firmware/companion/v1.18.0/ThinkNode_M2_companion_radio_usb-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/companion/v1.18.0/ThinkNode_M2_companion_radio_usb-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/companion/v1.19.0/ThinkNode_M2_companion_radio_usb-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/companion/v1.19.0/ThinkNode_M2_companion_radio_usb-v1.19.0-sf6-a292187.bin"
    }
   },
   "ThinkNode_M3_companion_radio_ble": {
    "device": "ThinkNode_M3",
    "role": "companion_ble",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/ThinkNode_M3_companion_radio_ble-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/ThinkNode_M3_companion_radio_ble-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/ThinkNode_M3_companion_radio_ble-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/ThinkNode_M3_companion_radio_ble-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "f35730b6d5ca14e6c787d372a8089cf7e64981632f20b997ac4108436c44490d"
    }
   },
   "ThinkNode_M3_companion_radio_usb": {
    "device": "ThinkNode_M3",
    "role": "companion_usb",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/ThinkNode_M3_companion_radio_usb-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/ThinkNode_M3_companion_radio_usb-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/ThinkNode_M3_companion_radio_usb-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/ThinkNode_M3_companion_radio_usb-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "60dfc032fc62e2afc49282b7338b2efae97ab7361315447bda3ac40df7540f91"
    }
   },
   "ThinkNode_M4_companion_radio_ble": {
    "device": "ThinkNode_M4",
    "role": "companion_ble",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/ThinkNode_M4_companion_radio_ble-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/ThinkNode_M4_companion_radio_ble-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/ThinkNode_M4_companion_radio_ble-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/ThinkNode_M4_companion_radio_ble-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "3c190084bffc30ec18a7ea44c2187e0fd4a2799561d42a2272293def0b5773bd"
    }
   },
   "ThinkNode_M4_companion_radio_usb": {
    "device": "ThinkNode_M4",
    "role": "companion_usb",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/ThinkNode_M4_companion_radio_usb-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/ThinkNode_M4_companion_radio_usb-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/ThinkNode_M4_companion_radio_usb-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/ThinkNode_M4_companion_radio_usb-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "412a6b7b55ae0fb4bb931efa47666c2ea8e6eb80d4610e2d5dae20ca74b35180"
    }
   },
   "ThinkNode_M5_companion_radio_ble": {
    "device": "ThinkNode_M5",
    "role": "companion_ble",
    "files": {
-    "merged": "firmware/companion/v1.18.0/ThinkNode_M5_companion_radio_ble-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/companion/v1.18.0/ThinkNode_M5_companion_radio_ble-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/companion/v1.19.0/ThinkNode_M5_companion_radio_ble-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/companion/v1.19.0/ThinkNode_M5_companion_radio_ble-v1.19.0-sf6-a292187.bin"
    }
   },
   "ThinkNode_M5_companion_radio_usb": {
    "device": "ThinkNode_M5",
    "role": "companion_usb",
    "files": {
-    "merged": "firmware/companion/v1.18.0/ThinkNode_M5_companion_radio_usb-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/companion/v1.18.0/ThinkNode_M5_companion_radio_usb-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/companion/v1.19.0/ThinkNode_M5_companion_radio_usb-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/companion/v1.19.0/ThinkNode_M5_companion_radio_usb-v1.19.0-sf6-a292187.bin"
    }
   },
   "ThinkNode_M6_companion_radio_ble": {
    "device": "ThinkNode_M6",
    "role": "companion_ble",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/ThinkNode_M6_companion_radio_ble-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/ThinkNode_M6_companion_radio_ble-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/ThinkNode_M6_companion_radio_ble-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/ThinkNode_M6_companion_radio_ble-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "4a41ed253557d07ab969e72f0076882f0d756c4724f2a84fd30525bd378e66de"
    }
   },
   "ThinkNode_M6_companion_radio_usb": {
    "device": "ThinkNode_M6",
    "role": "companion_usb",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/ThinkNode_M6_companion_radio_usb-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/ThinkNode_M6_companion_radio_usb-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/ThinkNode_M6_companion_radio_usb-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/ThinkNode_M6_companion_radio_usb-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "ca7149d306847e8ae9014d1c6805210fd4fa6c46c8f4ae8a364bde4a38d00b60"
    }
   },
   "ThinkNode_M7_companion_radio_ble": {
    "device": "ThinkNode_M7",
    "role": "companion_ble",
    "files": {
-    "merged": "firmware/companion/v1.18.0/ThinkNode_M7_companion_radio_ble-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/companion/v1.18.0/ThinkNode_M7_companion_radio_ble-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/companion/v1.19.0/ThinkNode_M7_companion_radio_ble-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/companion/v1.19.0/ThinkNode_M7_companion_radio_ble-v1.19.0-sf6-a292187.bin"
    }
   },
   "ThinkNode_M7_companion_radio_usb": {
    "device": "ThinkNode_M7",
    "role": "companion_usb",
    "files": {
-    "merged": "firmware/companion/v1.18.0/ThinkNode_M7_companion_radio_usb-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/companion/v1.18.0/ThinkNode_M7_companion_radio_usb-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/companion/v1.19.0/ThinkNode_M7_companion_radio_usb-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/companion/v1.19.0/ThinkNode_M7_companion_radio_usb-v1.19.0-sf6-a292187.bin"
    }
   },
   "ThinkNode_M8_companion_radio_ble": {
    "device": "ThinkNode_M8",
    "role": "companion_ble",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/ThinkNode_M8_companion_radio_ble-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/ThinkNode_M8_companion_radio_ble-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/ThinkNode_M8_companion_radio_ble-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/ThinkNode_M8_companion_radio_ble-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "327654d54d92b67d80113e8eeca8d5c352e3cb048248ec105609bd94e74deddc"
    }
   },
   "ThinkNode_M8_companion_radio_usb": {
    "device": "ThinkNode_M8",
    "role": "companion_usb",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/ThinkNode_M8_companion_radio_usb-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/ThinkNode_M8_companion_radio_usb-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/ThinkNode_M8_companion_radio_usb-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/ThinkNode_M8_companion_radio_usb-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "daf4eff854b112884dbe4bc19a5e2e13d3cb492985d54aea40bda069259f01e9"
    }
   },
   "Tiny_Relay_companion_radio_usb": {
    "device": "Tiny_Relay",
    "role": "companion_usb",
    "files": {
-    "bin": "firmware/companion/v1.18.0/Tiny_Relay_companion_radio_usb-v1.18.0-sf6-81dbae5.bin",
-    "hex": "firmware/companion/v1.18.0/Tiny_Relay_companion_radio_usb-v1.18.0-sf6-81dbae5.hex"
+    "bin": "firmware/companion/v1.19.0/Tiny_Relay_companion_radio_usb-v1.19.0-sf6-a292187.bin",
+    "hex": "firmware/companion/v1.19.0/Tiny_Relay_companion_radio_usb-v1.19.0-sf6-a292187.hex"
    }
   },
   "Waveshare_S3_LR1121_companion_radio_ble": {
    "device": "Waveshare_S3_LR1121",
    "role": "companion_ble",
    "files": {
-    "merged": "firmware/companion/v1.18.0/Waveshare_S3_LR1121_companion_radio_ble-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/companion/v1.18.0/Waveshare_S3_LR1121_companion_radio_ble-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/companion/v1.19.0/Waveshare_S3_LR1121_companion_radio_ble-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/companion/v1.19.0/Waveshare_S3_LR1121_companion_radio_ble-v1.19.0-sf6-a292187.bin"
    }
   },
   "Waveshare_S3_LR1121_companion_radio_usb": {
    "device": "Waveshare_S3_LR1121",
    "role": "companion_usb",
    "files": {
-    "merged": "firmware/companion/v1.18.0/Waveshare_S3_LR1121_companion_radio_usb-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/companion/v1.18.0/Waveshare_S3_LR1121_companion_radio_usb-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/companion/v1.19.0/Waveshare_S3_LR1121_companion_radio_usb-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/companion/v1.19.0/Waveshare_S3_LR1121_companion_radio_usb-v1.19.0-sf6-a292187.bin"
    }
   },
   "WioTrackerL1-1W_companion_radio_ble": {
    "device": "WioTrackerL1-1W",
    "role": "companion_ble",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/WioTrackerL1-1W_companion_radio_ble-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/WioTrackerL1-1W_companion_radio_ble-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/WioTrackerL1-1W_companion_radio_ble-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/WioTrackerL1-1W_companion_radio_ble-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "fa0fd0652ce6412bf015ade8a163cae05738ebb254073a416b137c73c7698b28"
    }
   },
   "WioTrackerL1-1W_companion_radio_usb": {
    "device": "WioTrackerL1-1W",
    "role": "companion_usb",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/WioTrackerL1-1W_companion_radio_usb-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/WioTrackerL1-1W_companion_radio_usb-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/WioTrackerL1-1W_companion_radio_usb-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/WioTrackerL1-1W_companion_radio_usb-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "d9c1424b2bdca37176e378a22f36e45e5cfd5bd5b1fe95b36e40e0fa9c09690e"
    }
   },
   "WioTrackerL1Eink_companion_radio_ble": {
    "device": "WioTrackerL1Eink",
    "role": "companion_ble",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/WioTrackerL1Eink_companion_radio_ble-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/WioTrackerL1Eink_companion_radio_ble-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/WioTrackerL1Eink_companion_radio_ble-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/WioTrackerL1Eink_companion_radio_ble-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "5f1449d17e49372e39f56fa54d4ebf1aa6c5718878bc69ce8f83d7a5d424ea33"
    }
   },
   "WioTrackerL1_companion_radio_ble": {
    "device": "WioTrackerL1",
    "role": "companion_ble",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/WioTrackerL1_companion_radio_ble-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/WioTrackerL1_companion_radio_ble-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/WioTrackerL1_companion_radio_ble-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/WioTrackerL1_companion_radio_ble-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "12948c64bfb987ef5b11ff2d06bae30b36ead063a59e22bfaf45a76045805899"
    }
   },
   "WioTrackerL1_companion_radio_usb": {
    "device": "WioTrackerL1",
    "role": "companion_usb",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/WioTrackerL1_companion_radio_usb-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/WioTrackerL1_companion_radio_usb-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/WioTrackerL1_companion_radio_usb-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/WioTrackerL1_companion_radio_usb-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "ee9c0e1823b637a772954752156e2421a87fbc944b56db875dee666201982ec8"
    }
   },
   "Xiao_C3_companion_radio_ble": {
    "device": "Xiao_C3",
    "role": "companion_ble",
    "files": {
-    "merged": "firmware/companion/v1.18.0/Xiao_C3_companion_radio_ble-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/companion/v1.18.0/Xiao_C3_companion_radio_ble-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/companion/v1.19.0/Xiao_C3_companion_radio_ble-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/companion/v1.19.0/Xiao_C3_companion_radio_ble-v1.19.0-sf6-a292187.bin"
    }
   },
   "Xiao_C3_companion_radio_usb": {
    "device": "Xiao_C3",
    "role": "companion_usb",
    "files": {
-    "merged": "firmware/companion/v1.18.0/Xiao_C3_companion_radio_usb-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/companion/v1.18.0/Xiao_C3_companion_radio_usb-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/companion/v1.19.0/Xiao_C3_companion_radio_usb-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/companion/v1.19.0/Xiao_C3_companion_radio_usb-v1.19.0-sf6-a292187.bin"
    }
   },
   "Xiao_S3_WIO_companion_radio_ble": {
    "device": "Xiao_S3_WIO",
    "role": "companion_ble",
    "files": {
-    "merged": "firmware/companion/v1.18.0/Xiao_S3_WIO_companion_radio_ble-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/companion/v1.18.0/Xiao_S3_WIO_companion_radio_ble-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/companion/v1.19.0/Xiao_S3_WIO_companion_radio_ble-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/companion/v1.19.0/Xiao_S3_WIO_companion_radio_ble-v1.19.0-sf6-a292187.bin"
    }
   },
   "Xiao_S3_WIO_companion_radio_usb": {
    "device": "Xiao_S3_WIO",
    "role": "companion_usb",
    "files": {
-    "merged": "firmware/companion/v1.18.0/Xiao_S3_WIO_companion_radio_usb-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/companion/v1.18.0/Xiao_S3_WIO_companion_radio_usb-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/companion/v1.19.0/Xiao_S3_WIO_companion_radio_usb-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/companion/v1.19.0/Xiao_S3_WIO_companion_radio_usb-v1.19.0-sf6-a292187.bin"
    }
   },
   "Xiao_S3_companion_radio_ble": {
    "device": "Xiao_S3",
    "role": "companion_ble",
    "files": {
-    "merged": "firmware/companion/v1.18.0/Xiao_S3_companion_radio_ble-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/companion/v1.18.0/Xiao_S3_companion_radio_ble-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/companion/v1.19.0/Xiao_S3_companion_radio_ble-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/companion/v1.19.0/Xiao_S3_companion_radio_ble-v1.19.0-sf6-a292187.bin"
    }
   },
   "Xiao_S3_companion_radio_usb": {
    "device": "Xiao_S3",
    "role": "companion_usb",
    "files": {
-    "merged": "firmware/companion/v1.18.0/Xiao_S3_companion_radio_usb-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/companion/v1.18.0/Xiao_S3_companion_radio_usb-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/companion/v1.19.0/Xiao_S3_companion_radio_usb-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/companion/v1.19.0/Xiao_S3_companion_radio_usb-v1.19.0-sf6-a292187.bin"
    }
   },
   "Xiao_nrf52_companion_radio_ble": {
    "device": "Xiao_nrf52",
    "role": "companion_ble",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/Xiao_nrf52_companion_radio_ble-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/Xiao_nrf52_companion_radio_ble-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/Xiao_nrf52_companion_radio_ble-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/Xiao_nrf52_companion_radio_ble-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "46705e55c1b95c04d56a2e8261870c54ce6e6b62debfa4ff1a2ff93f45808593"
    }
   },
   "Xiao_nrf52_companion_radio_usb": {
    "device": "Xiao_nrf52",
    "role": "companion_usb",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/Xiao_nrf52_companion_radio_usb-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/Xiao_nrf52_companion_radio_usb-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/Xiao_nrf52_companion_radio_usb-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/Xiao_nrf52_companion_radio_usb-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "0f6758586d4808485779f4213eee8602be454906da37941635cb21cf987ca170"
    }
   },
   "Xiao_rp2040_companion_radio_usb": {
    "device": "Xiao_rp2040",
    "role": "companion_usb",
    "files": {
-    "bin": "firmware/companion/v1.18.0/Xiao_rp2040_companion_radio_usb-v1.18.0-sf6-81dbae5.bin",
-    "uf2": "firmware/companion/v1.18.0/Xiao_rp2040_companion_radio_usb-v1.18.0-sf6-81dbae5.uf2"
+    "bin": "firmware/companion/v1.19.0/Xiao_rp2040_companion_radio_usb-v1.19.0-sf6-a292187.bin",
+    "uf2": "firmware/companion/v1.19.0/Xiao_rp2040_companion_radio_usb-v1.19.0-sf6-a292187.uf2"
+   }
+  },
+  "heltec_meshpocket_v2_companion_radio_ble": {
+   "device": "heltec_meshpocket_v2",
+   "role": "companion_ble",
+   "files": {
+    "uf2": "firmware/companion/v1.19.0/heltec_meshpocket_v2_companion_radio_ble-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/heltec_meshpocket_v2_companion_radio_ble-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "0de77c038cf1dbf0dd4a63c561629b13c307c665575c46ee8952bd801fdfc4c2"
+   }
+  },
+  "heltec_meshpocket_v2_companion_radio_usb": {
+   "device": "heltec_meshpocket_v2",
+   "role": "companion_usb",
+   "files": {
+    "uf2": "firmware/companion/v1.19.0/heltec_meshpocket_v2_companion_radio_usb-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/heltec_meshpocket_v2_companion_radio_usb-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "3ea9209601109e88826408dfc488ff741fe12da7f356dabdeb33bdb1b04d8ed6"
    }
   },
   "heltec_rc32_companion_radio_ble": {
    "device": "heltec_rc32",
    "role": "companion_ble",
    "files": {
-    "merged": "firmware/companion/v1.18.0/heltec_rc32_companion_radio_ble-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/companion/v1.18.0/heltec_rc32_companion_radio_ble-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/companion/v1.19.0/heltec_rc32_companion_radio_ble-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/companion/v1.19.0/heltec_rc32_companion_radio_ble-v1.19.0-sf6-a292187.bin"
    }
   },
   "heltec_rc32_companion_radio_usb": {
    "device": "heltec_rc32",
    "role": "companion_usb",
    "files": {
-    "merged": "firmware/companion/v1.18.0/heltec_rc32_companion_radio_usb-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/companion/v1.18.0/heltec_rc32_companion_radio_usb-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/companion/v1.19.0/heltec_rc32_companion_radio_usb-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/companion/v1.19.0/heltec_rc32_companion_radio_usb-v1.19.0-sf6-a292187.bin"
    }
   },
   "heltec_rc32_without_display_companion_radio_ble": {
    "device": "heltec_rc32_without_display",
    "role": "companion_ble",
    "files": {
-    "merged": "firmware/companion/v1.18.0/heltec_rc32_without_display_companion_radio_ble-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/companion/v1.18.0/heltec_rc32_without_display_companion_radio_ble-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/companion/v1.19.0/heltec_rc32_without_display_companion_radio_ble-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/companion/v1.19.0/heltec_rc32_without_display_companion_radio_ble-v1.19.0-sf6-a292187.bin"
    }
   },
   "heltec_rc32_without_display_companion_radio_usb": {
    "device": "heltec_rc32_without_display",
    "role": "companion_usb",
    "files": {
-    "merged": "firmware/companion/v1.18.0/heltec_rc32_without_display_companion_radio_usb-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/companion/v1.18.0/heltec_rc32_without_display_companion_radio_usb-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/companion/v1.19.0/heltec_rc32_without_display_companion_radio_usb-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/companion/v1.19.0/heltec_rc32_without_display_companion_radio_usb-v1.19.0-sf6-a292187.bin"
+   }
+  },
+  "heltec_rc52_companion_radio_ble": {
+   "device": "heltec_rc52",
+   "role": "companion_ble",
+   "files": {
+    "uf2": "firmware/companion/v1.19.0/heltec_rc52_companion_radio_ble-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/heltec_rc52_companion_radio_ble-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "2e76970611355b0cd58e362a03433ea1e63b02e99a5dc1ab39b5fe463c2b47a8"
+   }
+  },
+  "heltec_rc52_companion_radio_usb": {
+   "device": "heltec_rc52",
+   "role": "companion_usb",
+   "files": {
+    "uf2": "firmware/companion/v1.19.0/heltec_rc52_companion_radio_usb-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/heltec_rc52_companion_radio_usb-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "6d8f9b88e43b1d44bd0beca28aca808e80758e8acb69fb00cfd7c7b25a842477"
+   }
+  },
+  "heltec_rc52_without_display_companion_radio_ble": {
+   "device": "heltec_rc52_without_display",
+   "role": "companion_ble",
+   "files": {
+    "uf2": "firmware/companion/v1.19.0/heltec_rc52_without_display_companion_radio_ble-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/heltec_rc52_without_display_companion_radio_ble-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "46f4473af6fae7b22947a3c201fe88aae4f2755192babe52b27452204ed83ab3"
+   }
+  },
+  "heltec_rc52_without_display_companion_radio_usb": {
+   "device": "heltec_rc52_without_display",
+   "role": "companion_usb",
+   "files": {
+    "uf2": "firmware/companion/v1.19.0/heltec_rc52_without_display_companion_radio_usb-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/heltec_rc52_without_display_companion_radio_usb-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "738e38952e93602906b1bbc86c0c133db148754ab3c4b086c1c356f5c0b829f2"
    }
   },
   "heltec_tracker_v2_companion_radio_ble": {
    "device": "heltec_tracker_v2",
    "role": "companion_ble",
    "files": {
-    "merged": "firmware/companion/v1.18.0/heltec_tracker_v2_companion_radio_ble-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/companion/v1.18.0/heltec_tracker_v2_companion_radio_ble-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/companion/v1.19.0/heltec_tracker_v2_companion_radio_ble-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/companion/v1.19.0/heltec_tracker_v2_companion_radio_ble-v1.19.0-sf6-a292187.bin"
    }
   },
   "heltec_tracker_v2_companion_radio_usb": {
    "device": "heltec_tracker_v2",
    "role": "companion_usb",
    "files": {
-    "merged": "firmware/companion/v1.18.0/heltec_tracker_v2_companion_radio_usb-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/companion/v1.18.0/heltec_tracker_v2_companion_radio_usb-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/companion/v1.19.0/heltec_tracker_v2_companion_radio_usb-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/companion/v1.19.0/heltec_tracker_v2_companion_radio_usb-v1.19.0-sf6-a292187.bin"
    }
   },
   "heltec_v4_companion_radio_ble": {
    "device": "heltec_v4",
    "role": "companion_ble",
    "files": {
-    "merged": "firmware/companion/v1.18.0/heltec_v4_companion_radio_ble-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/companion/v1.18.0/heltec_v4_companion_radio_ble-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/companion/v1.19.0/heltec_v4_companion_radio_ble-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/companion/v1.19.0/heltec_v4_companion_radio_ble-v1.19.0-sf6-a292187.bin"
    }
   },
   "heltec_v4_companion_radio_usb": {
    "device": "heltec_v4",
    "role": "companion_usb",
    "files": {
-    "merged": "firmware/companion/v1.18.0/heltec_v4_companion_radio_usb-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/companion/v1.18.0/heltec_v4_companion_radio_usb-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/companion/v1.19.0/heltec_v4_companion_radio_usb-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/companion/v1.19.0/heltec_v4_companion_radio_usb-v1.19.0-sf6-a292187.bin"
    }
   },
   "heltec_v4_r8_companion_radio_ble": {
    "device": "heltec_v4_r8",
    "role": "companion_ble",
    "files": {
-    "merged": "firmware/companion/v1.18.0/heltec_v4_r8_companion_radio_ble-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/companion/v1.18.0/heltec_v4_r8_companion_radio_ble-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/companion/v1.19.0/heltec_v4_r8_companion_radio_ble-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/companion/v1.19.0/heltec_v4_r8_companion_radio_ble-v1.19.0-sf6-a292187.bin"
    }
   },
   "heltec_v4_r8_companion_radio_usb": {
    "device": "heltec_v4_r8",
    "role": "companion_usb",
    "files": {
-    "merged": "firmware/companion/v1.18.0/heltec_v4_r8_companion_radio_usb-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/companion/v1.18.0/heltec_v4_r8_companion_radio_usb-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/companion/v1.19.0/heltec_v4_r8_companion_radio_usb-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/companion/v1.19.0/heltec_v4_r8_companion_radio_usb-v1.19.0-sf6-a292187.bin"
    }
   },
   "heltec_v4_r8_tft_companion_radio_ble": {
    "device": "heltec_v4_r8_tft",
    "role": "companion_ble",
    "files": {
-    "merged": "firmware/companion/v1.18.0/heltec_v4_r8_tft_companion_radio_ble-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/companion/v1.18.0/heltec_v4_r8_tft_companion_radio_ble-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/companion/v1.19.0/heltec_v4_r8_tft_companion_radio_ble-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/companion/v1.19.0/heltec_v4_r8_tft_companion_radio_ble-v1.19.0-sf6-a292187.bin"
    }
   },
   "heltec_v4_r8_tft_companion_radio_usb": {
    "device": "heltec_v4_r8_tft",
    "role": "companion_usb",
    "files": {
-    "merged": "firmware/companion/v1.18.0/heltec_v4_r8_tft_companion_radio_usb-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/companion/v1.18.0/heltec_v4_r8_tft_companion_radio_usb-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/companion/v1.19.0/heltec_v4_r8_tft_companion_radio_usb-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/companion/v1.19.0/heltec_v4_r8_tft_companion_radio_usb-v1.19.0-sf6-a292187.bin"
    }
   },
   "heltec_v4_tft_companion_radio_ble": {
    "device": "heltec_v4_tft",
    "role": "companion_ble",
    "files": {
-    "merged": "firmware/companion/v1.18.0/heltec_v4_tft_companion_radio_ble-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/companion/v1.18.0/heltec_v4_tft_companion_radio_ble-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/companion/v1.19.0/heltec_v4_tft_companion_radio_ble-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/companion/v1.19.0/heltec_v4_tft_companion_radio_ble-v1.19.0-sf6-a292187.bin"
    }
   },
   "heltec_v4_tft_companion_radio_usb": {
    "device": "heltec_v4_tft",
    "role": "companion_usb",
    "files": {
-    "merged": "firmware/companion/v1.18.0/heltec_v4_tft_companion_radio_usb-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/companion/v1.18.0/heltec_v4_tft_companion_radio_usb-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/companion/v1.19.0/heltec_v4_tft_companion_radio_usb-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/companion/v1.19.0/heltec_v4_tft_companion_radio_usb-v1.19.0-sf6-a292187.bin"
    }
   },
   "ikoka_handheld_nrf_e22_30dbm_096_companion_radio_ble": {
    "device": "ikoka_handheld_nrf_e22_30dbm_096",
    "role": "companion_ble",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/ikoka_handheld_nrf_e22_30dbm_096_companion_radio_ble-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/ikoka_handheld_nrf_e22_30dbm_096_companion_radio_ble-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/ikoka_handheld_nrf_e22_30dbm_096_companion_radio_ble-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/ikoka_handheld_nrf_e22_30dbm_096_companion_radio_ble-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "0ba80e9d7f5b2cffad7626bfd452a3f1c3bbc76319d18b9d182006db46024c52"
    }
   },
   "ikoka_handheld_nrf_e22_30dbm_096_companion_radio_usb": {
    "device": "ikoka_handheld_nrf_e22_30dbm_096",
    "role": "companion_usb",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/ikoka_handheld_nrf_e22_30dbm_096_companion_radio_usb-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/ikoka_handheld_nrf_e22_30dbm_096_companion_radio_usb-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/ikoka_handheld_nrf_e22_30dbm_096_companion_radio_usb-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/ikoka_handheld_nrf_e22_30dbm_096_companion_radio_usb-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "7a08174095ab1b2aefe5f1481e6db6ab852ba8cce743feba967d8da268e434f7"
    }
   },
   "ikoka_handheld_nrf_e22_30dbm_096_rotated_companion_radio_ble": {
    "device": "ikoka_handheld_nrf_e22_30dbm_096_rotated",
    "role": "companion_ble",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/ikoka_handheld_nrf_e22_30dbm_096_rotated_companion_radio_ble-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/ikoka_handheld_nrf_e22_30dbm_096_rotated_companion_radio_ble-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/ikoka_handheld_nrf_e22_30dbm_096_rotated_companion_radio_ble-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/ikoka_handheld_nrf_e22_30dbm_096_rotated_companion_radio_ble-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "1f6d9ab61ad3d92f1b8f222d0457a8bd3671f397a1e265999683d732ae5dd4d4"
    }
   },
   "ikoka_handheld_nrf_e22_30dbm_096_rotated_companion_radio_usb": {
    "device": "ikoka_handheld_nrf_e22_30dbm_096_rotated",
    "role": "companion_usb",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/ikoka_handheld_nrf_e22_30dbm_096_rotated_companion_radio_usb-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/ikoka_handheld_nrf_e22_30dbm_096_rotated_companion_radio_usb-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/ikoka_handheld_nrf_e22_30dbm_096_rotated_companion_radio_usb-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/ikoka_handheld_nrf_e22_30dbm_096_rotated_companion_radio_usb-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "2fbbac6d7bfb9ea8b7234a4de93738496fcd7ef8c646bb9558eeef79cba8ef0b"
    }
   },
   "ikoka_nano_nrf_22dbm_companion_radio_ble": {
    "device": "ikoka_nano_nrf_22dbm",
    "role": "companion_ble",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/ikoka_nano_nrf_22dbm_companion_radio_ble-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/ikoka_nano_nrf_22dbm_companion_radio_ble-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/ikoka_nano_nrf_22dbm_companion_radio_ble-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/ikoka_nano_nrf_22dbm_companion_radio_ble-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "44e1768952c0371dc67d84941285cd19a32332056faf90b0811a1fe9d27aee07"
    }
   },
   "ikoka_nano_nrf_22dbm_companion_radio_usb": {
    "device": "ikoka_nano_nrf_22dbm",
    "role": "companion_usb",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/ikoka_nano_nrf_22dbm_companion_radio_usb-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/ikoka_nano_nrf_22dbm_companion_radio_usb-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/ikoka_nano_nrf_22dbm_companion_radio_usb-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/ikoka_nano_nrf_22dbm_companion_radio_usb-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "7b8d80436ff1a08beca7bb3c1bfe610e0590a40c65e935a1113ada377fc043f2"
    }
   },
   "ikoka_nano_nrf_30dbm_companion_radio_ble": {
    "device": "ikoka_nano_nrf_30dbm",
    "role": "companion_ble",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/ikoka_nano_nrf_30dbm_companion_radio_ble-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/ikoka_nano_nrf_30dbm_companion_radio_ble-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/ikoka_nano_nrf_30dbm_companion_radio_ble-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/ikoka_nano_nrf_30dbm_companion_radio_ble-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "473d664c2b25e5faf9a337e821f59d8d6b841a9e4f05a4b678c56c32c128e675"
    }
   },
   "ikoka_nano_nrf_30dbm_companion_radio_usb": {
    "device": "ikoka_nano_nrf_30dbm",
    "role": "companion_usb",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/ikoka_nano_nrf_30dbm_companion_radio_usb-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/ikoka_nano_nrf_30dbm_companion_radio_usb-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/ikoka_nano_nrf_30dbm_companion_radio_usb-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/ikoka_nano_nrf_30dbm_companion_radio_usb-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "94c852099f527fe490d57a96e443a03d338d9af80a2e9ee253c237538f0dd622"
    }
   },
   "ikoka_nano_nrf_33dbm_companion_radio_ble": {
    "device": "ikoka_nano_nrf_33dbm",
    "role": "companion_ble",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/ikoka_nano_nrf_33dbm_companion_radio_ble-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/ikoka_nano_nrf_33dbm_companion_radio_ble-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/ikoka_nano_nrf_33dbm_companion_radio_ble-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/ikoka_nano_nrf_33dbm_companion_radio_ble-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "179e8a09a4962dbbdfa36e0c5c657ba9ecfbbf066a3311c0d53cb18cf4efc08d"
    }
   },
   "ikoka_nano_nrf_33dbm_companion_radio_usb": {
    "device": "ikoka_nano_nrf_33dbm",
    "role": "companion_usb",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/ikoka_nano_nrf_33dbm_companion_radio_usb-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/ikoka_nano_nrf_33dbm_companion_radio_usb-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/ikoka_nano_nrf_33dbm_companion_radio_usb-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/ikoka_nano_nrf_33dbm_companion_radio_usb-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "707bf2a06ab1f94c0eabc9e6a9dacfb5bea9ae7fbfa3493720f8d8215dad18f7"
    }
   },
   "ikoka_stick_nrf_22dbm_companion_radio_ble": {
    "device": "ikoka_stick_nrf_22dbm",
    "role": "companion_ble",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/ikoka_stick_nrf_22dbm_companion_radio_ble-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/ikoka_stick_nrf_22dbm_companion_radio_ble-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/ikoka_stick_nrf_22dbm_companion_radio_ble-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/ikoka_stick_nrf_22dbm_companion_radio_ble-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "692fbbe23f79c8a4e2933e6064ed2226419a92bcc016216d0888ee3586037e1c"
    }
   },
   "ikoka_stick_nrf_22dbm_companion_radio_usb": {
    "device": "ikoka_stick_nrf_22dbm",
    "role": "companion_usb",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/ikoka_stick_nrf_22dbm_companion_radio_usb-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/ikoka_stick_nrf_22dbm_companion_radio_usb-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/ikoka_stick_nrf_22dbm_companion_radio_usb-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/ikoka_stick_nrf_22dbm_companion_radio_usb-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "6a396daf0dfd06abcadeac9ee559a2886585673dacec3f33ab654cc0bdcb4b6e"
    }
   },
   "ikoka_stick_nrf_30dbm_companion_radio_ble": {
    "device": "ikoka_stick_nrf_30dbm",
    "role": "companion_ble",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/ikoka_stick_nrf_30dbm_companion_radio_ble-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/ikoka_stick_nrf_30dbm_companion_radio_ble-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/ikoka_stick_nrf_30dbm_companion_radio_ble-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/ikoka_stick_nrf_30dbm_companion_radio_ble-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "370a1fa696335cf2f9b92e02459e84fa1a4a73c2449191652643053beb9b962c"
    }
   },
   "ikoka_stick_nrf_30dbm_companion_radio_usb": {
    "device": "ikoka_stick_nrf_30dbm",
    "role": "companion_usb",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/ikoka_stick_nrf_30dbm_companion_radio_usb-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/ikoka_stick_nrf_30dbm_companion_radio_usb-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/ikoka_stick_nrf_30dbm_companion_radio_usb-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/ikoka_stick_nrf_30dbm_companion_radio_usb-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "6def141be7034ccd1442d78b3c61ac75a68fa9d8dba03d6f7faf8278a0238c19"
    }
   },
   "ikoka_stick_nrf_33dbm_companion_radio_ble": {
    "device": "ikoka_stick_nrf_33dbm",
    "role": "companion_ble",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/ikoka_stick_nrf_33dbm_companion_radio_ble-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/ikoka_stick_nrf_33dbm_companion_radio_ble-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/ikoka_stick_nrf_33dbm_companion_radio_ble-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/ikoka_stick_nrf_33dbm_companion_radio_ble-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "09d6197d07a57809ec18db869a86f454cf0910601528f151143a98a3252f2346"
    }
   },
   "ikoka_stick_nrf_33dbm_companion_radio_usb": {
    "device": "ikoka_stick_nrf_33dbm",
    "role": "companion_usb",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/ikoka_stick_nrf_33dbm_companion_radio_usb-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/ikoka_stick_nrf_33dbm_companion_radio_usb-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/ikoka_stick_nrf_33dbm_companion_radio_usb-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/ikoka_stick_nrf_33dbm_companion_radio_usb-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "8cfd3dd1357fae2aec8dfbc506e07206ea4b9c16ba410d701be01a7fa08ba26f"
    }
   },
   "meshnology_w12_companion_radio_ble": {
    "device": "meshnology_w12",
    "role": "companion_ble",
    "files": {
-    "merged": "firmware/companion/v1.18.0/meshnology_w12_companion_radio_ble-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/companion/v1.18.0/meshnology_w12_companion_radio_ble-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/companion/v1.19.0/meshnology_w12_companion_radio_ble-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/companion/v1.19.0/meshnology_w12_companion_radio_ble-v1.19.0-sf6-a292187.bin"
    }
   },
   "meshnology_w12_companion_radio_usb": {
    "device": "meshnology_w12",
    "role": "companion_usb",
    "files": {
-    "merged": "firmware/companion/v1.18.0/meshnology_w12_companion_radio_usb-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/companion/v1.18.0/meshnology_w12_companion_radio_usb-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/companion/v1.19.0/meshnology_w12_companion_radio_usb-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/companion/v1.19.0/meshnology_w12_companion_radio_usb-v1.19.0-sf6-a292187.bin"
    }
   },
   "muzi_base_duo_companion_radio_ble": {
    "device": "muzi_base_duo",
    "role": "companion_ble",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/muzi_base_duo_companion_radio_ble-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/muzi_base_duo_companion_radio_ble-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/muzi_base_duo_companion_radio_ble-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/muzi_base_duo_companion_radio_ble-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "566c4ad80a2500dcaec91eb65e261352d2f71824341719b44f83d1b26e2884da"
    }
   },
   "muzi_base_duo_companion_radio_usb": {
    "device": "muzi_base_duo",
    "role": "companion_usb",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/muzi_base_duo_companion_radio_usb-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/muzi_base_duo_companion_radio_usb-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/muzi_base_duo_companion_radio_usb-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/muzi_base_duo_companion_radio_usb-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "01f9d35631bed836fa1a518da81664d88180e7fb279e90a246e63765173a3639"
    }
   },
   "muzi_base_duo_superIO_companion_radio_ble": {
    "device": "muzi_base_duo_superIO",
    "role": "companion_ble",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/muzi_base_duo_superIO_companion_radio_ble-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/muzi_base_duo_superIO_companion_radio_ble-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/muzi_base_duo_superIO_companion_radio_ble-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/muzi_base_duo_superIO_companion_radio_ble-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "ffa740911afe0aa6b5badef73566d1b33a5d2bb2e25fcd90e2bd50e3a2e0132c"
    }
   },
   "muzi_base_uno_companion_radio_ble": {
    "device": "muzi_base_uno",
    "role": "companion_ble",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/muzi_base_uno_companion_radio_ble-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/muzi_base_uno_companion_radio_ble-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/muzi_base_uno_companion_radio_ble-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/muzi_base_uno_companion_radio_ble-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "fd82a004749b9009d4a7d092057f8263a0bc05e408e2193d9682f1758fc2e6a6"
    }
   },
   "muzi_base_uno_companion_radio_usb": {
    "device": "muzi_base_uno",
    "role": "companion_usb",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/muzi_base_uno_companion_radio_usb-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/muzi_base_uno_companion_radio_usb-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/muzi_base_uno_companion_radio_usb-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/muzi_base_uno_companion_radio_usb-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "8c6621c930b11261c75ab8980a16d347ceb4979da24a8efd0b2632c1c4c14c53"
    }
   },
   "muzi_base_uno_superIO_companion_radio_ble": {
    "device": "muzi_base_uno_superIO",
    "role": "companion_ble",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/muzi_base_uno_superIO_companion_radio_ble-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/muzi_base_uno_superIO_companion_radio_ble-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/muzi_base_uno_superIO_companion_radio_ble-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/muzi_base_uno_superIO_companion_radio_ble-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "2fb42bdc5f96b6e66e25e76dffe1d3f350385578a3793dab0e2a36158a93008f"
+   }
+  },
+  "nucleo_wl55jc_companion_radio_usb": {
+   "device": "nucleo_wl55jc",
+   "role": "companion_usb",
+   "files": {
+    "bin": "firmware/companion/v1.19.0/nucleo_wl55jc_companion_radio_usb-v1.19.0-sf6-a292187.bin",
+    "hex": "firmware/companion/v1.19.0/nucleo_wl55jc_companion_radio_usb-v1.19.0-sf6-a292187.hex"
    }
   },
   "t1000e_companion_radio_ble": {
    "device": "t1000e",
    "role": "companion_ble",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/t1000e_companion_radio_ble-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/t1000e_companion_radio_ble-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/t1000e_companion_radio_ble-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/t1000e_companion_radio_ble-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "62c5a783eec492da8045252cafd0d74ded66f14fba8897a335dee7f79acf09b1"
    }
   },
   "t1000e_companion_radio_usb": {
    "device": "t1000e",
    "role": "companion_usb",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/t1000e_companion_radio_usb-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/companion/v1.18.0/t1000e_companion_radio_usb-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/companion/v1.19.0/t1000e_companion_radio_usb-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/companion/v1.19.0/t1000e_companion_radio_usb-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "7dd76ffb8643b33106f9cf82e31616c7add589507e1e382200543a98f20d0c11"
    }
   },
   "waveshare_rp2040_lora_companion_radio_usb": {
    "device": "waveshare_rp2040_lora",
    "role": "companion_usb",
    "files": {
-    "bin": "firmware/companion/v1.18.0/waveshare_rp2040_lora_companion_radio_usb-v1.18.0-sf6-81dbae5.bin",
-    "uf2": "firmware/companion/v1.18.0/waveshare_rp2040_lora_companion_radio_usb-v1.18.0-sf6-81dbae5.uf2"
+    "bin": "firmware/companion/v1.19.0/waveshare_rp2040_lora_companion_radio_usb-v1.19.0-sf6-a292187.bin",
+    "uf2": "firmware/companion/v1.19.0/waveshare_rp2040_lora_companion_radio_usb-v1.19.0-sf6-a292187.uf2"
    }
   },
   "wio-e5-mini_companion_radio_usb": {
    "device": "wio-e5-mini",
    "role": "companion_usb",
    "files": {
-    "bin": "firmware/companion/v1.18.0/wio-e5-mini_companion_radio_usb-v1.18.0-sf6-81dbae5.bin",
-    "hex": "firmware/companion/v1.18.0/wio-e5-mini_companion_radio_usb-v1.18.0-sf6-81dbae5.hex"
+    "bin": "firmware/companion/v1.19.0/wio-e5-mini_companion_radio_usb-v1.19.0-sf6-a292187.bin",
+    "hex": "firmware/companion/v1.19.0/wio-e5-mini_companion_radio_usb-v1.19.0-sf6-a292187.hex"
    }
   },
   "wio-e5_companion_radio_usb": {
    "device": "wio-e5",
    "role": "companion_usb",
    "files": {
-    "bin": "firmware/companion/v1.18.0/wio-e5_companion_radio_usb-v1.18.0-sf6-81dbae5.bin",
-    "hex": "firmware/companion/v1.18.0/wio-e5_companion_radio_usb-v1.18.0-sf6-81dbae5.hex"
+    "bin": "firmware/companion/v1.19.0/wio-e5_companion_radio_usb-v1.19.0-sf6-a292187.bin",
+    "hex": "firmware/companion/v1.19.0/wio-e5_companion_radio_usb-v1.19.0-sf6-a292187.hex"
    }
   },
   "wio_wm1110_companion_radio_ble": {
    "device": "wio_wm1110",
    "role": "companion_ble",
    "files": {
-    "uf2": "firmware/companion/v1.18.0/wio_wm1110_companion_radio_ble-v1.18.0-sf6-81dbae5.uf2"
+    "uf2": "firmware/companion/v1.19.0/wio_wm1110_companion_radio_ble-v1.19.0-sf6-a292187.uf2"
    }
   }
  }

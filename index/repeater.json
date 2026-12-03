@@ -1,782 +1,876 @@
 {
  "type": "repeater",
- "version": "v1.18.0",
- "upstream": "repeater-v1.18.0",
- "built": "2026-11-17T05:29:46Z",
+ "version": "v1.19.0",
+ "upstream": "repeater-v1.19.0",
+ "built": "2026-12-03T17:33:55Z",
  "targets": {
   "Ebyte_EoRa-S3_Repeater": {
    "device": "Ebyte_EoRa-S3",
    "role": "repeater",
    "files": {
-    "merged": "firmware/repeater/v1.18.0/Ebyte_EoRa-S3_Repeater-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/repeater/v1.18.0/Ebyte_EoRa-S3_Repeater-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/repeater/v1.19.0/Ebyte_EoRa-S3_Repeater-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/repeater/v1.19.0/Ebyte_EoRa-S3_Repeater-v1.19.0-sf6-a292187.bin"
    }
   },
   "GAT562_30S_Mesh_Kit_repeater": {
    "device": "GAT562_30S_Mesh_Kit",
    "role": "repeater",
    "files": {
-    "uf2": "firmware/repeater/v1.18.0/GAT562_30S_Mesh_Kit_repeater-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/repeater/v1.18.0/GAT562_30S_Mesh_Kit_repeater-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/repeater/v1.19.0/GAT562_30S_Mesh_Kit_repeater-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/repeater/v1.19.0/GAT562_30S_Mesh_Kit_repeater-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "70fc2ca85c725317f3e3540bd04d0886e677288c3b6c891558e67c3fc1e120f1"
    }
   },
   "GAT562_Mesh_EVB_Pro_repeater": {
    "device": "GAT562_Mesh_EVB_Pro",
    "role": "repeater",
    "files": {
-    "uf2": "firmware/repeater/v1.18.0/GAT562_Mesh_EVB_Pro_repeater-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/repeater/v1.18.0/GAT562_Mesh_EVB_Pro_repeater-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/repeater/v1.19.0/GAT562_Mesh_EVB_Pro_repeater-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/repeater/v1.19.0/GAT562_Mesh_EVB_Pro_repeater-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "503daa66e98dea9f9332037832c5d3450868760e8cbaf38c25069b4a5db8cae8"
    }
   },
   "GAT562_Mesh_Tracker_Pro_repeater": {
    "device": "GAT562_Mesh_Tracker_Pro",
    "role": "repeater",
    "files": {
-    "uf2": "firmware/repeater/v1.18.0/GAT562_Mesh_Tracker_Pro_repeater-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/repeater/v1.18.0/GAT562_Mesh_Tracker_Pro_repeater-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/repeater/v1.19.0/GAT562_Mesh_Tracker_Pro_repeater-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/repeater/v1.19.0/GAT562_Mesh_Tracker_Pro_repeater-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "81dddc467a8996749976580b578d0a0c7e7ec69d5a8a61f0fd616b15ad09546f"
    }
   },
   "Generic_E22_sx1262_repeater": {
    "device": "Generic_E22_sx1262",
    "role": "repeater",
    "files": {
-    "merged": "firmware/repeater/v1.18.0/Generic_E22_sx1262_repeater-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/repeater/v1.18.0/Generic_E22_sx1262_repeater-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/repeater/v1.19.0/Generic_E22_sx1262_repeater-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/repeater/v1.19.0/Generic_E22_sx1262_repeater-v1.19.0-sf6-a292187.bin"
    }
   },
   "Generic_E22_sx1268_repeater": {
    "device": "Generic_E22_sx1268",
    "role": "repeater",
    "files": {
-    "merged": "firmware/repeater/v1.18.0/Generic_E22_sx1268_repeater-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/repeater/v1.18.0/Generic_E22_sx1268_repeater-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/repeater/v1.19.0/Generic_E22_sx1268_repeater-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/repeater/v1.19.0/Generic_E22_sx1268_repeater-v1.19.0-sf6-a292187.bin"
    }
   },
   "Heltec_E213_repeater": {
    "device": "Heltec_E213",
    "role": "repeater",
    "files": {
-    "merged": "firmware/repeater/v1.18.0/Heltec_E213_repeater-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/repeater/v1.18.0/Heltec_E213_repeater-v1.18.0-sf6-81dbae5.bin"
-   }
-  },
-  "Heltec_E290_repeater": {
-   "device": "Heltec_E290",
-   "role": "repeater",
-   "files": {
-    "merged": "firmware/repeater/v1.18.0/Heltec_E290_repeater-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/repeater/v1.18.0/Heltec_E290_repeater-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/repeater/v1.19.0/Heltec_E213_repeater-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/repeater/v1.19.0/Heltec_E213_repeater-v1.19.0-sf6-a292187.bin"
    }
   },
   "Heltec_WSL3_repeater": {
    "device": "Heltec_WSL3",
    "role": "repeater",
    "files": {
-    "merged": "firmware/repeater/v1.18.0/Heltec_WSL3_repeater-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/repeater/v1.18.0/Heltec_WSL3_repeater-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/repeater/v1.19.0/Heltec_WSL3_repeater-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/repeater/v1.19.0/Heltec_WSL3_repeater-v1.19.0-sf6-a292187.bin"
    }
   },
   "Heltec_Wireless_Paper_repeater": {
    "device": "Heltec_Wireless_Paper",
    "role": "repeater",
    "files": {
-    "merged": "firmware/repeater/v1.18.0/Heltec_Wireless_Paper_repeater-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/repeater/v1.18.0/Heltec_Wireless_Paper_repeater-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/repeater/v1.19.0/Heltec_Wireless_Paper_repeater-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/repeater/v1.19.0/Heltec_Wireless_Paper_repeater-v1.19.0-sf6-a292187.bin"
    }
   },
   "Heltec_Wireless_Tracker_repeater": {
    "device": "Heltec_Wireless_Tracker",
    "role": "repeater",
    "files": {
-    "merged": "firmware/repeater/v1.18.0/Heltec_Wireless_Tracker_repeater-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/repeater/v1.18.0/Heltec_Wireless_Tracker_repeater-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/repeater/v1.19.0/Heltec_Wireless_Tracker_repeater-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/repeater/v1.19.0/Heltec_Wireless_Tracker_repeater-v1.19.0-sf6-a292187.bin"
    }
   },
   "Heltec_ct62_repeater": {
    "device": "Heltec_ct62",
    "role": "repeater",
    "files": {
-    "merged": "firmware/repeater/v1.18.0/Heltec_ct62_repeater-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/repeater/v1.18.0/Heltec_ct62_repeater-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/repeater/v1.19.0/Heltec_ct62_repeater-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/repeater/v1.19.0/Heltec_ct62_repeater-v1.19.0-sf6-a292187.bin"
    }
   },
   "Heltec_mesh_solar_repeater": {
    "device": "Heltec_mesh_solar",
    "role": "repeater",
    "files": {
-    "uf2": "firmware/repeater/v1.18.0/Heltec_mesh_solar_repeater-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/repeater/v1.18.0/Heltec_mesh_solar_repeater-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/repeater/v1.19.0/Heltec_mesh_solar_repeater-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/repeater/v1.19.0/Heltec_mesh_solar_repeater-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "bfaac19d15f6075eb90ccf09701bf81b68dc3516c5318c2ee6a932e5c71aad8f"
    }
   },
   "Heltec_t096_repeater": {
    "device": "Heltec_t096",
    "role": "repeater",
    "files": {
-    "uf2": "firmware/repeater/v1.18.0/Heltec_t096_repeater-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/repeater/v1.18.0/Heltec_t096_repeater-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/repeater/v1.19.0/Heltec_t096_repeater-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/repeater/v1.19.0/Heltec_t096_repeater-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "f87784f7b3a89ef26ba90c6660d742e603034ba5297c943ccc72a46871a246e5"
    }
   },
   "Heltec_t114_repeater": {
    "device": "Heltec_t114",
    "role": "repeater",
    "files": {
-    "uf2": "firmware/repeater/v1.18.0/Heltec_t114_repeater-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/repeater/v1.18.0/Heltec_t114_repeater-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/repeater/v1.19.0/Heltec_t114_repeater-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/repeater/v1.19.0/Heltec_t114_repeater-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "3cc1b4c9d3ac2901638e9eb183e58f347a7594542c1b8d04055d33d83cbcc584"
    }
   },
   "Heltec_t114_without_display_repeater": {
    "device": "Heltec_t114_without_display",
    "role": "repeater",
    "files": {
-    "uf2": "firmware/repeater/v1.18.0/Heltec_t114_without_display_repeater-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/repeater/v1.18.0/Heltec_t114_without_display_repeater-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/repeater/v1.19.0/Heltec_t114_without_display_repeater-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/repeater/v1.19.0/Heltec_t114_without_display_repeater-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "acdb4ea21ee97c8f98e2591a764ee0624a3ce9964ef28d03de2583dbd878c93e"
    }
   },
   "Heltec_t1_repeater": {
    "device": "Heltec_t1",
    "role": "repeater",
    "files": {
-    "uf2": "firmware/repeater/v1.18.0/Heltec_t1_repeater-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/repeater/v1.18.0/Heltec_t1_repeater-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/repeater/v1.19.0/Heltec_t1_repeater-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/repeater/v1.19.0/Heltec_t1_repeater-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "e8b92f25b3e13d7548cb13e53da62521bdf1a3a807ba5d4630477e3fea4a7ff7"
    }
   },
   "Heltec_tower_v2_repeater": {
    "device": "Heltec_tower_v2",
    "role": "repeater",
    "files": {
-    "uf2": "firmware/repeater/v1.18.0/Heltec_tower_v2_repeater-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/repeater/v1.18.0/Heltec_tower_v2_repeater-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/repeater/v1.19.0/Heltec_tower_v2_repeater-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/repeater/v1.19.0/Heltec_tower_v2_repeater-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "5934d9d687dee1edef876c494003392ca15446b228993259b67ed572e80018d2"
    }
   },
   "Heltec_v2_repeater": {
    "device": "Heltec_v2",
    "role": "repeater",
    "files": {
-    "merged": "firmware/repeater/v1.18.0/Heltec_v2_repeater-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/repeater/v1.18.0/Heltec_v2_repeater-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/repeater/v1.19.0/Heltec_v2_repeater-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/repeater/v1.19.0/Heltec_v2_repeater-v1.19.0-sf6-a292187.bin"
    }
   },
   "Heltec_v3_repeater": {
    "device": "Heltec_v3",
    "role": "repeater",
    "files": {
-    "merged": "firmware/repeater/v1.18.0/Heltec_v3_repeater-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/repeater/v1.18.0/Heltec_v3_repeater-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/repeater/v1.19.0/Heltec_v3_repeater-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/repeater/v1.19.0/Heltec_v3_repeater-v1.19.0-sf6-a292187.bin"
    }
   },
   "KeepteenLT1_repeater": {
    "device": "KeepteenLT1",
    "role": "repeater",
    "files": {
-    "uf2": "firmware/repeater/v1.18.0/KeepteenLT1_repeater-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/repeater/v1.18.0/KeepteenLT1_repeater-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/repeater/v1.19.0/KeepteenLT1_repeater-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/repeater/v1.19.0/KeepteenLT1_repeater-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "53eae6db9064b0db1373b5d46c459f1a9f9be8cdb66802a0b8e691c9387f72a3"
    }
   },
   "LilyGo_T-Echo-Lite_repeater": {
    "device": "LilyGo_T-Echo-Lite",
    "role": "repeater",
    "files": {
-    "uf2": "firmware/repeater/v1.18.0/LilyGo_T-Echo-Lite_repeater-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/repeater/v1.18.0/LilyGo_T-Echo-Lite_repeater-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/repeater/v1.19.0/LilyGo_T-Echo-Lite_repeater-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/repeater/v1.19.0/LilyGo_T-Echo-Lite_repeater-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "df606c773643150c5b8a8bd42dc1927290aa7bc095b5b537213ed1b57641154c"
    }
   },
   "LilyGo_T-Echo_Card_repeater": {
    "device": "LilyGo_T-Echo_Card",
    "role": "repeater",
    "files": {
-    "uf2": "firmware/repeater/v1.18.0/LilyGo_T-Echo_Card_repeater-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/repeater/v1.18.0/LilyGo_T-Echo_Card_repeater-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/repeater/v1.19.0/LilyGo_T-Echo_Card_repeater-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/repeater/v1.19.0/LilyGo_T-Echo_Card_repeater-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "db5749918e0bdac51e9dc82ef63cb6de2ca13c02a73cf25c09872c690090164a"
    }
   },
   "LilyGo_T-Echo_repeater": {
    "device": "LilyGo_T-Echo",
    "role": "repeater",
    "files": {
-    "uf2": "firmware/repeater/v1.18.0/LilyGo_T-Echo_repeater-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/repeater/v1.18.0/LilyGo_T-Echo_repeater-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/repeater/v1.19.0/LilyGo_T-Echo_repeater-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/repeater/v1.19.0/LilyGo_T-Echo_repeater-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "87ab02988ccfc34f9dc6778096aea7bf705544c2f9ecd7033e2b7349ee96a55d"
    }
   },
   "LilyGo_T3S3_sx1262_repeater": {
    "device": "LilyGo_T3S3_sx1262",
    "role": "repeater",
    "files": {
-    "merged": "firmware/repeater/v1.18.0/LilyGo_T3S3_sx1262_repeater-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/repeater/v1.18.0/LilyGo_T3S3_sx1262_repeater-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/repeater/v1.19.0/LilyGo_T3S3_sx1262_repeater-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/repeater/v1.19.0/LilyGo_T3S3_sx1262_repeater-v1.19.0-sf6-a292187.bin"
    }
   },
   "LilyGo_T3S3_sx1276_repeater": {
    "device": "LilyGo_T3S3_sx1276",
    "role": "repeater",
    "files": {
-    "merged": "firmware/repeater/v1.18.0/LilyGo_T3S3_sx1276_repeater-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/repeater/v1.18.0/LilyGo_T3S3_sx1276_repeater-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/repeater/v1.19.0/LilyGo_T3S3_sx1276_repeater-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/repeater/v1.19.0/LilyGo_T3S3_sx1276_repeater-v1.19.0-sf6-a292187.bin"
+   }
+  },
+  "LilyGo_T3_STM32_repeater": {
+   "device": "LilyGo_T3_STM32",
+   "role": "repeater",
+   "files": {
+    "bin": "firmware/repeater/v1.19.0/LilyGo_T3_STM32_repeater-v1.19.0-sf6-a292187.bin",
+    "hex": "firmware/repeater/v1.19.0/LilyGo_T3_STM32_repeater-v1.19.0-sf6-a292187.hex"
    }
   },
   "LilyGo_TBeam_1W_repeater": {
    "device": "LilyGo_TBeam_1W",
    "role": "repeater",
    "files": {
-    "merged": "firmware/repeater/v1.18.0/LilyGo_TBeam_1W_repeater-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/repeater/v1.18.0/LilyGo_TBeam_1W_repeater-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/repeater/v1.19.0/LilyGo_TBeam_1W_repeater-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/repeater/v1.19.0/LilyGo_TBeam_1W_repeater-v1.19.0-sf6-a292187.bin"
    }
   },
   "LilyGo_TDeck_repeater": {
    "device": "LilyGo_TDeck",
    "role": "repeater",
    "files": {
-    "merged": "firmware/repeater/v1.18.0/LilyGo_TDeck_repeater-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/repeater/v1.18.0/LilyGo_TDeck_repeater-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/repeater/v1.19.0/LilyGo_TDeck_repeater-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/repeater/v1.19.0/LilyGo_TDeck_repeater-v1.19.0-sf6-a292187.bin"
    }
   },
   "LilyGo_TETH_Elite_sx1262_repeater": {
    "device": "LilyGo_TETH_Elite_sx1262",
    "role": "repeater",
    "files": {
-    "merged": "firmware/repeater/v1.18.0/LilyGo_TETH_Elite_sx1262_repeater-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/repeater/v1.18.0/LilyGo_TETH_Elite_sx1262_repeater-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/repeater/v1.19.0/LilyGo_TETH_Elite_sx1262_repeater-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/repeater/v1.19.0/LilyGo_TETH_Elite_sx1262_repeater-v1.19.0-sf6-a292187.bin"
    }
   },
   "LilyGo_TLora_V2_1_1_6_repeater": {
    "device": "LilyGo_TLora_V2_1_1_6",
    "role": "repeater",
    "files": {
-    "merged": "firmware/repeater/v1.18.0/LilyGo_TLora_V2_1_1_6_repeater-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/repeater/v1.18.0/LilyGo_TLora_V2_1_1_6_repeater-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/repeater/v1.19.0/LilyGo_TLora_V2_1_1_6_repeater-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/repeater/v1.19.0/LilyGo_TLora_V2_1_1_6_repeater-v1.19.0-sf6-a292187.bin"
    }
   },
   "LilyGo_T_Impulse_Plus_repeater": {
    "device": "LilyGo_T_Impulse_Plus",
    "role": "repeater",
    "files": {
-    "uf2": "firmware/repeater/v1.18.0/LilyGo_T_Impulse_Plus_repeater-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/repeater/v1.18.0/LilyGo_T_Impulse_Plus_repeater-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/repeater/v1.19.0/LilyGo_T_Impulse_Plus_repeater-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/repeater/v1.19.0/LilyGo_T_Impulse_Plus_repeater-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "4868034d1b8f51315619a8ccc53aa4a332600216d6e7bbf3d37e2b4417c2f40c"
    }
   },
   "M5Stack_Unit_C6L_repeater": {
    "device": "M5Stack_Unit_C6L",
    "role": "repeater",
    "files": {
-    "merged": "firmware/repeater/v1.18.0/M5Stack_Unit_C6L_repeater-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/repeater/v1.18.0/M5Stack_Unit_C6L_repeater-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/repeater/v1.19.0/M5Stack_Unit_C6L_repeater-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/repeater/v1.19.0/M5Stack_Unit_C6L_repeater-v1.19.0-sf6-a292187.bin"
    }
   },
   "MeshTracker_X1_repeater": {
    "device": "MeshTracker_X1",
    "role": "repeater",
    "files": {
-    "uf2": "firmware/repeater/v1.18.0/MeshTracker_X1_repeater-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/repeater/v1.18.0/MeshTracker_X1_repeater-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/repeater/v1.19.0/MeshTracker_X1_repeater-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/repeater/v1.19.0/MeshTracker_X1_repeater-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "1e5c5312f7e2e11e2e8c833fc7bf5a66c09d6d704d98eeb5eb6ab81039d7a930"
    }
   },
   "Mesh_pocket_repeater": {
    "device": "Mesh_pocket",
    "role": "repeater",
    "files": {
-    "uf2": "firmware/repeater/v1.18.0/Mesh_pocket_repeater-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/repeater/v1.18.0/Mesh_pocket_repeater-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/repeater/v1.19.0/Mesh_pocket_repeater-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/repeater/v1.19.0/Mesh_pocket_repeater-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "6644adbbb29d74165e1fe6c9fc7f6a2cd15a5711ab36aea7a8863690fc0d1a7b"
    }
   },
   "Meshadventurer_sx1262_repeater": {
    "device": "Meshadventurer_sx1262",
    "role": "repeater",
    "files": {
-    "merged": "firmware/repeater/v1.18.0/Meshadventurer_sx1262_repeater-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/repeater/v1.18.0/Meshadventurer_sx1262_repeater-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/repeater/v1.19.0/Meshadventurer_sx1262_repeater-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/repeater/v1.19.0/Meshadventurer_sx1262_repeater-v1.19.0-sf6-a292187.bin"
    }
   },
   "Meshadventurer_sx1268_repeater": {
    "device": "Meshadventurer_sx1268",
    "role": "repeater",
    "files": {
-    "merged": "firmware/repeater/v1.18.0/Meshadventurer_sx1268_repeater-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/repeater/v1.18.0/Meshadventurer_sx1268_repeater-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/repeater/v1.19.0/Meshadventurer_sx1268_repeater-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/repeater/v1.19.0/Meshadventurer_sx1268_repeater-v1.19.0-sf6-a292187.bin"
    }
   },
   "Minewsemi_me25ls01_repeater": {
    "device": "Minewsemi_me25ls01",
    "role": "repeater",
    "files": {
-    "uf2": "firmware/repeater/v1.18.0/Minewsemi_me25ls01_repeater-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/repeater/v1.18.0/Minewsemi_me25ls01_repeater-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/repeater/v1.19.0/Minewsemi_me25ls01_repeater-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/repeater/v1.19.0/Minewsemi_me25ls01_repeater-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "48285ea689d1228f1ca45c45686fdba2dbf1ec0d3ddf923266338f0417938402"
    }
   },
   "Nano_G2_Ultra_repeater": {
    "device": "Nano_G2_Ultra",
    "role": "repeater",
    "files": {
-    "uf2": "firmware/repeater/v1.18.0/Nano_G2_Ultra_repeater-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/repeater/v1.18.0/Nano_G2_Ultra_repeater-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/repeater/v1.19.0/Nano_G2_Ultra_repeater-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/repeater/v1.19.0/Nano_G2_Ultra_repeater-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "7914295ae73c035a13f58bbe874bb729e9b2f8bfed6190b19b7c1464a4b1a053"
+   }
+  },
+  "Pico2W_repeater": {
+   "device": "Pico2W",
+   "role": "repeater",
+   "files": {
+    "bin": "firmware/repeater/v1.19.0/Pico2W_repeater-v1.19.0-sf6-a292187.bin",
+    "uf2": "firmware/repeater/v1.19.0/Pico2W_repeater-v1.19.0-sf6-a292187.uf2"
    }
   },
   "PicoW_repeater": {
    "device": "PicoW",
    "role": "repeater",
    "files": {
-    "bin": "firmware/repeater/v1.18.0/PicoW_repeater-v1.18.0-sf6-81dbae5.bin",
-    "uf2": "firmware/repeater/v1.18.0/PicoW_repeater-v1.18.0-sf6-81dbae5.uf2"
+    "bin": "firmware/repeater/v1.19.0/PicoW_repeater-v1.19.0-sf6-a292187.bin",
+    "uf2": "firmware/repeater/v1.19.0/PicoW_repeater-v1.19.0-sf6-a292187.uf2"
    }
   },
   "ProMicro_repeater": {
    "device": "ProMicro",
    "role": "repeater",
    "files": {
-    "uf2": "firmware/repeater/v1.18.0/ProMicro_repeater-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/repeater/v1.18.0/ProMicro_repeater-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/repeater/v1.19.0/ProMicro_repeater-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/repeater/v1.19.0/ProMicro_repeater-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "25b9480b2f0588507bdb84e126b0dbe7d45228972fef603ec49f24a722709a3d"
    }
   },
   "R1Neo_repeater": {
    "device": "R1Neo",
    "role": "repeater",
    "files": {
-    "uf2": "firmware/repeater/v1.18.0/R1Neo_repeater-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/repeater/v1.18.0/R1Neo_repeater-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/repeater/v1.19.0/R1Neo_repeater-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/repeater/v1.19.0/R1Neo_repeater-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "e2c981be5c30ba6263d710774b80b7e133540f2ad3812820d95c0280a5ac24a5"
    }
   },
   "RAK_11310_repeater": {
    "device": "RAK_11310",
    "role": "repeater",
    "files": {
-    "bin": "firmware/repeater/v1.18.0/RAK_11310_repeater-v1.18.0-sf6-81dbae5.bin",
-    "uf2": "firmware/repeater/v1.18.0/RAK_11310_repeater-v1.18.0-sf6-81dbae5.uf2"
+    "bin": "firmware/repeater/v1.19.0/RAK_11310_repeater-v1.19.0-sf6-a292187.bin",
+    "uf2": "firmware/repeater/v1.19.0/RAK_11310_repeater-v1.19.0-sf6-a292187.uf2"
    }
   },
   "RAK_3112_repeater": {
    "device": "RAK_3112",
    "role": "repeater",
    "files": {
-    "merged": "firmware/repeater/v1.18.0/RAK_3112_repeater-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/repeater/v1.18.0/RAK_3112_repeater-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/repeater/v1.19.0/RAK_3112_repeater-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/repeater/v1.19.0/RAK_3112_repeater-v1.19.0-sf6-a292187.bin"
    }
   },
   "RAK_3401_repeater": {
    "device": "RAK_3401",
    "role": "repeater",
    "files": {
-    "uf2": "firmware/repeater/v1.18.0/RAK_3401_repeater-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/repeater/v1.18.0/RAK_3401_repeater-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/repeater/v1.19.0/RAK_3401_repeater-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/repeater/v1.19.0/RAK_3401_repeater-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "b34b198ab99a22986443671b3d8181e7169e673bd4957693c401b5e4cdaa0cbe"
    }
   },
   "RAK_3x72_repeater": {
    "device": "RAK_3x72",
    "role": "repeater",
    "files": {
-    "bin": "firmware/repeater/v1.18.0/RAK_3x72_repeater-v1.18.0-sf6-81dbae5.bin",
-    "hex": "firmware/repeater/v1.18.0/RAK_3x72_repeater-v1.18.0-sf6-81dbae5.hex"
+    "bin": "firmware/repeater/v1.19.0/RAK_3x72_repeater-v1.19.0-sf6-a292187.bin",
+    "hex": "firmware/repeater/v1.19.0/RAK_3x72_repeater-v1.19.0-sf6-a292187.hex"
    }
   },
   "RAK_4631_repeater": {
    "device": "RAK_4631",
    "role": "repeater",
    "files": {
-    "uf2": "firmware/repeater/v1.18.0/RAK_4631_repeater-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/repeater/v1.18.0/RAK_4631_repeater-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/repeater/v1.19.0/RAK_4631_repeater-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/repeater/v1.19.0/RAK_4631_repeater-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "3bba376247fe6a5947884d7fd6340dc1eae7b4839eeee3eac51fd620b97c80e2"
    }
   },
   "RAK_WisMesh_Tag_repeater": {
    "device": "RAK_WisMesh_Tag",
    "role": "repeater",
    "files": {
-    "uf2": "firmware/repeater/v1.18.0/RAK_WisMesh_Tag_repeater-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/repeater/v1.18.0/RAK_WisMesh_Tag_repeater-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/repeater/v1.19.0/RAK_WisMesh_Tag_repeater-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/repeater/v1.19.0/RAK_WisMesh_Tag_repeater-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "7e010d540fd4c8406136517ca0471001dfcad996c621b3ad3073bed8ff4dea25"
    }
   },
   "SenseCap_Solar_repeater": {
    "device": "SenseCap_Solar",
    "role": "repeater",
    "files": {
-    "uf2": "firmware/repeater/v1.18.0/SenseCap_Solar_repeater-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/repeater/v1.18.0/SenseCap_Solar_repeater-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/repeater/v1.19.0/SenseCap_Solar_repeater-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/repeater/v1.19.0/SenseCap_Solar_repeater-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "0f279a804bb0d4cefaa199ca5bf7f264828b0623e38b865369bac8cc8c3dfb62"
    }
   },
   "Station_G2_logging_repeater": {
    "device": "Station_G2_logging",
    "role": "repeater",
    "files": {
-    "merged": "firmware/repeater/v1.18.0/Station_G2_logging_repeater-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/repeater/v1.18.0/Station_G2_logging_repeater-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/repeater/v1.19.0/Station_G2_logging_repeater-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/repeater/v1.19.0/Station_G2_logging_repeater-v1.19.0-sf6-a292187.bin"
    }
   },
   "Station_G2_repeater": {
    "device": "Station_G2",
    "role": "repeater",
    "files": {
-    "merged": "firmware/repeater/v1.18.0/Station_G2_repeater-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/repeater/v1.18.0/Station_G2_repeater-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/repeater/v1.19.0/Station_G2_repeater-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/repeater/v1.19.0/Station_G2_repeater-v1.19.0-sf6-a292187.bin"
    }
   },
   "Station_G3_ESP32_logging_repeater": {
    "device": "Station_G3_ESP32_logging",
    "role": "repeater",
    "files": {
-    "merged": "firmware/repeater/v1.18.0/Station_G3_ESP32_logging_repeater-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/repeater/v1.18.0/Station_G3_ESP32_logging_repeater-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/repeater/v1.19.0/Station_G3_ESP32_logging_repeater-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/repeater/v1.19.0/Station_G3_ESP32_logging_repeater-v1.19.0-sf6-a292187.bin"
    }
   },
   "Station_G3_ESP32_repeater": {
    "device": "Station_G3_ESP32",
    "role": "repeater",
    "files": {
-    "merged": "firmware/repeater/v1.18.0/Station_G3_ESP32_repeater-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/repeater/v1.18.0/Station_G3_ESP32_repeater-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/repeater/v1.19.0/Station_G3_ESP32_repeater-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/repeater/v1.19.0/Station_G3_ESP32_repeater-v1.19.0-sf6-a292187.bin"
    }
   },
   "T_Beam_S3_Supreme_SX1262_repeater": {
    "device": "T_Beam_S3_Supreme_SX1262",
    "role": "repeater",
    "files": {
-    "merged": "firmware/repeater/v1.18.0/T_Beam_S3_Supreme_SX1262_repeater-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/repeater/v1.18.0/T_Beam_S3_Supreme_SX1262_repeater-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/repeater/v1.19.0/T_Beam_S3_Supreme_SX1262_repeater-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/repeater/v1.19.0/T_Beam_S3_Supreme_SX1262_repeater-v1.19.0-sf6-a292187.bin"
    }
   },
   "Tbeam_SX1262_repeater": {
    "device": "Tbeam_SX1262",
    "role": "repeater",
    "files": {
-    "merged": "firmware/repeater/v1.18.0/Tbeam_SX1262_repeater-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/repeater/v1.18.0/Tbeam_SX1262_repeater-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/repeater/v1.19.0/Tbeam_SX1262_repeater-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/repeater/v1.19.0/Tbeam_SX1262_repeater-v1.19.0-sf6-a292187.bin"
    }
   },
   "Tbeam_SX1276_repeater": {
    "device": "Tbeam_SX1276",
    "role": "repeater",
    "files": {
-    "merged": "firmware/repeater/v1.18.0/Tbeam_SX1276_repeater-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/repeater/v1.18.0/Tbeam_SX1276_repeater-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/repeater/v1.19.0/Tbeam_SX1276_repeater-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/repeater/v1.19.0/Tbeam_SX1276_repeater-v1.19.0-sf6-a292187.bin"
    }
   },
   "Tenstar_C3_sx1262_repeater": {
    "device": "Tenstar_C3_sx1262",
    "role": "repeater",
    "files": {
-    "merged": "firmware/repeater/v1.18.0/Tenstar_C3_sx1262_repeater-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/repeater/v1.18.0/Tenstar_C3_sx1262_repeater-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/repeater/v1.19.0/Tenstar_C3_sx1262_repeater-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/repeater/v1.19.0/Tenstar_C3_sx1262_repeater-v1.19.0-sf6-a292187.bin"
    }
   },
   "Tenstar_C3_sx1268_repeater": {
    "device": "Tenstar_C3_sx1268",
    "role": "repeater",
    "files": {
-    "merged": "firmware/repeater/v1.18.0/Tenstar_C3_sx1268_repeater-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/repeater/v1.18.0/Tenstar_C3_sx1268_repeater-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/repeater/v1.19.0/Tenstar_C3_sx1268_repeater-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/repeater/v1.19.0/Tenstar_C3_sx1268_repeater-v1.19.0-sf6-a292187.bin"
    }
   },
   "ThinkNode_M1_repeater": {
    "device": "ThinkNode_M1",
    "role": "repeater",
    "files": {
-    "uf2": "firmware/repeater/v1.18.0/ThinkNode_M1_repeater-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/repeater/v1.18.0/ThinkNode_M1_repeater-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/repeater/v1.19.0/ThinkNode_M1_repeater-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/repeater/v1.19.0/ThinkNode_M1_repeater-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "ba5246f6d9ba387a9f78268602abbb3d9ea1571725acdb9ea8427e998937dc23"
    }
   },
   "ThinkNode_M2_Repeater": {
    "device": "ThinkNode_M2",
    "role": "repeater",
    "files": {
-    "merged": "firmware/repeater/v1.18.0/ThinkNode_M2_Repeater-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/repeater/v1.18.0/ThinkNode_M2_Repeater-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/repeater/v1.19.0/ThinkNode_M2_Repeater-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/repeater/v1.19.0/ThinkNode_M2_Repeater-v1.19.0-sf6-a292187.bin"
    }
   },
   "ThinkNode_M3_repeater": {
    "device": "ThinkNode_M3",
    "role": "repeater",
    "files": {
-    "uf2": "firmware/repeater/v1.18.0/ThinkNode_M3_repeater-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/repeater/v1.18.0/ThinkNode_M3_repeater-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/repeater/v1.19.0/ThinkNode_M3_repeater-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/repeater/v1.19.0/ThinkNode_M3_repeater-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "83d1ef49d2393d553ed728294cc84567276e6b43241242af90738bb36246a681"
    }
   },
   "ThinkNode_M4_repeater": {
    "device": "ThinkNode_M4",
    "role": "repeater",
    "files": {
-    "uf2": "firmware/repeater/v1.18.0/ThinkNode_M4_repeater-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/repeater/v1.18.0/ThinkNode_M4_repeater-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/repeater/v1.19.0/ThinkNode_M4_repeater-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/repeater/v1.19.0/ThinkNode_M4_repeater-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "3ba8a736fa9010612c1bafc3e9213e5067e14756a793421a1c29562c79e4d1ac"
    }
   },
   "ThinkNode_M5_Repeater": {
    "device": "ThinkNode_M5",
    "role": "repeater",
    "files": {
-    "merged": "firmware/repeater/v1.18.0/ThinkNode_M5_Repeater-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/repeater/v1.18.0/ThinkNode_M5_Repeater-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/repeater/v1.19.0/ThinkNode_M5_Repeater-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/repeater/v1.19.0/ThinkNode_M5_Repeater-v1.19.0-sf6-a292187.bin"
    }
   },
   "ThinkNode_M6_repeater": {
    "device": "ThinkNode_M6",
    "role": "repeater",
    "files": {
-    "uf2": "firmware/repeater/v1.18.0/ThinkNode_M6_repeater-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/repeater/v1.18.0/ThinkNode_M6_repeater-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/repeater/v1.19.0/ThinkNode_M6_repeater-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/repeater/v1.19.0/ThinkNode_M6_repeater-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "074b5f610bdea08b85986af6c3e48d6b22ce41f7142ff21277fc1cc75eb996e5"
    }
   },
   "ThinkNode_M7_repeater": {
    "device": "ThinkNode_M7",
    "role": "repeater",
    "files": {
-    "merged": "firmware/repeater/v1.18.0/ThinkNode_M7_repeater-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/repeater/v1.18.0/ThinkNode_M7_repeater-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/repeater/v1.19.0/ThinkNode_M7_repeater-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/repeater/v1.19.0/ThinkNode_M7_repeater-v1.19.0-sf6-a292187.bin"
    }
   },
   "ThinkNode_M8_repeater": {
    "device": "ThinkNode_M8",
    "role": "repeater",
    "files": {
-    "uf2": "firmware/repeater/v1.18.0/ThinkNode_M8_repeater-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/repeater/v1.18.0/ThinkNode_M8_repeater-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/repeater/v1.19.0/ThinkNode_M8_repeater-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/repeater/v1.19.0/ThinkNode_M8_repeater-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "9de60bcc1f151f102d3ba0deda2702824c76d26573088b73aaf630c081aff636"
    }
   },
   "Tiny_Relay_repeater": {
    "device": "Tiny_Relay",
    "role": "repeater",
    "files": {
-    "bin": "firmware/repeater/v1.18.0/Tiny_Relay_repeater-v1.18.0-sf6-81dbae5.bin",
-    "hex": "firmware/repeater/v1.18.0/Tiny_Relay_repeater-v1.18.0-sf6-81dbae5.hex"
+    "bin": "firmware/repeater/v1.19.0/Tiny_Relay_repeater-v1.19.0-sf6-a292187.bin",
+    "hex": "firmware/repeater/v1.19.0/Tiny_Relay_repeater-v1.19.0-sf6-a292187.hex"
    }
   },
   "Waveshare_S3_LR1121_repeater": {
    "device": "Waveshare_S3_LR1121",
    "role": "repeater",
    "files": {
-    "merged": "firmware/repeater/v1.18.0/Waveshare_S3_LR1121_repeater-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/repeater/v1.18.0/Waveshare_S3_LR1121_repeater-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/repeater/v1.19.0/Waveshare_S3_LR1121_repeater-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/repeater/v1.19.0/Waveshare_S3_LR1121_repeater-v1.19.0-sf6-a292187.bin"
    }
   },
   "WioTrackerL1-1W_repeater": {
    "device": "WioTrackerL1-1W",
    "role": "repeater",
    "files": {
-    "uf2": "firmware/repeater/v1.18.0/WioTrackerL1-1W_repeater-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/repeater/v1.18.0/WioTrackerL1-1W_repeater-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/repeater/v1.19.0/WioTrackerL1-1W_repeater-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/repeater/v1.19.0/WioTrackerL1-1W_repeater-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "a8bdd0b0614e51401ac92da89d79f3cf498b9f42a56209be24c383b56b0cee18"
+   }
+  },
+  "WioTrackerL1Eink_repeater": {
+   "device": "WioTrackerL1Eink",
+   "role": "repeater",
+   "files": {
+    "uf2": "firmware/repeater/v1.19.0/WioTrackerL1Eink_repeater-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/repeater/v1.19.0/WioTrackerL1Eink_repeater-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "aef1c49bb06166eb5ea1ab77de7a37de5218c3a5b85bbb27ec76bb71581c667e"
    }
   },
   "WioTrackerL1_repeater": {
    "device": "WioTrackerL1",
    "role": "repeater",
    "files": {
-    "uf2": "firmware/repeater/v1.18.0/WioTrackerL1_repeater-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/repeater/v1.18.0/WioTrackerL1_repeater-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/repeater/v1.19.0/WioTrackerL1_repeater-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/repeater/v1.19.0/WioTrackerL1_repeater-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "b1a253ea64368af7eada2cf0c39ff0fd2ab24a6906a06c2d6adb531c343902be"
    }
   },
   "Xiao_C3_repeater": {
    "device": "Xiao_C3",
    "role": "repeater",
    "files": {
-    "merged": "firmware/repeater/v1.18.0/Xiao_C3_repeater-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/repeater/v1.18.0/Xiao_C3_repeater-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/repeater/v1.19.0/Xiao_C3_repeater-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/repeater/v1.19.0/Xiao_C3_repeater-v1.19.0-sf6-a292187.bin"
    }
   },
   "Xiao_S3_WIO_repeater": {
    "device": "Xiao_S3_WIO",
    "role": "repeater",
    "files": {
-    "merged": "firmware/repeater/v1.18.0/Xiao_S3_WIO_repeater-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/repeater/v1.18.0/Xiao_S3_WIO_repeater-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/repeater/v1.19.0/Xiao_S3_WIO_repeater-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/repeater/v1.19.0/Xiao_S3_WIO_repeater-v1.19.0-sf6-a292187.bin"
    }
   },
   "Xiao_S3_repeater": {
    "device": "Xiao_S3",
    "role": "repeater",
    "files": {
-    "merged": "firmware/repeater/v1.18.0/Xiao_S3_repeater-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/repeater/v1.18.0/Xiao_S3_repeater-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/repeater/v1.19.0/Xiao_S3_repeater-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/repeater/v1.19.0/Xiao_S3_repeater-v1.19.0-sf6-a292187.bin"
    }
   },
   "Xiao_nrf52_repeater": {
    "device": "Xiao_nrf52",
    "role": "repeater",
    "files": {
-    "uf2": "firmware/repeater/v1.18.0/Xiao_nrf52_repeater-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/repeater/v1.18.0/Xiao_nrf52_repeater-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/repeater/v1.19.0/Xiao_nrf52_repeater-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/repeater/v1.19.0/Xiao_nrf52_repeater-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "5de88e04881a2f7f4aad669fcc1923905d9339d9938442064848a40f14e74ffc"
    }
   },
   "Xiao_rp2040_repeater": {
    "device": "Xiao_rp2040",
    "role": "repeater",
    "files": {
-    "bin": "firmware/repeater/v1.18.0/Xiao_rp2040_repeater-v1.18.0-sf6-81dbae5.bin",
-    "uf2": "firmware/repeater/v1.18.0/Xiao_rp2040_repeater-v1.18.0-sf6-81dbae5.uf2"
+    "bin": "firmware/repeater/v1.19.0/Xiao_rp2040_repeater-v1.19.0-sf6-a292187.bin",
+    "uf2": "firmware/repeater/v1.19.0/Xiao_rp2040_repeater-v1.19.0-sf6-a292187.uf2"
+   }
+  },
+  "heltec_meshpocket_v2_repeater": {
+   "device": "heltec_meshpocket_v2",
+   "role": "repeater",
+   "files": {
+    "uf2": "firmware/repeater/v1.19.0/heltec_meshpocket_v2_repeater-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/repeater/v1.19.0/heltec_meshpocket_v2_repeater-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "fe2e34dbcdee4bf05f6048907502b606202859a74f1237740b5fa70df678e288"
    }
   },
   "heltec_rc32_repeater": {
    "device": "heltec_rc32",
    "role": "repeater",
    "files": {
-    "merged": "firmware/repeater/v1.18.0/heltec_rc32_repeater-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/repeater/v1.18.0/heltec_rc32_repeater-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/repeater/v1.19.0/heltec_rc32_repeater-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/repeater/v1.19.0/heltec_rc32_repeater-v1.19.0-sf6-a292187.bin"
    }
   },
   "heltec_rc32_without_display_repeater": {
    "device": "heltec_rc32_without_display",
    "role": "repeater",
    "files": {
-    "merged": "firmware/repeater/v1.18.0/heltec_rc32_without_display_repeater-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/repeater/v1.18.0/heltec_rc32_without_display_repeater-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/repeater/v1.19.0/heltec_rc32_without_display_repeater-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/repeater/v1.19.0/heltec_rc32_without_display_repeater-v1.19.0-sf6-a292187.bin"
+   }
+  },
+  "heltec_rc52_repeater": {
+   "device": "heltec_rc52",
+   "role": "repeater",
+   "files": {
+    "uf2": "firmware/repeater/v1.19.0/heltec_rc52_repeater-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/repeater/v1.19.0/heltec_rc52_repeater-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "a9f961747e709f12c119d73dc31f219837a927fdd6321367b26c7e08bbc82aee"
+   }
+  },
+  "heltec_rc52_without_display_repeater": {
+   "device": "heltec_rc52_without_display",
+   "role": "repeater",
+   "files": {
+    "uf2": "firmware/repeater/v1.19.0/heltec_rc52_without_display_repeater-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/repeater/v1.19.0/heltec_rc52_without_display_repeater-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "e2f4dabf52a2bfdee63e29b1ee1a7202e2d5f7de9f2635970d0276472453bc7f"
    }
   },
   "heltec_tracker_v2_repeater": {
    "device": "heltec_tracker_v2",
    "role": "repeater",
    "files": {
-    "merged": "firmware/repeater/v1.18.0/heltec_tracker_v2_repeater-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/repeater/v1.18.0/heltec_tracker_v2_repeater-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/repeater/v1.19.0/heltec_tracker_v2_repeater-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/repeater/v1.19.0/heltec_tracker_v2_repeater-v1.19.0-sf6-a292187.bin"
    }
   },
   "heltec_v4_expansionkit_repeater": {
    "device": "heltec_v4_expansionkit",
    "role": "repeater",
    "files": {
-    "merged": "firmware/repeater/v1.18.0/heltec_v4_expansionkit_repeater-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/repeater/v1.18.0/heltec_v4_expansionkit_repeater-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/repeater/v1.19.0/heltec_v4_expansionkit_repeater-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/repeater/v1.19.0/heltec_v4_expansionkit_repeater-v1.19.0-sf6-a292187.bin"
    }
   },
   "heltec_v4_r8_repeater": {
    "device": "heltec_v4_r8",
    "role": "repeater",
    "files": {
-    "merged": "firmware/repeater/v1.18.0/heltec_v4_r8_repeater-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/repeater/v1.18.0/heltec_v4_r8_repeater-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/repeater/v1.19.0/heltec_v4_r8_repeater-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/repeater/v1.19.0/heltec_v4_r8_repeater-v1.19.0-sf6-a292187.bin"
    }
   },
   "heltec_v4_r8_tft_repeater": {
    "device": "heltec_v4_r8_tft",
    "role": "repeater",
    "files": {
-    "merged": "firmware/repeater/v1.18.0/heltec_v4_r8_tft_repeater-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/repeater/v1.18.0/heltec_v4_r8_tft_repeater-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/repeater/v1.19.0/heltec_v4_r8_tft_repeater-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/repeater/v1.19.0/heltec_v4_r8_tft_repeater-v1.19.0-sf6-a292187.bin"
    }
   },
   "heltec_v4_repeater": {
    "device": "heltec_v4",
    "role": "repeater",
    "files": {
-    "merged": "firmware/repeater/v1.18.0/heltec_v4_repeater-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/repeater/v1.18.0/heltec_v4_repeater-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/repeater/v1.19.0/heltec_v4_repeater-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/repeater/v1.19.0/heltec_v4_repeater-v1.19.0-sf6-a292187.bin"
    }
   },
   "heltec_v4_tft_repeater": {
    "device": "heltec_v4_tft",
    "role": "repeater",
    "files": {
-    "merged": "firmware/repeater/v1.18.0/heltec_v4_tft_repeater-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/repeater/v1.18.0/heltec_v4_tft_repeater-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/repeater/v1.19.0/heltec_v4_tft_repeater-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/repeater/v1.19.0/heltec_v4_tft_repeater-v1.19.0-sf6-a292187.bin"
    }
   },
   "ikoka_handheld_nrf_e22_30dbm_repeater": {
    "device": "ikoka_handheld_nrf_e22_30dbm",
    "role": "repeater",
    "files": {
-    "uf2": "firmware/repeater/v1.18.0/ikoka_handheld_nrf_e22_30dbm_repeater-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/repeater/v1.18.0/ikoka_handheld_nrf_e22_30dbm_repeater-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/repeater/v1.19.0/ikoka_handheld_nrf_e22_30dbm_repeater-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/repeater/v1.19.0/ikoka_handheld_nrf_e22_30dbm_repeater-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "33d0de25983b1525ad6ebbed02cd4ba54d60d1335d5d19d0b832e4fbc33220c7"
    }
   },
   "ikoka_nano_nrf_22dbm_repeater": {
    "device": "ikoka_nano_nrf_22dbm",
    "role": "repeater",
    "files": {
-    "uf2": "firmware/repeater/v1.18.0/ikoka_nano_nrf_22dbm_repeater-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/repeater/v1.18.0/ikoka_nano_nrf_22dbm_repeater-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/repeater/v1.19.0/ikoka_nano_nrf_22dbm_repeater-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/repeater/v1.19.0/ikoka_nano_nrf_22dbm_repeater-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "50406ee3b0def1801e7e8ed65a8f33eb66315fcfe9352e4438ed4523fd197a6e"
    }
   },
   "ikoka_nano_nrf_30dbm_repeater": {
    "device": "ikoka_nano_nrf_30dbm",
    "role": "repeater",
    "files": {
-    "uf2": "firmware/repeater/v1.18.0/ikoka_nano_nrf_30dbm_repeater-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/repeater/v1.18.0/ikoka_nano_nrf_30dbm_repeater-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/repeater/v1.19.0/ikoka_nano_nrf_30dbm_repeater-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/repeater/v1.19.0/ikoka_nano_nrf_30dbm_repeater-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "55f12a80edc66eb992d62db38a672553f195d14ee5c5b3e221afdee7812b4f5e"
    }
   },
   "ikoka_nano_nrf_33dbm_repeater": {
    "device": "ikoka_nano_nrf_33dbm",
    "role": "repeater",
    "files": {
-    "uf2": "firmware/repeater/v1.18.0/ikoka_nano_nrf_33dbm_repeater-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/repeater/v1.18.0/ikoka_nano_nrf_33dbm_repeater-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/repeater/v1.19.0/ikoka_nano_nrf_33dbm_repeater-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/repeater/v1.19.0/ikoka_nano_nrf_33dbm_repeater-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "c59c8a943855561d2ef985ae84e577ea080714132e27f87b2c0165e163790dbc"
    }
   },
   "ikoka_stick_nrf_22dbm_repeater": {
    "device": "ikoka_stick_nrf_22dbm",
    "role": "repeater",
    "files": {
-    "uf2": "firmware/repeater/v1.18.0/ikoka_stick_nrf_22dbm_repeater-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/repeater/v1.18.0/ikoka_stick_nrf_22dbm_repeater-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/repeater/v1.19.0/ikoka_stick_nrf_22dbm_repeater-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/repeater/v1.19.0/ikoka_stick_nrf_22dbm_repeater-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "cb605d36cd3c8e01233bc6c1060f043a07e92d6e0836842243322d8f563b55a2"
    }
   },
   "ikoka_stick_nrf_30dbm_repeater": {
    "device": "ikoka_stick_nrf_30dbm",
    "role": "repeater",
    "files": {
-    "uf2": "firmware/repeater/v1.18.0/ikoka_stick_nrf_30dbm_repeater-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/repeater/v1.18.0/ikoka_stick_nrf_30dbm_repeater-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/repeater/v1.19.0/ikoka_stick_nrf_30dbm_repeater-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/repeater/v1.19.0/ikoka_stick_nrf_30dbm_repeater-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "ee141be698d6ca68ec97179a66292153fe4085b6717b000fe3b98028f526db23"
    }
   },
   "ikoka_stick_nrf_33dbm_repeater": {
    "device": "ikoka_stick_nrf_33dbm",
    "role": "repeater",
    "files": {
-    "uf2": "firmware/repeater/v1.18.0/ikoka_stick_nrf_33dbm_repeater-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/repeater/v1.18.0/ikoka_stick_nrf_33dbm_repeater-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/repeater/v1.19.0/ikoka_stick_nrf_33dbm_repeater-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/repeater/v1.19.0/ikoka_stick_nrf_33dbm_repeater-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "d4a9349a187c5379910876ae5bde2afa0f140b667827c4aa3028c6ab98d74637"
    }
   },
   "meshnology_w12_repeater": {
    "device": "meshnology_w12",
    "role": "repeater",
    "files": {
-    "merged": "firmware/repeater/v1.18.0/meshnology_w12_repeater-v1.18.0-sf6-81dbae5-merged.bin",
-    "bin": "firmware/repeater/v1.18.0/meshnology_w12_repeater-v1.18.0-sf6-81dbae5.bin"
+    "merged": "firmware/repeater/v1.19.0/meshnology_w12_repeater-v1.19.0-sf6-a292187-merged.bin",
+    "bin": "firmware/repeater/v1.19.0/meshnology_w12_repeater-v1.19.0-sf6-a292187.bin"
    }
   },
   "muzi_base_duo_repeater": {
    "device": "muzi_base_duo",
    "role": "repeater",
    "files": {
-    "uf2": "firmware/repeater/v1.18.0/muzi_base_duo_repeater-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/repeater/v1.18.0/muzi_base_duo_repeater-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/repeater/v1.19.0/muzi_base_duo_repeater-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/repeater/v1.19.0/muzi_base_duo_repeater-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "8b8040fc1f38f72514837e9966b79e16edd2f2b07028f77880f1e396dddf6179"
    }
   },
   "muzi_base_uno_repeater": {
    "device": "muzi_base_uno",
    "role": "repeater",
    "files": {
-    "uf2": "firmware/repeater/v1.18.0/muzi_base_uno_repeater-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/repeater/v1.18.0/muzi_base_uno_repeater-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/repeater/v1.19.0/muzi_base_uno_repeater-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/repeater/v1.19.0/muzi_base_uno_repeater-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "9aba7e3c023e734848da91e936ce7c802268891cbce336732c478abae8d317c1"
+   }
+  },
+  "nucleo_wl55jc_repeater": {
+   "device": "nucleo_wl55jc",
+   "role": "repeater",
+   "files": {
+    "bin": "firmware/repeater/v1.19.0/nucleo_wl55jc_repeater-v1.19.0-sf6-a292187.bin",
+    "hex": "firmware/repeater/v1.19.0/nucleo_wl55jc_repeater-v1.19.0-sf6-a292187.hex"
    }
   },
   "t1000e_repeater": {
    "device": "t1000e",
    "role": "repeater",
    "files": {
-    "uf2": "firmware/repeater/v1.18.0/t1000e_repeater-v1.18.0-sf6-81dbae5.uf2",
-    "zip": "firmware/repeater/v1.18.0/t1000e_repeater-v1.18.0-sf6-81dbae5.zip"
+    "uf2": "firmware/repeater/v1.19.0/t1000e_repeater-v1.19.0-sf6-a292187.uf2",
+    "zip": "firmware/repeater/v1.19.0/t1000e_repeater-v1.19.0-sf6-a292187.zip",
+    "zip_sha256": "a18e0c106c52e949a0c8dc4cdcc2ffb3722c119a0918222993c093096458eecc"
    }
   },
   "waveshare_rp2040_lora_repeater": {
    "device": "waveshare_rp2040_lora",
    "role": "repeater",
    "files": {
-    "bin": "firmware/repeater/v1.18.0/waveshare_rp2040_lora_repeater-v1.18.0-sf6-81dbae5.bin",
-    "uf2": "firmware/repeater/v1.18.0/waveshare_rp2040_lora_repeater-v1.18.0-sf6-81dbae5.uf2"
+    "bin": "firmware/repeater/v1.19.0/waveshare_rp2040_lora_repeater-v1.19.0-sf6-a292187.bin",
+    "uf2": "firmware/repeater/v1.19.0/waveshare_rp2040_lora_repeater-v1.19.0-sf6-a292187.uf2"
    }
   },
   "wio-e5-mini_repeater": {
    "device": "wio-e5-mini",
    "role": "repeater",
    "files": {
-    "bin": "firmware/repeater/v1.18.0/wio-e5-mini_repeater-v1.18.0-sf6-81dbae5.bin",
-    "hex": "firmware/repeater/v1.18.0/wio-e5-mini_repeater-v1.18.0-sf6-81dbae5.hex"
+    "bin": "firmware/repeater/v1.19.0/wio-e5-mini_repeater-v1.19.0-sf6-a292187.bin",
+    "hex": "firmware/repeater/v1.19.0/wio-e5-mini_repeater-v1.19.0-sf6-a292187.hex"
    }
   },
   "wio-e5_repeater": {
    "device": "wio-e5",
    "role": "repeater",
    "files": {
-    "bin": "firmware/repeater/v1.18.0/wio-e5_repeater-v1.18.0-sf6-81dbae5.bin",
-    "hex": "firmware/repeater/v1.18.0/wio-e5_repeater-v1.18.0-sf6-81dbae5.hex"
+    "bin": "firmware/repeater/v1.19.0/wio-e5_repeater-v1.19.0-sf6-a292187.bin",
+    "hex": "firmware/repeater/v1.19.0/wio-e5_repeater-v1.19.0-sf6-a292187.hex"
    }
   },
   "wio_wm1110_repeater": {
    "device": "wio_wm1110",
    "role": "repeater",
    "files": {
-    "uf2": "firmware/repeater/v1.18.0/wio_wm1110_repeater-v1.18.0-sf6-81dbae5.uf2"
+    "uf2": "firmware/repeater/v1.19.0/wio_wm1110_repeater-v1.19.0-sf6-a292187.uf2"
    }
   }
  }
