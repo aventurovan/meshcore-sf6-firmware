@@ -219,12 +219,12 @@ $SPIS = [
         <h2>Zarządzanie repeaterem z telefonu</h2>
         <ol class="msi-steps">
           <li>Narzędzia → <b>Moje repeatery</b> → wyszukaj repeater wśród kontaktów i dodaj go.</li>
-          <li>Wpisz hasło – zapisze się w bezpiecznym magazynie telefonu (Keychain / Keystore). „Wyloguj” pozwala zalogować się innym hasłem (np. z gościa na admina).</li>
+          <li>Wpisz hasło – zapisze się w bezpiecznym magazynie telefonu (Keychain / Keystore). Przy repeaterze widać rolę: Admin, Tylko odczyt (hasło tylko do odczytu, MeshCore 1.19), Odczyt i zapis albo Gość. „Wyloguj” pozwala zalogować się innym hasłem (np. z gościa na admina).</li>
           <li>Po zalogowaniu: status, telemetria, sąsiedzi, filtr pakietów, advert, restart i konsola CLI.</li>
         </ol>
         <ul class="msi-list">
           <li>W statusie m.in. bateria z procentem, a dla administratora <b>zegar repeatera z datą</b> i <b>wersja firmware</b>.</li>
-          <li><b>Ustawienia</b> (administrator) – wszystkie ustawienia repeatera jak w oficjalnej aplikacji: nazwa, lokalizacja, właściciel, radio, moc, repeat, skoki floodu, wykrywanie pętli, adverty, hasła, regiony, oszczędzanie energii, GPS, odbiornik, tymczasowe radio, klucz prywatny, czyszczenie statystyk. Po wejściu czytane są tylko Podstawowe i Radio, pozostałe sekcje – po rozwinięciu. Ostatnie wartości zostają w telefonie, więc ekran otwiera się od razu.</li>
+          <li><b>Ustawienia</b> (administrator) – wszystkie ustawienia repeatera jak w oficjalnej aplikacji: nazwa, lokalizacja, właściciel, radio, moc, repeat, skoki floodu, wykrywanie pętli, adverty (od MeshCore 1.19 też lokalizacja w advercie: brak / z ustawień / z GPS), hasła (od 1.19 także hasło tylko do odczytu), regiony, oszczędzanie energii, GPS (stan po polsku), odbiornik, tymczasowe radio, klucz prywatny, czyszczenie statystyk. Po wejściu czytane są tylko Podstawowe i Radio, pozostałe sekcje – po rozwinięciu. Ostatnie wartości zostają w telefonie, więc ekran otwiera się od razu.</li>
           <li><b>Zegar</b> – synchronizacja z telefonem (ręczna albo automatyczna po zalogowaniu) i ostrzeżenie, gdy różni się o ponad 3 minuty. Gdy zegar jest <b>w przyszłości</b> – „Cofnij zegar”: restart repeatera z cofniętym zegarem, ponowne logowanie i synchronizacja.</li>
           <li>Status Twoich repeaterów odczytuje się raz na dobę albo na żądanie – można go dodać jako widżet na Pulpit.</li>
         </ul>
