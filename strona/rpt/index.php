@@ -136,14 +136,17 @@ $asset = fn($f) => '/assets/' . $f . '?v=' . filemtime(__DIR__ . '/../assets/' .
           <!-- Dostęp -->
           <div class="rp-panel" role="tabpanel" id="pan-access" aria-labelledby="tab-access" hidden>
             <h2>Hasła</h2>
-            <div class="rp-row2">
+            <div class="rp-row3">
               <label class="rp-field"><span>Nowe hasło administratora</span>
                 <span class="rp-pass"><input type="password" id="conf_admin_pass" maxlength="15" autocomplete="new-password"><button type="button" class="rp-eye" data-toggle="conf_admin_pass">Pokaż</button></span></label>
               <label class="rp-field"><span>Hasło gościa</span>
                 <span class="rp-pass"><input type="password" id="conf_guest_pass" maxlength="15" placeholder="opcjonalnie" autocomplete="new-password"><button type="button" class="rp-eye" data-toggle="conf_guest_pass">Pokaż</button></span></label>
+              <label class="rp-field"><span>Hasło tylko do odczytu <small id="roState" class="rp-muted"></small></span>
+                <span class="rp-pass"><input type="password" id="conf_ro_pass" maxlength="15" placeholder="opcjonalnie (firmware 1.19+)" autocomplete="new-password"><button type="button" class="rp-eye" data-toggle="conf_ro_pass">Pokaż</button></span></label>
             </div>
-            <p class="rp-hint">Maks. 15 znaków. Nowy repeater ma hasło administratora <code>password</code> – zmień je, inaczej każdy może nim zarządzać zdalnie.</p>
-            <div class="rp-btnrow"><span class="rp-spacer"></span><button type="button" id="btnSetPasswords" class="btn btn-green">Zapisz hasła</button></div>
+            <p class="rp-hint">Maks. 15 znaków, każde hasło inne. Nowy repeater ma hasło administratora <code>password</code> – zmień je, inaczej każdy może nim zarządzać zdalnie.
+            <b>Tylko do odczytu</b> (od MeshCore 1.19): kto zaloguje się tym hasłem, widzi status i może subskrybować telemetrię repeatera, ale nie może nic zmieniać. Puste pole – bez zmian.</p>
+            <div class="rp-btnrow"><button type="button" id="btnRoOff" class="btn btn-green-line" hidden>Wyłącz hasło tylko do odczytu</button><span class="rp-spacer"></span><button type="button" id="btnSetPasswords" class="btn btn-green">Zapisz hasła</button></div>
             <div class="rp-sep"></div>
             <h2>Uprawnienia (ACL)</h2>
             <label class="rp-field"><span>Klucz publiczny użytkownika</span>

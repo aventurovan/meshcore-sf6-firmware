@@ -61,11 +61,11 @@
   const evWarn = (t, d) => event("warn", t, d);
   const evErr = (t, d) => event("err", t, d);
 
-  const SECRET_CMD = /^(password|set guest\.password|set prv\.key)(\s+)(.+)$/i;
+  const SECRET_CMD = /^(password|set guest\.password|set ro\.password|set prv\.key)(\s+)(.+)$/i;
   const maskCmd = (cmd) => cmd.replace(SECRET_CMD, (m, a, s) => a + s + "••••••");
   function maskReply(cmd, reply) {
     const c = (cmd || "").trim().toLowerCase();
-    if (c === "get prv.key" || c === "get guest.password") return "> ••••••";
+    if (c === "get prv.key" || c === "get guest.password" || c === "get ro.password") return "> ••••••";
     if (/^password now:/i.test(reply)) return "password now: ••••••";
     return reply;
   }
@@ -326,7 +326,7 @@
 
   function resetView() {
     ["info_board", "info_fw"].forEach((id) => ($(id).textContent = "-"));
-    $("info_bl").textContent = ""; $("info_bl").title = "";
+    $("info_bl").textContent = ""; $("info_bl").title = ""; $("roState").textContent = ""; $("btnRoOff").hidden = true;
     $("devName").textContent = "Repeater"; $("devId").textContent = "ID ----";
     ["conf_pub_key", "conf_priv_key", "conf_name", "conf_freq", "conf_tx", "conf_adv_int", "conf_flood_max",
      "conf_flood_adv_int", "conf_lat", "conf_lon", "conf_dutycycle", "conf_owner_info", "conf_int_thresh",
@@ -365,6 +365,8 @@
     }
     if (/companion|room/i.test($("info_fw").title || "")) evErr("To nie wygląda na firmware repeatera", $("info_fw").title);
     await readBootloader();
+    await readRo();
+    checkFwUpdate();
     renderChecks(true);
     refreshLive();
   }
@@ -841,27 +843,65 @@
     renderChecks();
     if (report("Radio", errors, "Zapisano radio", "działa po restarcie")) askReboot("Parametry radia zaczną działać po restarcie repeatera.");
   }
-  function passProblem(a, g) {
-    for (const [p, label] of [[a, "administratora"], [g, "gościa"]]) {
+  function passProblem(a, g, r = "") {
+    for (const [p, label] of [[a, "administratora"], [g, "gościa"], [r, "tylko do odczytu"]]) {
       if (!p) continue;
       if (enc.encode(p).length > 15) return `Hasło ${label} może mieć maks. 15 znaków (bez polskich liter).`;
       if (/^\s|\s$/.test(p)) return `Hasło ${label} nie może zaczynać się ani kończyć spacją.`;
     }
+    const set = [a, g, r].filter(Boolean);
+    if (new Set(set).size < set.length) return "Każde hasło musi być inne – repeater nie przyjmie dwóch takich samych.";
     return "";
   }
-  async function savePasswords(a, g) {
+  async function savePasswords(a, g, r = "") {
     const cmds = [];
     if (a) cmds.push("password " + a);
     if (g) cmds.push("set guest.password " + g);
+    if (r) cmds.push("set ro.password " + r);
     if (!cmds.length) return true;
-    return report("Hasła", await sendAll(cmds), "Zapisano hasła", [a && "administratora", g && "gościa"].filter(Boolean).join(" i "));
+    const ok = report("Hasła", await sendAll(cmds), "Zapisano hasła", [a && "administratora", g && "gościa", r && "tylko do odczytu"].filter(Boolean).join(", "));
+    if (r) await readRo();
+    return ok;
   }
   async function onSetPasswords() {
-    const a = $("conf_admin_pass").value, g = $("conf_guest_pass").value;
-    if (!a && !g) return showModal("Brak haseł", "Wpisz nowe hasło administratora lub gościa.");
-    const p = passProblem(a, g);
+    const a = $("conf_admin_pass").value, g = $("conf_guest_pass").value, r = roSupported ? $("conf_ro_pass").value : "";
+    if (!a && !g && !r) return showModal("Brak haseł", "Wpisz nowe hasło administratora, gościa albo tylko do odczytu.");
+    const p = passProblem(a, g, r);
     if (p) return showModal("Popraw hasło", p);
-    if (await savePasswords(a, g)) { $("conf_admin_pass").value = ""; $("conf_guest_pass").value = ""; }
+    if (await savePasswords(a, g, r)) { $("conf_admin_pass").value = ""; $("conf_guest_pass").value = ""; $("conf_ro_pass").value = ""; }
+  }
+
+  /* ---------- czy jest nowszy firmware SF6 (lista z flashera) ---------- */
+  async function checkFwUpdate() {
+    const cur = ($("info_fw").title || "").match(/v?(\d+)\.(\d+)\.(\d+)/);
+    if (!cur) return;
+    try {
+      const m = await (await fetch("/flasher/manifest.json", { cache: "no-store" })).json();
+      const r = m.roles && m.roles.repeater, lv = ((r && r.version) || m.version || "").match(/v?(\d+)\.(\d+)\.(\d+)/);
+      if (!lv) return;
+      const a = cur.slice(1).map(Number), b = lv.slice(1).map(Number);
+      const older = a[0] - b[0] || a[1] - b[1] || a[2] - b[2];
+      const ver = lv.slice(1).join(".");
+      if (older < 0) evWarn("Dostępny nowszy firmware: " + ver, "na repeaterze jest " + cur[0] + ". Wgrasz go przez USB we flasherze (meshcoresouth.pl/flasher.php) – ustawienia zostają.");
+      else evOk("Firmware aktualny", cur[0] + " – najnowsza wersja SF6 to " + ver);
+    } catch {}
+  }
+
+  /* ---------- hasło tylko do odczytu (MeshCore 1.19+: ro.password) ---------- */
+  let roSupported = false;
+  async function readRo() {
+    const r = await send("get ro.password");
+    roSupported = r != null && !isErr(r) && /^>/.test(r.trim());
+    const set = roSupported && !!val(r);
+    $("conf_ro_pass").disabled = !roSupported;
+    $("conf_ro_pass").placeholder = roSupported ? (set ? "wpisz nowe, by zmienić" : "opcjonalnie") : "wymaga firmware 1.19+";
+    $("roState").textContent = roSupported ? (set ? "· ustawione" : "· wyłączone") : "";
+    $("btnRoOff").hidden = !set;
+  }
+  async function onRoOff() {
+    if (!(await confirmModal("Wyłączyć hasło tylko do odczytu?", "Logowanie tym hasłem przestanie działać. Hasła administratora i gościa zostają.", "Wyłącz"))) return;
+    report("Hasła", await sendAll(["set ro.password"]), "Wyłączono hasło tylko do odczytu", "");
+    await readRo();
   }
   async function onSetAcl() {
     const key = $("conf_acl_key").value.trim().replace(/\s+/g, ""), perm = $("conf_acl_perm").value;
@@ -1187,6 +1227,7 @@
   on("btnApplyAdvert", "click", onApplyAdvert);
   on("btnApplyRadio", "click", onApplyRadio);
   on("btnSetPasswords", "click", onSetPasswords);
+  on("btnRoOff", "click", onRoOff);
   on("btnSetACL", "click", onSetAcl);
   on("btnGenerateKey", "click", onGenerate);
   on("btnApplyKey", "click", onApplyKey);
