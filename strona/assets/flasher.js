@@ -213,7 +213,11 @@ function showNext(on) {
 }
 
 // Adafruit/Seeed: PID z bitem 0x8000 = działający firmware, bez niego = bootloader (tryb DFU)
-const inDfu = port => { const i = port.getInfo(); return [0x239a, 0x2886].includes(i.usbVendorId) && i.usbProductId != null && !(i.usbProductId & 0x8000); };
+// Port bootloadera (tryb DFU) rozpoznajemy tylko po znanych PID-ach bootloadera Adafruit/Seeed.
+// Uwaga: wiele płytek ma PID działającego firmware bez bitu 0x8000 (Wio Tracker L1 0x1667, ThinkNode M1/M3/M4/M6/M8 0x4405,
+// Heltec MeshPocket…) – zgadywanie po bicie brało je za tryb DFU i flasher nie robił restartu 1200 bps.
+const BOOT_PIDS = { 0x239a: [0x0029, 0x002a, 0x0071], 0x2886: [0x0044, 0x0045] };
+const inDfu = port => { const i = port.getInfo(); return (BOOT_PIDS[i.usbVendorId] || []).includes(i.usbProductId); };
 
 // zrozumiałe wyjaśnienie typowych błędów portu
 function explain(e) {
@@ -459,7 +463,7 @@ async function nrfStart(d, fw) {
     const vid = port.getInfo().usbVendorId;
     if (inDfu(port)) {
       UI.skip("info", "urządzenie jest już w trybie DFU"); UI.ok("dfu", "już w trybie DFU"); UI.ok("port", "ten sam port");
-      lockUi(false); return await nrfFlash(port, fw, { cont: true, touched: true });
+      lockUi(false); return await nrfFlash(port, fw, { cont: true });   // bez odpowiedzi bootloadera → sam zrobi restart 1200 bps
     }
     await readDevice(port, "info");
     setStatus("Przełączanie w tryb DFU…");
@@ -975,7 +979,7 @@ async function otafixPickAndFlash(fw, b) {
   return otafixFlash(port, fw, b, cont);
 }
 
-async function otafixFlash(port, fw, b, cont = false) {
+async function otafixFlash(port, fw, b, cont = false, touched = false) {
   if (!cont) UI.begin(OTX_STEPS(b).filter(([id]) => id !== "dfu" && id !== "port"));
   lockUi(true); setProgress(0);
   let sent = false;
@@ -984,10 +988,29 @@ async function otafixFlash(port, fw, b, cont = false) {
     const lib = await nrfLib();
     setStatus("Wgrywanie bootloadera… NIE odłączaj urządzenia");
     const ph = dfuPhases({ what: "bootloader", prepText: "bootloader przygotowuje pamięć" });
-    await lib.flashNrfDfu(port, pkg, {
-      onProgress: f => { sent = true; ph.onProgress(f); },
-      onPhase: ph.onPhase, log
-    });
+    try {
+      await lib.flashNrfDfu(port, pkg, {
+        onProgress: f => { sent = true; ph.onProgress(f); },
+        onPhase: ph.onPhase, log
+      });
+    } catch (e) {
+      // urządzenie nie było w trybie DFU (bootloader nie odpowiedział, nic nie wysłano) → restart 1200 bps i jeszcze raz
+      if (sent || touched || !/brak odpowiedzi bootloadera/i.test(e.message || "")) throw e;
+      log("Urządzenie nie jest w trybie DFU – przełączam (1200 bps)");
+      UI.run("prep", "urządzenie nie było w trybie DFU – przełączam je");
+      const vid = port.getInfo().usbVendorId;
+      await lib.touch1200(port);
+      await sleep(2500);
+      const dfu = await findDfuPort(port, vid, 4000);
+      if (!dfu) {
+        setCont(() => otafixPickAndFlash(fw, b));
+        UI.user("prep", "urządzenie przełączone – kliknij „Kontynuuj” i wybierz NOWY port");
+        setStatus("Urządzenie jest teraz w trybie DFU. Kliknij „Kontynuuj” i wybierz nowy port, który się pojawił.", "ok");
+        return;
+      }
+      lockUi(false);
+      return await otafixFlash(dfu, fw, b, true, true);
+    }
     setProgress(100);
     UI.ok("commit", blName(b) + " wgrany");
     UI.user("next", "kliknij „Wgraj teraz firmware SF6” i wybierz port urządzenia (czeka w trybie DFU bez firmware)");
