@@ -366,6 +366,7 @@
     if (/companion|room/i.test($("info_fw").title || "")) evErr("To nie wygląda na firmware repeatera", $("info_fw").title);
     await readBootloader();
     await readRo();
+    await readAdvLoc();
     checkFwUpdate();
     renderChecks(true);
     refreshLive();
@@ -558,8 +559,9 @@
         sub: g("conf_adv_int") !== "" ? (ps && ps.adv ? "60 min · 12 h · 32 skoki" : `${g("conf_adv_int")} min · ${g("conf_flood_adv_int")} h · ${g("conf_flood_max")} skoków`) : "nie odczytano", fix: "preset" },
       { key: "loop", title: "Wykrywanie pętli", st: !ps || ps.loop == null ? "unk" : ps.loop ? "ok" : "warn",
         sub: loopRead == null ? (ps ? "brak w tym firmware" : "nie odczytano") : ps.loop ? "loop.detect minimal" : `teraz ${loopRead}`, fix: "preset" },
-      { key: "loc", title: "Lokalizacja", st: g("conf_lat") === "" && !connected ? "unk" : hasLoc ? "ok" : "warn",
-        sub: hasLoc ? `${lat.toFixed(3)}, ${lon.toFixed(3)}` : "brak – nie pojawi się na mapie", fix: "loc", fixLabel: "Ustaw" },
+      { key: "loc", title: "Lokalizacja", st: g("conf_lat") === "" && !connected ? "unk" : !hasLoc ? "warn" : advLocBad() ? "bad" : "ok",
+        sub: !hasLoc ? "brak – nie pojawi się na mapie" : advLocBad() ? `nie idzie w advercie (advert.loc ${advLoc.v})` : `${lat.toFixed(3)}, ${lon.toFixed(3)}`,
+        fix: hasLoc && advLocBad() ? "advloc" : "loc", fixLabel: hasLoc && advLocBad() ? "Włącz w advercie" : "Ustaw" },
       { key: "clock", title: "Zegar", st: clockOffsetMin == null ? "unk" : Math.abs(clockOffsetMin) <= 5 ? "ok" : "bad",
         sub: clockOffsetMin == null ? "nie odczytano" : Math.abs(clockOffsetMin) <= 5 ? "zgodny z komputerem" : fmtOffset(clockOffsetMin), fix: "clock", fixLabel: "Synchronizuj" },
     ];
@@ -606,6 +608,31 @@
     if (what === "preset") return applyPreset(true);
     if (what === "clock") return syncClock();
     if (what === "loc") { selectTab("tab-basic"); $("conf_lat").focus(); }
+    if (what === "advloc") return fixAdvLoc();
+  }
+
+  /* ---------- lokalizacja w advercie: advert.loc (1.19+) / gps advert (starsze z GPS) ----------
+   * Zapisane set lat/lon idą w advercie tylko przy polityce „prefs” (domyślna). Gdy w pamięci zostało „none”
+   * (albo „share” na płytce bez GPS) – get lat/lon pokazuje pozycję, a advert idzie bez niej. */
+  let advLoc = null;   // { v: "none" | "prefs" | "share", cmd: "advert.loc" | "gps advert" } albo null (nie da się odczytać)
+  const advLocBad = () => !!advLoc && advLoc.v !== "prefs";
+  async function readAdvLoc() {
+    advLoc = null;
+    for (const [get, cmd] of [["get advert.loc", "advert.loc"], ["gps advert", "gps advert"]]) {
+      const r = await send(get);
+      const v = r != null && /^>/.test(r.trim()) ? val(r).toLowerCase() : "";
+      if (/^(none|prefs|share)$/.test(v)) { advLoc = { v, cmd }; break; }
+    }
+    if (advLocBad() && $("conf_lat").value.trim() !== "")
+      evWarn("Pozycja nie idzie w advercie", `advert.loc = ${advLoc.v} – repeater ma zapisane współrzędne, ale wysyła advert bez nich. Kliknij „Włącz w advercie” przy Lokalizacji.`);
+  }
+  const advLocCmd = () => advLoc ? (advLoc.cmd === "advert.loc" ? "set advert.loc prefs" : "gps advert prefs") : "";
+  async function fixAdvLoc() {
+    if (!advLoc) return;
+    const errors = await sendAll([advLocCmd()]);
+    await readAdvLoc();
+    renderChecks();
+    if (report("Lokalizacja w advercie", errors, "Pozycja będzie wysyłana w advercie", "advert.loc prefs")) await sendAll(["advert"]);
   }
 
   /* ---------- akcje: preset, zegar, restart ---------- */
@@ -802,9 +829,11 @@
     if (name) cmds.push("set name " + name);
     if (lat !== "") cmds.push("set lat " + (+lat).toFixed(6));
     if (lon !== "") cmds.push("set lon " + (+lon).toFixed(6));
+    if ((lat !== "" || lon !== "") && advLocBad()) cmds.push(advLocCmd());   // inaczej pozycja nie pójdzie w advercie
     if (!cmds.length) return true;
     const errors = await sendAll(cmds);
     for (const c of ["get name", "get lat", "get lon"]) await readOne(c);
+    await readAdvLoc();
     renderChecks();
     return report("Nazwa i miejsce", errors, "Zapisano nazwę i miejsce", name || "");
   }
@@ -1015,6 +1044,7 @@
     if (name) cmds.push("set name " + name);
     if (lat !== "") cmds.push("set lat " + lat);
     if (lon !== "") cmds.push("set lon " + lon);
+    if ((lat !== "" || lon !== "") && advLocBad()) cmds.push(advLocCmd());
     if (g("conf_freq")) cmds.push(`set radio ${(+g("conf_freq")).toFixed(3)},${g("conf_bw")},${g("conf_sf")},${g("conf_cr")}`);
     if (g("conf_tx")) cmds.push("set tx " + parseInt(g("conf_tx"), 10));
     cmds.push("set path.hash.mode " + g("conf_path_hash_mode"));
