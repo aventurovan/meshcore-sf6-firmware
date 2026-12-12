@@ -221,6 +221,7 @@ $SPIS = [
           <li>Narzędzia → <b>Moje repeatery</b> → wyszukaj repeater wśród kontaktów i dodaj go.</li>
           <li>Wpisz hasło – zapisze się w bezpiecznym magazynie telefonu (Keychain / Keystore). Przy repeaterze widać rolę: Admin, Tylko odczyt (hasło tylko do odczytu, MeshCore 1.19), Odczyt i zapis albo Gość. „Wyloguj” pozwala zalogować się innym hasłem (np. z gościa na admina).</li>
           <li>Po zalogowaniu: status, telemetria, sąsiedzi, filtr pakietów, advert, restart i konsola CLI.</li>
+          <li><b>Sąsiedzi</b>: lista albo mapa (linie do sąsiadów w kolorze SNR). Administrator może <b>wykryć sąsiadów</b> (zapytanie 0-hop – lista odświeża się sama przez 60 s, nowi oznaczeni), usunąć jednego albo wszystkich (repeater zbuduje listę od nowa). Dotknięcie sąsiada pokazuje SNR, kiedy był słyszany i odległość.</li>
         </ol>
         <ul class="msi-list">
           <li>W statusie m.in. bateria z procentem, a dla administratora <b>zegar repeatera z datą</b> i <b>wersja firmware</b>.</li>
