@@ -42,8 +42,8 @@ def cmd_index(t, version, tag, src):
         e = files.setdefault(m["env"], {"device": dev, "role": role, "files": {}})
         key = "merged" if m["merged"] else m["ext"]
         e["files"][key] = f"firmware/{t}/{version}/{p}"
-        if key == "zip":   # paczka DFU nRF52: suma do sprawdzenia w aplikacji (aktualizacja repeatera przez Bluetooth)
-            e["files"]["zip_sha256"] = hashlib.sha256(open(os.path.join(src, p), "rb").read()).hexdigest()
+        # suma każdego pliku — aplikacja i flasher sprawdzają ją po pobraniu (nRF52 .zip, ESP32 .bin, RP2040 .uf2…)
+        e["files"][key + "_sha256"] = hashlib.sha256(open(os.path.join(src, p), "rb").read()).hexdigest()
     os.makedirs("index", exist_ok=True)
     data = {"type": t, "version": version, "upstream": tag,
             "built": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
@@ -59,10 +59,16 @@ def platform_of(f):
     return "esp32"
 
 def entry(platform, f):
-    if platform == "esp32": return {"update": f.get("bin"), "full": f.get("merged")}
-    if platform == "nrf52": return {"uf2": f.get("uf2"), "zip": f.get("zip"), "zip_sha256": f.get("zip_sha256")}
-    if platform == "rp2040": return {"uf2": f.get("uf2"), "bin": f.get("bin")}
-    return {"bin": f.get("bin"), "hex": f.get("hex")}
+    if platform == "esp32": e = {"update": "bin", "full": "merged"}
+    elif platform == "nrf52": e = {"uf2": "uf2", "zip": "zip"}
+    elif platform == "rp2040": e = {"uf2": "uf2", "bin": "bin"}
+    else: e = {"bin": "bin", "hex": "hex"}
+    out = {}
+    for name, key in e.items():
+        out[name] = f.get(key)
+        if f.get(key + "_sha256"): out[name + "_sha256"] = f[key + "_sha256"]   # starsze indeksy sum nie mają
+    if platform == "nrf52": out.setdefault("zip_sha256", None)
+    return out
 
 def cmd_build(outdir):
     names = json.load(open("names.json", encoding="utf-8")) if os.path.exists("names.json") else {}
