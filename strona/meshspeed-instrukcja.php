@@ -221,7 +221,7 @@ $SPIS = [
           <li>Narzędzia → <b>Moje repeatery</b> → wyszukaj repeater wśród kontaktów i dodaj go.</li>
           <li>Wpisz hasło – zapisze się w bezpiecznym magazynie telefonu (Keychain / Keystore). Przy repeaterze widać rolę: Admin, Tylko odczyt (hasło tylko do odczytu, MeshCore 1.19), Odczyt i zapis albo Gość. „Wyloguj” pozwala zalogować się innym hasłem (np. z gościa na admina).</li>
           <li>Po zalogowaniu: status, telemetria, sąsiedzi, filtr pakietów, advert, restart i konsola CLI.</li>
-          <li><b>Sąsiedzi</b>: lista albo mapa (linie do sąsiadów w kolorze SNR). Administrator może <b>wykryć sąsiadów</b> (zapytanie 0-hop – lista odświeża się sama przez 60 s, nowi oznaczeni), usunąć jednego albo wszystkich (repeater zbuduje listę od nowa). Dotknięcie sąsiada pokazuje SNR, kiedy był słyszany i odległość.</li>
+          <li><b>Sąsiedzi</b>: lista albo mapa (linie do sąsiadów w kolorze SNR). Administrator może <b>wykryć sąsiadów</b> (zapytanie 0-hop – lista odświeża się sama przez 60 s, nowi oznaczeni; „Zakończ teraz” kończy czekanie wcześniej), usunąć jednego albo wszystkich (repeater zbuduje listę od nowa). Dotknięcie sąsiada pokazuje SNR, kiedy był słyszany i odległość.</li>
         </ol>
         <ul class="msi-list">
           <li>W statusie m.in. bateria z procentem, a dla administratora <b>zegar repeatera z datą</b> i <b>wersja firmware</b>.</li>
@@ -243,7 +243,7 @@ $SPIS = [
         <h2>Konsola radia i kopia konfiguracji</h2>
         <ul class="msi-list">
           <li><b>Konsola radia</b> – polecenia tekstowe do połączonego radia (firmware 1.18+), np. <span class="mono">ver</span>, <span class="mono">get radio</span>, <span class="mono">clock</span>. Konsola repeatera jest w Moich repeaterach.</li>
-          <li><b>Kopia konfiguracji</b> (Narzędzia → Moje urządzenia) – zapis do pliku: kanały z kluczami, kontakty, parametry radia, region i ustawienia aplikacji. W aplikacji na telefonie plik zapisujesz przez okno „Udostępnij” (iPhone: „Zachowaj w Plikach”, Android: Dysk lub Pobrane). Przywracanie z pliku albo wklejonej treści, z ekranem potwierdzenia zmian.</li>
+          <li><b>Kopia konfiguracji</b> (Narzędzia → Moje urządzenia) – zapis do pliku: kanały z kluczami, kontakty, parametry radia, region i ustawienia aplikacji. W aplikacji na telefonie plik zapisujesz przez okno „Udostępnij” (iPhone: „Zachowaj w Plikach”, Android: Dysk lub Pobrane). Przywracanie z pliku albo wklejonej treści, z ekranem potwierdzenia zmian. <b>Przenosiny na inne radio:</b> przy zapisie zaznacz „Dołącz klucz prywatny”, a przy odczycie na nowym radiu zaznacz „Nazwa radia” i „Klucz prywatny (tożsamość)” – nowe radio przejmie Twoją nazwę i adres, więc inni dalej widzą Cię jako ten sam kontakt. Obie pozycje są domyślnie wyłączone; klucz działa tylko z firmware, które go wydaje (inaczej opcja jest wyszarzona). Stare radio potem wyłącz albo nadaj mu nowy klucz, a pliku z kluczem nikomu nie wysyłaj.</li>
         </ul>
         <p class="msi-tip">Kopia zawiera klucze kanałów prywatnych – traktuj plik jak hasło.</p>
       </div>
