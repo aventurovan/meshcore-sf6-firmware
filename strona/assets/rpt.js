@@ -595,7 +595,10 @@
     const fixable = items.filter((i) => (i.st === "bad" || i.st === "warn") && (i.fix === "preset" || i.fix === "clock"));
     const fb = $("btnFixAll");
     fb.disabled = !fixable.length;
-    fb.textContent = fixable.length ? `Napraw wszystko (${fixable.length})` : "Wszystko zgodne";
+    // bez odczytu ustawień (np. repeater nie odpowiada) nie udajemy, że wszystko jest zgodne
+    const noData = items.every((i) => i.st === "unk" || i.key === "loc");
+    if (noData) $("scoreText").textContent = "–";
+    fb.textContent = noData ? "Brak danych z repeatera" : fixable.length ? `Napraw wszystko (${fixable.length})` : "Wszystko zgodne";
     const needsWizard = ps && (!ps.radio || !ps.hash);
     $("wizardHint").hidden = !needsWizard;
     if (announce && known.length) {
