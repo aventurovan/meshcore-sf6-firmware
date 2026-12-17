@@ -209,6 +209,35 @@ try:
             back(); W(300); pg.fill('#rlSearch', ''); W(300); shot('moje-repeatery'); back()
         step('repeatery', repeatery)
 
+        # ---------- nowości 0.54–0.59: bateria, obserwacja, sąsiedzi ----------
+        def zamknij_arkusz():
+            pg.keyboard.press('Escape'); pg.evaluate("document.getElementById('sheetBg') && document.getElementById('sheetBg').click()"); W(400)
+        def nowosci():
+            pg.evaluate("window.__fw119 = true; window.__rptCfg = true")
+            tab('narzedzia'); pg.click('[data-tool=repeatery]'); W(500)
+            pg.fill('#rlSearch', 'Skrzy'); W(300)
+            if pg.locator('#rlAdd [data-rp]').count(): pg.click('#rlAdd [data-rp] >> nth=0')
+            else: pg.click('#rlList [data-rp] >> nth=0')
+            W(500)
+            if pg.is_visible('#rpPass'): pg.fill('#rpPass', 'admin'); pg.click('#rpLoginBtn')
+            W(4000)
+            if pg.locator('[data-ra=status]').count(): pg.click('[data-ra=status]')
+            pg.wait_for_selector('[data-rbat]', timeout=20000); W(500)
+            pg.click('[data-rbat]'); pg.wait_for_selector('#sheetRptBatt:not([hidden])', timeout=8000); W(500); shot('rpt-bateria'); zamknij_arkusz()
+            if pg.locator('#rpObsOn').count():
+                pg.fill('#rpObsA', '3,6'); pg.click('#rpObsOn'); W(6500)
+                pg.evaluate("document.getElementById('rpObsCard').scrollIntoView({block: 'center'})"); W(500); shot('rpt-obserwacja')
+            pg.evaluate("window.scrollTo(0, 0); document.querySelector('.screen:not([hidden]) .scroll, .screen:not([hidden])').scrollTop = 0")
+            pg.click('[data-ra=nb]'); pg.wait_for_function("document.querySelectorAll('#rpNb [data-nbp]').length > 3", timeout=20000); W(500)
+            nbtop = "(document.getElementById('rpNb').closest('section') || document.getElementById('rpNb')).scrollIntoView({block: 'start'})"
+            pg.evaluate(nbtop); W(400); shot('rpt-sasiedzi')
+            pg.click('[data-nbv=map]'); W(3000); pg.evaluate(nbtop); W(400); shot('rpt-sasiedzi-mapa'); pg.click('[data-nbv=list]'); W(300)
+            for _ in range(3):
+                if pg.is_visible('#tabs'): break
+                back()
+            tab('pulpit')
+        step('nowosci', nowosci)
+
         def urzadzenia():
             tab('narzedzia'); pg.click('[data-tool=konsola]'); W(600)
             for c in ('ver', 'get radio'): pg.fill('#ksCmd', c); pg.click('#ksBtn'); W(1200)
@@ -347,10 +376,10 @@ def md(t):
     return re.sub(r'\*\*([^*]+)\*\*', r'<b>\1</b>', t)
 zm, cur = [], None
 for line in open(os.path.join(MS, 'CHANGELOG.md'), encoding='utf-8'):
-    m = re.match(r'#{2,3}\s+([\d.]+)\s*[—–-]\s*(.+)', line)
+    m = re.match(r'#{2,3}\s+(\d+\.\d+\.\d+)\s*(?:[—–-]\s*(.*))?$', line.rstrip())
     if m:
-        if len(zm) >= 25: break   # strona pokazuje z tego tylko duże wydania (X.Y.0)
-        cur = {'wersja': m[1], 'tytul': m[2].strip(), 'punkty': []}; zm.append(cur); continue
+        if len(zm) >= 60: break   # strona pokazuje z tego tylko duże wydania (X.Y.0)
+        cur = {'wersja': m[1], 'tytul': (m[2] or '').strip(), 'punkty': []}; zm.append(cur); continue
     if cur is None: continue
     if line.startswith('- '): cur['punkty'].append(line[2:].rstrip())
     elif line.startswith('  ') and line.strip() and cur['punkty']: cur['punkty'][-1] += ' ' + line.strip()

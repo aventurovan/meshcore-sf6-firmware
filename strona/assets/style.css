@@ -1283,6 +1283,14 @@ a.ms-dl-card:hover{ border-color:var(--ms-accent); transform:translateY(-2px); }
 .msi-change summary{ cursor:pointer; display:flex; align-items:center; gap:12px; flex-wrap:wrap; font-size:16px; }
 .msi-change .msi-list{ font-size:14.5px; }
 .msi-change code{ font-family:var(--ms-mono); font-size:.92em; background:var(--ms-chip); padding:1px 5px; border-radius:5px; }
+.msi-rels{ display:grid; gap:16px; margin-top:8px; }
+.msi-rel{ display:grid; grid-template-columns:150px minmax(0,1fr); gap:22px; align-items:start; background:var(--ms-card); border:1px solid var(--ms-line); border-radius:20px; padding:20px 24px; }
+.msi-rel-num span{ display:block; font-size:56px; line-height:1; font-weight:800; letter-spacing:-.03em; color:var(--ms-accent); font-variant-numeric:tabular-nums; }
+.msi-rel-num small{ display:block; margin-top:8px; font-size:13px; color:var(--ms-muted); }
+.msi-rel .msi-list{ margin:0; font-size:15px; } .msi-rel .msi-list li{ margin:4px 0; }
+.msi-rel code{ font-family:var(--ms-mono); font-size:.92em; background:var(--ms-chip); padding:1px 5px; border-radius:5px; }
+.theme-light .msi-rel{ background:var(--hl-cream, #FFF6EC); }
+@media (max-width:640px){ .msi-rel{ grid-template-columns:1fr; gap:10px; padding:16px 18px; } .msi-rel-num span{ font-size:44px; } }
 .msi-lb{ border:0; padding:0; background:transparent; max-width:96vw; max-height:96vh; }
 .msi-lb::backdrop{ background:rgba(10,14,12,.82); }
 .msi-lb img{ display:block; max-height:92vh; max-width:94vw; border-radius:26px; }

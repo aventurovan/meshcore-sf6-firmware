@@ -1,5 +1,433 @@
 [
  {
+  "wersja": "0.59.0",
+  "tytul": "2026-12-15",
+  "punkty": [
+   "<b>Bateria repeatera: typ ogniwa i próg alarmu.</b> Dotknięcie kafelka „Bateria” w zarządzaniu repeaterem otwiera arkusz: typ ogniwa (MeshCore liniowo / Li-ion / LiFePO4) i „Alarm niskiej baterii poniżej” (domyślnie 3,60 V, dla LiFePO4 3,10 V; można wpisać własny). Ustawienie jest osobne dla każdego repeatera i zostaje w telefonie. Procent i alarm na liście repeaterów, w widżecie „Moje repeatery” i w „Alarmach” liczą się wg niego.",
+   "Poprawka z 0.58.0: opcje krzywej w „Kalibracji baterii” były przesunięte (kolizja nazwy stylu z nową opcją klucza w kopii).",
+   "Test: <code>test_rpt_bateria.py</code>."
+  ]
+ },
+ {
+  "wersja": "0.58.0",
+  "tytul": "2026-12-15",
+  "punkty": [
+   "<b>Kopia konfiguracji: nazwa radia i klucz prywatny.</b> Przy zapisie nowa opcja „Dołącz klucz prywatny” (domyślnie wyłączona, z dodatkowym potwierdzeniem; plik dostaje dopisek <code>-z-kluczem</code>). Gdy radio nie wydaje klucza, opcja jest wyszarzona. Przy odczycie dwie nowe pozycje, obie domyślnie odznaczone: „Nazwa radia” i „Klucz prywatny (tożsamość)”. Przed przeniesieniem klucza arkusz pokazuje tożsamość „teraz” i „po zmianie” oraz ostrzeżenie o starym radiu. Klucz jest wgrywany na końcu (po kanałach i kontaktach), po nim radio się restartuje. Kopia z kluczem nie trafia do schowka.",
+   "<b>Sąsiedzi repeatera: „Zakończ teraz”.</b> Wykrywanie 0-hop nie wymaga już czekania 60 s — przycisk od razu pobiera listę i odblokowuje przyciski.",
+   "Testy: <code>test_kopia_klucz.py</code>, rozszerzony <code>test_sasiedzi.py</code>."
+  ]
+ },
+ {
+  "wersja": "0.57.0",
+  "tytul": "",
+  "punkty": [
+   "Strona konfiguracji z linku (<code>setup/</code>): dane z linku nie mogą już wstrzyknąć kodu na stronę (pole SF); skrypt strony w osobnym pliku.",
+   "Sprawdzanie nowej wersji: numer wersji i nazwa pliku APK z serwera są sprawdzane wzorcem, zanim trafią na ekran i do pobierania.",
+   "Identyfikatory repeaterów z serwera mapy są sprawdzane (tylko hex) i wstawiane bezpiecznie.",
+   "Linki <code>meshspeed://</code> z zewnątrz: nawigacja i discovery od razu, a advert, start mapowania i rozłączenie radia dopiero po potwierdzeniu.",
+   "Hasła repeatera (gościa, tylko do odczytu) nie są już zapisywane w pamięci aplikacji. Klucz prywatny radia przy aktualizacji firmware trafia do bezpiecznego magazynu telefonu (Keychain / Keystore), a klucz repeatera nie jest kopiowany do schowka.",
+   "Pliki z kopią i kluczami zapisane do udostępnienia są kasowane po 10 minutach i przy starcie aplikacji.",
+   "Wersja WWW: polityka CSP i nagłówki bezpieczeństwa. Firmware: suma SHA-256 sprawdzana zawsze, gdy manifest ją podaje (także ESP32 i RP2040); bez możliwości sprawdzenia aplikacja nie wgrywa.",
+   "Budowanie: wysyłka na serwer z wymuszonym szyfrowaniem i sprawdzaniem certyfikatu, mniejsze uprawnienia, przypięty skrypt zrzutów, repozytorium JitPack tylko dla jednej biblioteki.",
+   "Numer wersji w paczce IPA: konfiguracja Release miała od 0.40.0 starą wersję (aplikacja przedstawiała się jako 0.40.0, widżety jako bieżąca). Wyrównane; budowanie sprawdza zgodność wersji aplikacji i widżetów.",
+   "Linki <code>meshcore://</code> (kanał, kontakt) otwierają MeshSpeed także na iPhonie.",
+   "Lista czatów: przytrzymanie rozmowy otwiera tylko menu rozmowy (stary kod dodatkowo pytał o usunięcie kanału).",
+   "Repeater: telemetria używa stałej trasy tak jak status i CLI.",
+   "Wiadomości: błąd radia przy oddawaniu wiadomości nie jest już traktowany jak „koniec kolejki” — pobieranie jest ponawiane. Dziennik nie pokazuje fałszywego „zapis trwa za długo”. Trasa i SNR przypisywane do wiadomości w kolejności odbioru.",
+   "Trasy z 3-bajtowymi kodami nie są już pokazywane jako flood; „bezpośrednio” rozpoznawane także przy kodach 2- i 3-bajtowych.",
+   "Połączenie WiFi: adres radia widoczny na pulpicie, w „O radiu” i w Połączeniach; „Połącz” działa też dla zapisanego radia WiFi; w Ustawieniach widać adres WiFi radia.",
+   "Bluetooth: bez podwójnego łączenia po zbyt małym pakiecie, bez wiszącego połączenia po nieudanym włączeniu powiadomień, bez podwójnych ramek w przeglądarce.",
+   "Aktualizacja firmware przez Bluetooth: po zawieszeniu i przerwaniu można wznowić bez restartu aplikacji.",
+   "Kopia radia przywraca strefę czasową i ustawienia radia także bez kanałów. Mapper i tracker: polecenia przez wspólną kolejkę radia.",
+   "Drobne: dzielenie przez zero w kalibracji baterii i w profilu LOS, nieznany kafelek w zapisanym układzie pulpitu, anulowanie pytania o SF8 tłem.",
+   "Historia rozmowy czytana od najnowszych tylko w potrzebnej liczbie (wcześniej cały kanał przy każdym powiadomieniu).",
+   "Statystyki Mappera: wyszukiwarka przelicza po chwili bez pisania. Zasięg LOS: pamięć kafelków terenu nie obcina tego, co potrzebne do bieżącego liczenia."
+  ]
+ },
+ {
+  "wersja": "0.56.1",
+  "tytul": "",
+  "punkty": [
+   "Discovery: dotknięcie repeatera z listy odpowiedzi otwiera <b>zarządzanie RPT</b> (logowanie, status, ustawienia). Gdy repeatera nie ma w kontaktach radia, a aplikacja zna jego advert, najpierw dodaje go do kontaktów."
+  ]
+ },
+ {
+  "wersja": "0.56.0",
+  "tytul": "",
+  "punkty": [
+   "Zarządzanie RPT → Sąsiedzi: widok <b>Lista / Mapa</b> (linie od repeatera do sąsiadów w kolorze SNR, z wartością SNR; sąsiedzi bez pozycji wypisani pod mapą).",
+   "<b>Wykryj sąsiadów</b> (admin): repeater wysyła zapytanie 0-hop, pasek postępu do 60 s, lista odświeża się sama (20, 40 i 60 s), nowi oznaczeni „nowy”.",
+   "<b>Usuń wszystkich</b> i usuwanie pojedynczego sąsiada (admin, z potwierdzeniem). Dotknięcie sąsiada: SNR, kiedy słyszany, odległość, Pokaż na mapie, Otwórz repeater."
+  ]
+ },
+ {
+  "wersja": "0.55.1",
+  "tytul": "",
+  "punkty": [
+   "Wiadomości: pobieranie z radia nie staje już, gdy zapis jednej wiadomości w pamięci telefonu się zawiesi (Safari/iOS potrafiło nie zgłosić zakończenia zapisu — pobieranie stawało, a kolejne wiadomości z radia przepadały). Zapis ma limit czasu, pobieranie idzie dalej.",
+   "Otwieranie rozmowy: błąd odczytu historii nie blokuje już dopisywania nowych wiadomości.",
+   "Dziennik (Połączenia → Dziennik): wpisy „pobrano z radia N wiadomości” i błędy pobierania."
+  ]
+ },
+ {
+  "wersja": "0.55.0",
+  "tytul": "",
+  "punkty": [
+   "Moje repeatery: <b>Obserwuj baterię i temperaturę</b> (MeshCore 1.19, subskrypcja telemetrii). Repeater co minutę sprawdza czujniki i sam wysyła odczyt, gdy napięcie zmieni się bardziej niż próg (0,05 / 0,1 / 0,2 V) albo temperatura o 2 °C — bez odpytywania. Opcjonalny <b>alarm baterii</b>: powiadomienie, gdy napięcie spadnie poniżej podanej wartości.",
+   "Subskrypcja trwa godzinę — aplikacja sama ją odnawia (także po ponownym połączeniu radia; gdy repeater zapomni sesję, loguje się zapamiętanym hasłem). Wymaga logowania hasłem tylko do odczytu albo administratora i regionu (repeater wysyła odczyty w regionie z zapytania albo w swoim domyślnym)."
+  ]
+ },
+ {
+  "wersja": "0.54.0",
+  "tytul": "",
+  "punkty": [
+   "MeshCore 1.19 — Ustawienia repeatera: <b>Hasło tylko do odczytu</b> (Dostęp) i <b>Lokalizacja w advercie</b>: brak / z ustawień / z GPS (Adverty). Na starszym firmware wiersze ukryte.",
+   "Status GPS repeatera po polsku (np. „aktywny · 7 sat., fix 2 min temu · co 5 min”), odczytany ponownie po włączeniu GPS. Odmowy repeatera po polsku (1.19: hasła admina, gościa i tylko do odczytu muszą być różne).",
+   "Zarządzanie RPT: rola po zalogowaniu — Admin, Tylko odczyt, Odczyt i zapis albo Gość (z uprawnień, które zwraca repeater)."
+  ]
+ },
+ {
+  "wersja": "0.53.2",
+  "tytul": "",
+  "punkty": [
+   "Rozmowa: wiadomość, która przyszła w trakcie otwierania kanału (np. pobieranie zaległych z radia zaraz po wejściu do aplikacji z Live Activity lub listy), nie ginie już z widoku — była na liście czatów i w Live Activity, a w rozmowie jej brakowało. Wiadomości z czasu wczytywania są dokładane do historii.",
+   "Otwarta rozmowa po pobraniu wiadomości z radia i po powrocie do aplikacji dociąga z pamięci telefonu to, czego mogła nie dostać.",
+   "Zapis wiadomości czeka na potwierdzenie bazy (iOS może uśpić aplikację zaraz po odebraniu wiadomości w tle)."
+  ]
+ },
+ {
+  "wersja": "0.53.1",
+  "tytul": "",
+  "punkty": [
+   "Parowanie z „Pokaż wszystkie urządzenia Bluetooth”: przy wielu urządzeniach lista się przewija (przycisk „Szukaj ponownie” zostaje widoczny), a aplikacja już nie zamarza — lista odświeża się co 400 ms w miejscu zamiast przebudowy przy każdym ogłoszeniu, wiersze nie przeskakują pod palcem, radia MeshCore na górze, najwyżej 80 urządzeń."
+  ]
+ },
+ {
+  "wersja": "0.53.0",
+  "tytul": "",
+  "punkty": [
+   "Ustawienia → <b>Kalibracja baterii</b>: procent baterii z napięcia wg wybranej krzywej — MeshCore (liniowo 3,0–4,2 V, jak dotąd), Li-ion (typowa krzywa 18650 / LiPo), LiFePO4 albo własna tabela 100/80/60/40/20/0% → V (z „Wpisz obecne” i „Wczytaj z krzywej Li-ion”). Wykres krzywej z obecnym odczytem.",
+   "Kalibracja osobno dla każdego radia; działa na pulpicie, w pierścieniu, „O radiu”, ekranie Bateria, powiadomieniu i widżecie telefonu. Repeatery dalej liczone jak w MeshCore.",
+   "Ekran Bateria: poprawiony opis (wcześniej podawał krzywą Li-ion, a liczył liniowo) — teraz link do kalibracji."
+  ]
+ },
+ {
+  "wersja": "0.52.9",
+  "tytul": "",
+  "punkty": [
+   "iPhone: po powrocie w zasięg radia z otwartą aplikacją — zamiast czekać na systemowe połączenie oczekujące (bywało, że iOS go nie kończył i aplikacja wisiała na „Łączę…” do wyłączenia radia) aplikacja anuluje je i łączy się aktywnie co kilka sekund. Połączenie oczekujące zostaje tylko w tle; schowanie aplikacji w trakcie odliczania od razu je zakłada.",
+   "Połączenia → Dziennik: zapis zerwań, prób i przywróceń połączenia z godziną (także w tle) — do diagnozy problemów z ponownym łączeniem."
+  ]
+ },
+ {
+  "wersja": "0.52.8",
+  "tytul": "",
+  "punkty": [
+   "Repeater, trasa „Flood”: aplikacja nie kasuje już trasy przed każdym logowaniem i odczytem — używa trasy, którą radio zapamiętało z floodu. Logowanie zapamiętaną albo ręcznie ustawioną trasą (stała, bezpośrednio): do 3 prób; gdy repeater nie odpowie — szukanie trasy floodem (radio zapamięta nową). Na przycisku widać próbę („Loguję zapamiętaną trasą 2/3…”, „szukam floodem…”).",
+   "Gdy stała trasa nie odpowie 3 razy, a flood się uda: komunikat i do końca połączenia trasa z floodu. Przełączenie ze stałej trasy na flood kasuje ręczną trasę w radiu."
+  ]
+ },
+ {
+  "wersja": "0.52.7",
+  "tytul": "",
+  "punkty": [
+   "Repeater → Trasa do repeatera: trzecia opcja „Bezpośrednio” (0 hop) — przy repeaterze logowanie i polecenia idą wprost, bez floodu. Pod spodem „Teraz w radiu”: trasa zapisana w kontakcie radia (flood, bezpośrednio albo kody hopów z nazwami repeaterów)."
+  ]
+ },
+ {
+  "wersja": "0.52.6",
+  "tytul": "",
+  "punkty": [
+   "Repeater (admin): zegar w przyszłości — przycisk „Cofnij zegar”: polecenie MeshCore „clkreboot” (zegar na 15.05.2024 i restart), potem aplikacja sama loguje się ponownie (zapamiętane hasło) i ustawia czas z telefonu. Zwykły restart nie zawsze cofał zegar."
+  ]
+ },
+ {
+  "wersja": "0.52.5",
+  "tytul": "",
+  "punkty": [
+   "iPhone: po utracie połączenia aplikacja od razu zostawia systemowi oczekujące połączenie z radiem (wcześniej dopiero po dwóch szybkich próbach — a przerwa między nimi w tle stawała, więc łączenie ruszało dopiero po otwarciu aplikacji). Między próbami w tle nie ma już odliczania ani skanowania z limitem czasu."
+  ]
+ },
+ {
+  "wersja": "0.52.4",
+  "tytul": "",
+  "punkty": [
+   "Ustawienia repeatera wczytują się szybciej: po wejściu tylko Podstawowe i Radio (7 pytań zamiast ~30), pozostałe sekcje zwinięte i czytane dopiero po rozwinięciu. Ostatnie wartości i rozwinięte sekcje zapamiętane na telefonie dla każdego repeatera — ekran otwiera się od razu z ostatnim odczytem („2 dni temu”). Odświeżanie jednej sekcji albo wszystkich rozwiniętych; czytelniejsza ikona odświeżania."
+  ]
+ },
+ {
+  "wersja": "0.52.3",
+  "tytul": "",
+  "punkty": [
+   "Poprawka: odpowiedź repeatera, która przyszła po czasie, trafiała do następnego polecenia (np. kafelek Firmware pokazywał nazwę repeatera, a w Ustawieniach wartości mogły się przesunąć). Polecenia do jednego repeatera idą teraz po kolei, a spóźniona odpowiedź jest odrzucana. Kafelek Firmware przyjmuje tylko numer wersji."
+  ]
+ },
+ {
+  "wersja": "0.52.2",
+  "tytul": "",
+  "punkty": [
+   "Pulpit → kafelek Akcje: mniejsze przyciski (ikona, nazwa i stan w jednym wierszu) — Advert: kiedy wysłany, Discovery: ile RPT w zasięgu, Moje RPT: ile i ile offline (bez advertu od doby), Lokalizacja: czy udostępniam."
+  ]
+ },
+ {
+  "wersja": "0.52.1",
+  "tytul": "",
+  "punkty": [
+   "Ustawienia repeatera → Klucz prywatny: „Eksportuj klucz” — zapis pliku z kluczem (do przywrócenia tożsamości repeatera). Działa z firmware SF6 z eksportem klucza (na razie wersja testowa); oficjalny firmware oddaje klucz tylko przez USB — aplikacja mówi to wprost. „Importuj klucz” przyjmuje też zawartość tego pliku.",
+   "Poprawka: ekran Statystyki RPT i Ustawienia repeatera miały wspólne identyfikatory elementów."
+  ]
+ },
+ {
+  "wersja": "0.52.0",
+  "tytul": "",
+  "punkty": [
+   "Repeater (admin) → „Ustawienia”: wszystkie ustawienia repeatera MeshCore przez sieć — nazwa, lokalizacja (też z telefonu), właściciel; radio (częstotliwość, BW, SF, CR — z restartem), moc TX, airtime factor; repeat, maks. skoków floodu, wykrywanie pętli; interwały advertów i skoki advertu flood; hasło admina i gościa, dostęp tylko do odczytu; regiony (dodaj, domowy, usuń); oszczędzanie energii, GPS i lokalizacja z GPS, przyczyna ostatniego startu; klucz publiczny, czyszczenie statystyk, wyłączenie; odbiornik (CAD, wzmocnienie RX, próg zakłóceń, opóźnienia, reset AGC); tymczasowe radio; import klucza prywatnego.",
+   "Przełączniki i wybory czekają na „Zapisz”, okno edycji zapisuje od razu; do repeatera idą tylko zmienione ustawienia. Ustawienia, których firmware nie obsługuje, są ukryte.",
+   "„Zmień nazwę” przeniesione do ustawień."
+  ]
+ },
+ {
+  "wersja": "0.51.4",
+  "tytul": "",
+  "punkty": [
+   "iPhone: po utracie połączenia z radiem (telefon poza zasięgiem) aplikacja po dwóch szybkich próbach zostawia w systemie oczekujące połączenie — iOS sam łączy się z radiem, gdy telefon wróci w zasięg, i budzi aplikację także w tle. Wcześniej ponawianie stało, dopóki aplikacja była w tle.",
+   "Po ponownym połączeniu w tle wiadomości są pobierane od razu po powitaniu radia, przed pełną listą kontaktów.",
+   "Powrót do aplikacji: przy zerwanym połączeniu łączy od razu (bez czekania na odliczanie) i dociąga wiadomości."
+  ]
+ },
+ {
+  "wersja": "0.51.3",
+  "tytul": "",
+  "punkty": [
+   "Wiadomości, które czekały w radiu, gdy aplikacja była rozłączona, mają po pobraniu swoją godzinę z pakietu (zegar nadawcy), a nie godzinę synchronizacji, i trafiają na właściwe miejsce w rozmowie. Wiadomości odbierane przy połączeniu — jak dotąd godzina odbioru."
+  ]
+ },
+ {
+  "wersja": "0.51.2",
+  "tytul": "",
+  "punkty": [
+   "Zapis plików w aplikacji (kopia konfiguracji, firmware z „Wgraj przez USB”): plik trafia do systemowego okna „Udostępnij” — iPhone: „Zachowaj w Plikach”, Android: Dysk, Pobrane, komunikator. Wcześniej w aplikacji plik się nie zapisywał. Wymaga nowej wersji APK/IPA."
+  ]
+ },
+ {
+  "wersja": "0.51.1",
+  "tytul": "",
+  "punkty": [
+   "Status repeatera (admin): nowe kafelki „Zegar” (data i godzina repeatera) i „Firmware” (wersja), odczytywane po każdym odświeżeniu statusu."
+  ]
+ },
+ {
+  "wersja": "0.51.0",
+  "tytul": "",
+  "punkty": [
+   "Funkcje testowe: „O radiu” → „Firmware radia” — aktualizacja połączonego companiona nRF52 przez Bluetooth do companion SF6 z flashera. Przed wysyłką kopia radia (nazwa, parametry, kanały z kluczami, kontakty, klucz prywatny), po restarcie aplikacja sama łączy się ponownie, porównuje radio z kopią i uzupełnia tylko to, czego brakuje. Bez łatki firmware — companion ma usługę DFU na sparowanym połączeniu."
+  ]
+ },
+ {
+  "wersja": "0.50.0",
+  "tytul": "wzmianka przesunięciem",
+  "punkty": [
+   "Czat: przesunięcie cudzej wiadomości w prawo (jak w WhatsAppie) wstawia „@[nadawca] ” do pola wiadomości. Po przekroczeniu progu pojawia się znak @ i krótka wibracja; krótkie przesunięcie i przewijanie nic nie robią."
+  ]
+ },
+ {
+  "wersja": "0.49.1",
+  "tytul": "Pulpit",
+  "punkty": [
+   "Pod „MeshSpeed” nie ma już nazwy radia, ustawień radia i znacznika GPS — są w kafelkach.",
+   "Kafelek „Radio i dzień” domyślnie na górze Pulpitu (nowe instalacje, „Przywróć pulpit startowy” i — jednorazowo — istniejące układy; usunięty w Dostosuj już nie wraca)."
+  ]
+ },
+ {
+  "wersja": "0.49.0",
+  "tytul": "kafelki na Pulpicie",
+  "punkty": [
+   "Nowa grupa widżetów „Kafelki” (Dostosuj → Dodaj): Radio i dzień (nazwa, płytka · firmware, wschód i zachód słońca), Bateria (procent z oceną: dobra ≥ 50%, średnia 20–50%, niska &lt; 20%; napięcie, pasek), Połączenie (Bluetooth/WiFi, stan, PIN; po rozłączeniu dotknięcie łączy), Radio (MHz, preset, SF · BW, CR · moc), GPS (źródło, współrzędne, udostępnianie), Węzły, Czaty (nieprzeczytane, 2 ostatnie rozmowy), Akcje (Advert, Discovery, Moje RPT, Lokalizacja + Narzędzia). Dochodzą do obecnych widżetów; kafelki dodają się w połowie szerokości.",
+   "Wschód i zachód słońca dla pozycji telefonu, a gdy jej brak — radia.",
+   "iPhone: powrót aplikacji na miejsce po schowaniu klawiatury działa od startu (wcześniej dopiero po kliknięciu „Połącz urządzenie”)."
+  ]
+ },
+ {
+  "wersja": "0.48.2",
+  "tytul": "bateria jak w MeshCore",
+  "punkty": [
+   "Procent baterii liczony tak jak w firmware MeshCore: liniowo 3,0–4,2 V (wcześniej krzywa LiPo z Meshtastic).",
+   "Repeatery: obok napięcia procent (kafelek „Bateria”, lista repeaterów, widżet na Pulpicie, ostrzeżenia)."
+  ]
+ },
+ {
+  "wersja": "0.48.1",
+  "tytul": "aktualizacja przez Bluetooth: stare parowanie",
+  "punkty": [
+   "„Error 14: Peer removed pairing information” przy wysyłaniu firmware/OTAFIX: zamiast zwalniania prędkości aplikacja mówi, co zrobić — zapomnieć płytkę w ustawieniach Bluetooth telefonu (iPhone / Android osobno), potem „Wznów”.",
+   "Na ekranach aktualizacji (repeater, OTAFIX, USB) nie wyskakuje arkusz „Radio nie odpowiada poprawnie”."
+  ]
+ },
+ {
+  "wersja": "0.48.0",
+  "tytul": "Sprawdź zasięg, trace do 32 repeaterów",
+  "punkty": [
+   "Narzędzie „Co tu słychać?” → „Sprawdź zasięg”: companion z anteną 2 m. Punkt z mapy, współrzędne albo moja pozycja. Najpierw najbliższe możliwe repeatery z rzeźby terenu (do 8 w promieniu 25 km, dalej do 150 km tylko z LOS), z oceną, odległością i szacowanym tłumieniem; linie na mapie z km. Pomiary Mappera z okolicy — osobna sekcja pod spodem. Bez czystej LOS — propozycja miejsca na nowy repeater. „LOS do repeatera” bez zmian.",
+   "Trace: do 32 repeaterów w trasie (wcześniej 8). Gdy radio utnie odpowiedź za długiej trasy — czytelny komunikat."
+  ]
+ },
+ {
+  "wersja": "0.47.0",
+  "tytul": "trace z odległościami i na mapie",
+  "punkty": [
+   "Wynik trace: obok godziny czas pakietu w ms (od wysłania do powrotu), przy „Ty” — „odebrano po … ms”.",
+   "Odległość w km między kolejnymi hopami oraz suma: w jedną stronę, tam i z powrotem, najdłuższy skok. Pozycje z kontaktów radia, a gdy ich brak — z bazy MeshCore Płd. Hop bez pozycji: suma z „≥”.",
+   "Przełącznik Lista / Mapa: odcinki w kolorze gorszego SNR (tam / z powrotem), km na każdym odcinku, kody hopów; dotknięcie odcinka pokazuje km i SNR w obie strony. Odcinek przez hop bez pozycji — przerywana linia.",
+   "Trace: pole „Wklej trasę” — kody oddzielone przecinkiem, spacją albo strzałką (np. c2c2,bebe,0c8b,5261,3a22)."
+  ]
+ },
+ {
+  "wersja": "0.46.0",
+  "tytul": "porządek na mapach",
+  "punkty": [
+   "Nazwy przy punktach na wszystkich mapach: sam tekst z ciemną obwódką, bez czarnych prostokątów. Nazwy nie nachodzą na siebie — przy ścisku zostaje ta ważniejsza (ulubione, repeatery i roomy przed resztą), pozostałe pojawiają się po przybliżeniu.",
+   "Mapa węzłów: jeden rząd filtrów. Warstwy (kontakty radia, usłyszane, baza MeshCore Płd.), nazwy na mapie (wszystkie / bez nakładania / brak) i grupowanie są pod przyciskiem warstw na mapie.",
+   "Gęste miejsca łączą się w kółko z liczbą węzłów; dotknięcie przybliża, a gdy węzły stoją w jednym miejscu — pokazuje ich listę.",
+   "Dotknięcie punktu pokazuje kartę węzła z akcjami (Trace / Zarządzaj / Napisz / Wejdź, „⋯” — pełne opcje) zamiast dymka.",
+   "Mapa nie przerysowuje się już bez zmiany danych (nie gubi dotknięć).",
+   "Trasa wiadomości: kropki repeaterów leżą dokładnie na końcach linii (wcześniej były przesunięte w prawo i w dół)."
+  ]
+ },
+ {
+  "wersja": "0.45.2",
+  "tytul": "kontakty",
+  "punkty": [
+   "Pobieranie kontaktów przy łączeniu nie urywa się, gdy w tym samym czasie radio odrzuci inne pytanie (wcześniej lista mogła skończyć się po kilku kontaktach, a licznik na Pulpicie pokazywał np. 5 zamiast 210).",
+   "Automatyczne usuwanie węzłów liczy wiek po czasie radia, kiedy węzeł ostatnio się odezwał, a nie po dacie z jego advertu (repeater po restarcie bez ustawionej godziny wysyła datę sprzed lat i był kasowany, choć słychać go na bieżąco). Usuwanie działa tylko przy pełnej liście kontaktów; bez tej informacji (starszy firmware) nic nie usuwa.",
+   "Węzły: filtr „Kontakty” nazywa się teraz „Klient”."
+  ]
+ },
+ {
+  "wersja": "0.45.1",
+  "tytul": "długie trasy i przesunięty ekran",
+  "punkty": [
+   "Pod wiadomością trasa dłuższa niż 5 hopów jest skracana (dwa pierwsze → … → dwa ostatnie kody; całość w menu wiadomości). Długie trasy i bardzo długie słowa nie rozpychają już ekranu rozmowy w poziomie.",
+   "iPhone: po schowaniu klawiatury aplikacja wraca na miejsce (wcześniej potrafiła „podjechać” do góry razem z paskiem zakładek). Strona jako całość nie daje się już przewinąć."
+  ]
+ },
+ {
+  "wersja": "0.45.0",
+  "tytul": "wszystkie trasy wiadomości",
+  "punkty": [
+   "Kanały: aplikacja zapamiętuje trasę każdej kopii wiadomości (do 8, przez 3 minuty od pierwszej). W menu wiadomości „Wszystkie trasy (n)” — mapa z trasami w różnych kolorach (wspólne odcinki jako kolorowe paski), lista tras z kodami, liczbą hopów, SNR i godziną; dotknięcie trasy wyróżnia ją i rozwija hopy. Repeater bez pozycji — przerywana linia. Przy własnych wiadomościach to echa: widać, którędy rozeszła się wiadomość."
+  ]
+ },
+ {
+  "wersja": "0.44.0",
+  "tytul": "wgrywanie przez Bluetooth: poprawki z testu na płytce",
+  "punkty": [
+   "Dziennik na ekranach wgrywania (OTAFIX, USB, aktualizacja repeatera) nie zwija się sam przy odświeżaniu postępu i trzyma się najnowszych wpisów.",
+   "Strażnik końca wgrywania: gdy po 100% płytka nie potwierdzi zakończenia (45 s, bootloader 60 s), aplikacja przerywa sesję i sprawdza płytkę przez Bluetooth — firmware: jeśli płytka wyszła z trybu aktualizacji, idzie dalej (aktualizacja repeatera sprawdza wersję), jeśli nadal w nim czeka — komunikat i ponowienie; bootloader: sukces, gdy widać nowy bootloader OTAFIX („…_OTA”), inaczej bezpieczne ponowienie.",
+   "W trakcie wgrywania przez Bluetooth (i minutę po nim) nie wyskakuje „Radio nie odpowiada poprawnie”.",
+   "iPhone: pozycja telefonu (mapy, „moja pozycja”, wstaw pozycję, pozycja radia z telefonu) przez natywną lokalizację — koniec z pytaniem „localhost chce użyć Twojego położenia”."
+  ]
+ },
+ {
+  "wersja": "0.43.4",
+  "tytul": "wskaźnik połączenia Bluetooth w OTAFIX",
+  "punkty": [
+   "Narzędzie „Bootloader OTAFIX (Bluetooth)”: podczas wgrywania karta stanu połączenia z płytką — łączenie, połączono z prędkością, „brak danych od … s” (żółty od 5 s, czerwony od 15 s), połączenie zerwane — oraz siła sygnału z wyszukiwania (paski). W trakcie wysyłania systemy nie podają bieżącego RSSI."
+  ]
+ },
+ {
+  "wersja": "0.43.3",
+  "tytul": "karta Mappera tylko w zakładce Mapper",
+  "punkty": [
+   "Karta na ekranie blokady / zegarku (i powiadomienie Mappera na Androidzie) pokazuje Mappera tylko wtedy, gdy jesteś w zakładce Mapper albo trwa mapowanie. Po wyjściu z zakładki (bez mapowania) wraca zwykła karta radia i rozmów."
+  ]
+ },
+ {
+  "wersja": "0.43.2",
+  "tytul": "zdalne „start ota” przed OTAFIX",
+  "punkty": [
+   "Aktualizacja firmware repeatera bez OTAFIX: nowy przycisk „Wyślij „start ota” i przejdź do OTAFIX” (wymaga admina). Po potwierdzeniu repeater przez sieć przechodzi w tryb aktualizacji, a narzędzie OTAFIX otwiera się z płytką, adresem repeatera i zaznaczonym „płytka w trybie aktualizacji”; na liście urządzeń ten repeater jest pierwszy."
+  ]
+ },
+ {
+  "wersja": "0.43.1",
+  "tytul": "wylogowanie z repeatera",
+  "punkty": [
+   "Ekran repeatera: „Wyloguj — zaloguj się innym hasłem” (np. z gościa na admina); nowe hasło zastępuje zapamiętane."
+  ]
+ },
+ {
+  "wersja": "0.43.0",
+  "tytul": "zegarek: Mapper i szybkie odpowiedzi",
+  "punkty": [
+   "Mapper poza aplikacją: po wejściu w zakładkę Mapper pojawia się karta „Mapper gotowy” z przyciskiem Start; podczas mapowania pokazuje pingi, odpowiedzi, liczbę repeaterów, ostatni ping i czas sesji z przyciskiem Stop; po zatrzymaniu wraca do „gotowy” z podsumowaniem sesji, znika po rozłączeniu radia. - iPhone: na karcie na ekranie blokady i w Dynamic Island; na Apple Watch (watchOS 11+) w Smart Stacku, z własnym małym układem. Przyciski Start/Stop działają bez otwierania aplikacji (iOS 17+). - Android: osobne, ciche powiadomienie Mappera (z licznikiem czasu), przenoszone na zegarek Wear OS.",
+   "Powiadomienia o wiadomościach: szybkie wiadomości jako odpowiedź jednym dotknięciem — iPhone i Apple Watch: trzy pierwsze jako przyciski; Android i Wear OS: wszystkie jako gotowe odpowiedzi. Na Androidzie przycisk „Przeczytane” jest widoczny w powiadomieniu."
+  ]
+ },
+ {
+  "wersja": "0.42.0",
+  "tytul": "stała trasa do repeatera",
+  "punkty": [
+   "Ekran repeatera → „Trasa do repeatera”: Flood (automatycznie) albo Stała trasa — kody repeaterów wybierane z listy jak w Trace (najwyżej 8). Trasa jest zapamiętana na stałe dla danego repeatera i używana przy logowaniu, statusie, telemetrii, sąsiadach, CLI i automatycznym odświeżaniu — przed każdym zapytaniem aplikacja wpisuje ją do radia.",
+   "Gdy repeater nie odpowiada stałą trasą, pojawia się komunikat z wyborem „Spróbuj floodem” albo „Zmień trasę”.",
+   "„Resetuj ścieżkę” nie kasuje włączonej stałej trasy."
+  ]
+ },
+ {
+  "wersja": "0.41.0",
+  "tytul": "wygląd zgodny z makietą",
+  "punkty": [
+   "Okna opcji (rozmowa, wiadomość, węzeł, kanał, karta repeatera w Mapperze): ikona przy każdym wierszu, przycisk „Zamknij” na dole, bez dopisków objaśniających.",
+   "Okno węzła: pod nazwą jedna linijka (typ · kod · advert · trasa) i dwa przyciski — repeater: Trace i Zarządzaj, room: Wejdź i Zarządzaj; companion: Napisz.",
+   "Okno rozmowy: doszły „Dodaj do ulubionych” i „Znajdź trasę” (rozmowy prywatne).",
+   "Lista czatów w szklanej karcie, okrągłe awatary, # kanału w kolorze akcentu.",
+   "Rozmowa: w nagłówku „⋯” (opcje rozmowy) zamiast dzwonka i kosza; opis pod wiadomością zwykłą czcionką.",
+   "Mapper: na karcie kratki pomarańczowy „Profil terenu”, na karcie repeatera pomarańczowy „Trace”; wiersze karty repeatera z ikonami; karta mocniej rozmywa mapę pod spodem (napisy z mapy nie prześwitują).",
+   "Dostosuj pulpit: kolejność zmienia się przeciągnięciem za uchwyt, szerokość przełącznikiem ½ / cały; przyciski „Dodaj” w katalogu widżetów pomarańczowe.",
+   "Okres w statystykach: „24 h”."
+  ]
+ },
+ {
+  "wersja": "0.40.0",
+  "tytul": "tryb prosty i zaawansowany",
+  "punkty": [
+   "<b>Tryb aplikacji</b> (Ustawienia → Tryb aplikacji): Prosty — tylko Kontakty, Czaty i Ustawienia; Zaawansowany — jak dotąd (Pulpit, Czaty, Węzły, Narzędzia, Mapper). Pod spodem trzy osobne przełączniki zakładek: Pulpit, Narzędzia, Mapper — można ustawić własny zestaw. Wyłączona zakładka tylko znika z paska, dane zostają.",
+   "Bez Pulpitu ekranem startowym są Węzły pod nazwą „Kontakty”, z kartą radia (nazwa, stan, bateria, Advert) na górze, a Ustawienia są zakładką w dolnym pasku. Zarządzanie repeaterem zostaje dostępne z karty węzła.",
+   "Nowi użytkownicy po pierwszym połączeniu radia wybierają tryb; dotychczasowi zostają w zaawansowanym bez pytania."
+  ]
+ },
+ {
+  "wersja": "0.39.2",
+  "tytul": "pomarańczowe przełączniki",
+  "punkty": [
+   "Włączone przełączniki są pomarańczowe (jak w makiecie), w całej aplikacji — wcześniej zielone."
+  ]
+ },
+ {
+  "wersja": "0.39.1",
+  "tytul": "przytrzymanie wiadomości bez systemowego „Kopiuj / Sprawdź / Tłumacz”",
+  "punkty": [
+   "iPhone: po przytrzymaniu wiadomości na oknie opcji nie wyskakuje już systemowy pasek zaznaczania tekstu. Zaznaczanie tekstu przytrzymaniem jest wyłączone w całej aplikacji poza polami do pisania, konsolami i dziennikami; tekst wiadomości kopiuje się przyciskiem „Kopiuj” w oknie opcji."
+  ]
+ },
+ {
+  "wersja": "0.39.0",
+  "tytul": "funkcje testowe: firmware przez USB (Android) i bootloader OTAFIX przez Bluetooth",
+  "punkty": [
+   "<b>Wgraj firmware (USB)</b> — tylko Android, kabel OTG. Krok 1: wybór płytki z listy flashera meshcoresouth.pl (wszystkie z firmware repeatera SF6) i pobranie pliku na telefon ze sprawdzeniem sumy; plik zostaje w telefonie, więc wgrywanie działa potem bez internetu. Krok 2: nRF52 — restart w tryb DFU i wysyłanie przez bootloader (tak jak flasher na stronie), odczyt wersji po restarcie; ESP32 — esptool; opcja „Skasuj całą pamięć”. Płytki bez wgrywania przez port (RP2040, STM32): zapis pliku i instrukcja.",
+   "<b>Bootloader OTAFIX (Bluetooth)</b> — dla płytki nRF52, która już jest w trybie aktualizacji. Ręczny wybór płytki, ostrzeżenie o ryzyku, trzy potwierdzenia, lista urządzeń do wskazania i końcowe pytanie; kontrola sumy SHA-256 i zgodności SoftDevice przed wysłaniem. Po wymianie bootloadera propozycja wgrania firmware SF6 przez Bluetooth albo USB. Z ekranu aktualizacji repeatera (gdy brak OTAFIX) skrót otwiera narzędzie z płytką odczytaną zdalnie.",
+   "Nowa wtyczka natywna MeshUsb (<code>plugins/meshspeed-usb</code>, Android, biblioteka usb-serial-for-android); wtyczka MeshDfu przyjmuje rodzaj paczki (aplikacja albo SoftDevice + bootloader).",
+   "Suwak prędkości wysyłania jest wspólny dla aktualizacji repeatera i narzędzia OTAFIX."
+  ]
+ },
+ {
+  "wersja": "0.38.1",
+  "tytul": "aktualizacja firmware: suwak prędkości wysyłania",
+  "punkty": [
+   "Na ekranie aktualizacji firmware repeatera (funkcja testowa) suwak „Prędkość wysyłania” — 7 stopni, od „najwolniej” do „najszybciej”. Ustawia, po ilu pakietach telefon czeka na potwierdzenie bootloadera (PRN 1–30); domyślnie jak dotąd: iPhone 12, Android 8. Wolniej = pewniej, gdy wysyłanie się zrywa.",
+   "Po zerwanym wysyłaniu następna próba idzie automatycznie o stopień wolniej; suwak jest też przy „Wznów”."
+  ]
+ },
+ {
   "wersja": "0.38.0",
   "tytul": "aktualizacja firmware repeatera przez Bluetooth (funkcja testowa)",
   "punkty": [
@@ -81,6 +509,29 @@
    "Dziennik sesji z filtrami (Wszystkie, Błędy, DISC, SRV, SYS), kopiowaniem i czyszczeniem.",
    "Serwer: po wygaśnięciu sesji ponowne logowanie i jedna powtórka paczki; komunikaty serwera w dzienniku; kolejka do 3000 próbek; tolerancja częstotliwości presetu ±1 kHz (serwer może ją nadpisać).",
    "Praca w tle na Androidzie: blokada uśpienia procesora na czas mapowania (pingi i GPS przy zgaszonym ekranie) i natywne piknięcie; pętla pingów i kolejka są dodatkowo popychane z każdego odczytu GPS."
+  ]
+ },
+ {
+  "wersja": "0.32.0",
+  "tytul": "etap 3: region, konsola radia, kopia konfiguracji, iPhone",
+  "punkty": [
+   "Region (zasięg floodu): „O radiu” → Radio → Region pokazuje region ustawiony w radiu i pozwala go zmienić albo wyczyścić (klucz regionu liczony z nazwy, jak w repeaterach).",
+   "Narzędzia → Konsola radia: polecenia tekstowe do połączonego radia (firmware 1.18+), z listą szybkich poleceń.",
+   "Narzędzia → Kopia konfiguracji: zapis do pliku (kanały z kluczami — z ostrzeżeniem, kontakty, parametry radia, region, strefa, ustawienia aplikacji) i odczyt z pliku albo wklejonej treści. Przywracanie tylko dodaje brakujące rzeczy; kanały i parametry radia przechodzą przez ekran potwierdzenia z listą zmian.",
+   "Dwie aplikacje na jednym radiu: aplikacja rozpoznaje odpowiedzi, o które nie pytała (np. druga aplikacja przez WiFi), i pokazuje ostrzeżenie — także w „O radiu” → Połączenie.",
+   "iPhone: w powiadomieniu o wiadomości przyciski „Odpowiedz” (z polem tekstowym) i „Przeczytane”; licznik nieprzeczytanych na ikonie aplikacji.",
+   "Telemetria samoczynna: odczyt, który kontakt przysłał sam (bez pytania), zapisuje się i pokazuje w oknie kontaktu.",
+   "„O radiu”: osobna karta „Odebrane / Wysłane”."
+  ]
+ },
+ {
+  "wersja": "0.31.0",
+  "tytul": "„O radiu” w nowym układzie",
+  "punkty": [
+   "„O radiu”: duża karta baterii z paskiem naładowania i jedno okno z kolorowymi ikonami i paskami — kontakty, kanały, w zasięgu, szum tła, pakiety na minutę z wykresem z ostatnich 10 minut, zajętość eteru, czas pracy.",
+   "Strefa czasowa (UTC): wiersz w „O radiu” prowadzi do ustawienia; ustawienie w „Połączenie i bezpieczeństwo” jest teraz zawsze widoczne (gdy radio nie poda strefy — z wyjaśnieniem i próbą ustawienia z telefonu).",
+   "Informacje o radiu: „Możliwości” rozbite na osobne wiersze (kontakty, kanały, moc maks.); długie wartości w wierszach nie rozjeżdżają układu.",
+   "O aplikacji: usunięta informacja o aktualizacji IPA."
   ]
  }
 ]

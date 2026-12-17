@@ -33,8 +33,17 @@ function msi_shots(array $l) {
 $SPIS = [
   'start' => 'Pierwsze kroki', 'tryb' => 'Tryb prosty i zaawansowany', 'pulpit' => 'Pulpit', 'czaty' => 'Czaty', 'wezly' => 'Węzły', 'qr' => 'Kody QR i linki', 'narzedzia' => 'Sieć na żywo',
   'repeatery' => 'Moje repeatery', 'urzadzenia' => 'Konsola i kopia', 'testowe' => 'Funkcje testowe', 'teren' => 'Zasięg i teren', 'mapper' => 'Mapper SF6',
-  'radio' => 'Radio i ustawienia', 'telefon' => 'Widżety i powiadomienia', 'prywatnosc' => 'Prywatność',
+  'radio' => 'Radio i ustawienia', 'telefon' => 'Widżety i powiadomienia', 'prywatnosc' => 'Prywatność', 'zmiany' => 'Najważniejsze zmiany',
 ];
+// „Najważniejsze zmiany”: tylko duże wydania (X.Y.0) z CHANGELOG.md (zmiany.json z workflow zrzutów), bez linii z testami
+$zmiany = @json_decode(@file_get_contents("$MSI/zmiany.json"), true) ?: [];
+$zmiany = array_slice(array_values(array_filter($zmiany, fn($z) => preg_match('/^\d+\.\d+\.0$/', $z['wersja'] ?? ''))), 0, 8);
+/** punkt z CHANGELOG skrócony do pierwszego zdania (gdy długi) */
+function msi_pkt($h) {
+  $t = trim($h);
+  if (mb_strlen(strip_tags($t)) > 230 && preg_match('/^(.{80,}?[.!?])\s/su', $t, $m) && substr_count($m[1], '<b>') === substr_count($m[1], '</b>')) $t = $m[1];
+  return $t;
+}
 ?>
 
 <div class="ms msi">
@@ -228,11 +237,12 @@ $SPIS = [
           <li>W statusie m.in. bateria z procentem, a dla administratora <b>zegar repeatera z datą</b> i <b>wersja firmware</b>.</li>
           <li><b>Ustawienia</b> (administrator) – wszystkie ustawienia repeatera jak w oficjalnej aplikacji: nazwa, lokalizacja, właściciel, radio, moc, repeat, skoki floodu, wykrywanie pętli, adverty (od MeshCore 1.19 też lokalizacja w advercie: brak / z ustawień / z GPS), hasła (od 1.19 także hasło tylko do odczytu), regiony, oszczędzanie energii, GPS (stan po polsku), odbiornik, tymczasowe radio, klucz prywatny, czyszczenie statystyk. Po wejściu czytane są tylko Podstawowe i Radio, pozostałe sekcje – po rozwinięciu. Ostatnie wartości zostają w telefonie, więc ekran otwiera się od razu.</li>
           <li><b>Zegar</b> – synchronizacja z telefonem (ręczna albo automatyczna po zalogowaniu) i ostrzeżenie, gdy różni się o ponad 3 minuty. Gdy zegar jest <b>w przyszłości</b> – „Cofnij zegar”: restart repeatera z cofniętym zegarem, ponowne logowanie i synchronizacja.</li>
+          <li><b>Obserwuj baterię i temperaturę</b> (MeshCore 1.19, logowanie hasłem tylko do odczytu albo administratora): repeater co minutę sprawdza czujniki i sam wysyła odczyt, gdy napięcie albo temperatura zmienią się bardziej niż próg. Opcjonalny alarm baterii – powiadomienie, gdy napięcie spadnie poniżej podanej wartości. Aplikacja odnawia obserwację co godzinę.</li>
           <li>Status Twoich repeaterów odczytuje się raz na dobę albo na żądanie – można go dodać jako widżet na Pulpit.</li>
         </ul>
         <p class="msi-tip"><b>Funkcja testowa:</b> aktualizacja firmware repeatera przez Bluetooth – zobacz <a href="#testowe">Funkcje testowe</a>.</p>
       </div>
-      <?= msi_shots(['moje-repeatery' => 'Moje repeatery', 'repeater' => 'Repeater po zalogowaniu', 'repeater-ustawienia' => 'Ustawienia repeatera']) ?>
+      <?= msi_shots(['moje-repeatery' => 'Moje repeatery', 'repeater' => 'Repeater po zalogowaniu', 'rpt-bateria' => 'Bateria: typ ogniwa i alarm', 'rpt-obserwacja' => 'Obserwacja baterii i temperatury', 'rpt-sasiedzi' => 'Sąsiedzi – lista', 'rpt-sasiedzi-mapa' => 'Sąsiedzi – mapa', 'repeater-ustawienia' => 'Ustawienia repeatera']) ?>
     </div>
   </section>
 
@@ -392,6 +402,29 @@ $SPIS = [
       </div>
     </div>
   </section>
+
+  <!-- 16 -->
+  <section class="ms-sec msi-sec" id="zmiany">
+    <div class="wrap">
+      <div class="msi-text msi-wide">
+        <span class="ms-kicker">16 · Najważniejsze zmiany</span>
+        <h2>Co nowego w aplikacji</h2>
+        <p>Najważniejsze nowości z dużych wydań MeshSpeed, od najnowszego.</p>
+      </div>
+      <?php if ($zmiany): ?>
+      <div class="msi-rels">
+        <?php foreach ($zmiany as $z): $pkt = array_values(array_filter($z['punkty'] ?? [], fn($p) => !preg_match('/^(Test|Testy)\b/u', strip_tags($p)))); if (!$pkt) continue;
+          $d = ($z['tytul'] ?? '') && preg_match('/^\d{4}-\d{2}-\d{2}$/', $z['tytul']) ? date('j.m.Y', strtotime($z['tytul'])) : ''; ?>
+        <article class="msi-rel">
+          <div class="msi-rel-num"><span><?= htmlspecialchars(preg_replace('/\.0$/', '', $z['wersja'])) ?></span><?php if ($d): ?><small><?= $d ?></small><?php endif; ?></div>
+          <ul class="msi-list"><?php foreach (array_slice($pkt, 0, 5) as $p): ?><li><?= msi_pkt($p) ?></li><?php endforeach; ?></ul>
+        </article>
+        <?php endforeach; ?>
+      </div>
+      <?php else: ?><p class="msi-tip">Lista zmian pojawi się po najbliższym odświeżeniu ekranów instrukcji.</p><?php endif; ?>
+    </div>
+  </section>
+
 </div>
 
 <dialog class="msi-lb" id="msiLb" aria-label="Powiększony ekran"><img alt=""><button type="button" aria-label="Zamknij">×</button></dialog>
