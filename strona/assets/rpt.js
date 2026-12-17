@@ -357,7 +357,8 @@
     updateCurrentId(); updateOwnerCounter();
     const n = READ_ORDER.length - missing.length;
     if (missing.length === READ_ORDER.length) {
-      evErr("Repeater nie odpowiada", "Sprawdź, czy to repeater MeshCore i czy port jest właściwy.");
+      evErr("Repeater nie odpowiada", "Port jest otwarty, ale firmware milczy. Najczęściej: (1) radio LoRa nie wystartowało – repeater MeshCore zatrzymuje się wtedy zaraz po starcie (sprawdź złożenie i luty modułu radia, np. Wio-SX1262 na XIAO, oraz czy wybrano właściwą płytkę we flasherze); (2) wgrany jest companion albo inny firmware, a nie repeater; (3) wybrano zły port.");
+      showModal("Repeater nie odpowiada", "Urządzenie jest podłączone, ale nie odpowiada na polecenia. Gdy flasher wgrywa bez problemu, a tu cisza, najczęściej radio LoRa nie wystartowało (repeater zatrzymuje się wtedy po starcie) – sprawdź złożenie modułu radia i luty pinów. Upewnij się też, że wgrany jest firmware repeatera, a nie companion.");
     } else if (missing.length) {
       evWarn(`Odczytano ${n} z ${READ_ORDER.length} ustawień`, "Brak: " + missing.join(", "));
     } else {
